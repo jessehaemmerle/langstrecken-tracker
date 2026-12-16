@@ -32,23 +32,43 @@ async function fetchPages(titles) {
     }
     return out;
   }
+  try {
+    return await viaApi(titles);
+  } catch (e) {
+    console.log(`API: ${e.message} – lese die Seiten einzeln (action=raw, aus dem Cache).`);
+    return await viaRaw(titles);
+  }
+}
+
+export class NetworkError extends Error {}
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+// GET with retries; honours Retry-After on 429/503. 404 returns null.
+async function get(url, as) {
+  let last;
+  for (let attempt = 0; attempt < 4; attempt++) {
+    try {
+      const res = await fetch(url, { headers: { 'User-Agent': UA, 'Api-User-Agent': UA }, signal: AbortSignal.timeout(30000) });
+      if (res.status === 404) return null;
+      if (res.ok) return as === 'json' ? await res.json() : await res.text();
+      last = new Error('HTTP ' + res.status);
+      const ra = +res.headers.get('retry-after');
+      await sleep(Math.min(60, ra > 0 ? ra : 5 * 2 ** attempt) * 1000);
+    } catch (e) { last = e; await sleep(3000 * 2 ** attempt); }
+  }
+  throw new NetworkError('Wikipedia nicht erreichbar: ' + last.message);
+}
+
+// All pages in one API request (at most 50 titles each).
+async function viaApi(titles) {
   const out = {};
   for (let i = 0; i < titles.length; i += 50) {
     const batch = titles.slice(i, i + 50);
-    const url = 'https://en.wikipedia.org/w/api.php?' + new URLSearchParams({
+    const json = await get('https://en.wikipedia.org/w/api.php?' + new URLSearchParams({
       action: 'query', prop: 'revisions', rvprop: 'content|timestamp', rvslots: 'main',
-      format: 'json', formatversion: '2', redirects: '1', titles: batch.join('|'),
-    });
-    let json, lastErr;
-    for (let attempt = 0; attempt < 4; attempt++) {
-      try {
-        const res = await fetch(url, { headers: { 'User-Agent': UA, 'Api-User-Agent': UA } });
-        if (!res.ok) throw new Error('HTTP ' + res.status);
-        json = await res.json();
-        break;
-      } catch (e) { lastErr = e; await new Promise(r => setTimeout(r, 2000 * 2 ** attempt)); }
-    }
-    if (!json) throw new Error('Wikipedia nicht erreichbar: ' + lastErr);
+      format: 'json', formatversion: '2', redirects: '1', maxlag: '5', titles: batch.join('|'),
+    }), 'json');
+    if (!json || !json.query) throw new NetworkError('Antwort ohne Seiten' + (json && json.error ? ': ' + json.error.code : ''));
     const back = {};
     for (const n of json.query.normalized || []) back[n.to] = n.from;
     for (const r of json.query.redirects || []) back[r.to] = back[r.from] || r.from;
@@ -61,13 +81,25 @@ async function fetchPages(titles) {
   return out;
 }
 
+// One page at a time from the cached raw view, slower but rarely throttled.
+async function viaRaw(titles) {
+  const out = {};
+  for (const t of titles) {
+    const text = await get('https://en.wikipedia.org/w/index.php?' + new URLSearchParams({ title: t.replace(/ /g, '_'), action: 'raw' }), 'text');
+    if (text && !/^#REDIRECT/i.test(text)) out[t] = { text, revised: null };
+    await sleep(700);
+  }
+  return out;
+}
+
 function readJson(f, fallback) {
   try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return fallback; }
 }
 
 export async function update() {
   const year = new Date(NOW).getUTCFullYear();
-  const years = [year, year + 1];
+  // From August on, next season's pages too (calendars come out in summer and autumn).
+  const years = new Date(NOW).getUTCMonth() >= 7 ? [year, year + 1] : [year];
   const jobs = SERIES.flatMap(cfg => years.map(y => ({ cfg, y, title: cfg.page(y) })));
   const pages = await fetchPages(jobs.map(j => j.title));
   const prev = readJson(path.join(OUT, 'races.json'), { events: [], sources: [] });
@@ -146,5 +178,9 @@ function validate(e) {
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
-  update().catch(e => { console.error(e.message); process.exit(1); });
+  update().catch(e => {
+    // No network: keep the last data and let the site deploy; anything else is a real error.
+    if (e instanceof NetworkError) { console.log('::warning::' + e.message + ' – letzter Stand bleibt.'); process.exit(0); }
+    console.error(e.message); process.exit(1);
+  });
 }

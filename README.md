@@ -54,6 +54,6 @@ scripts/wikitext.mjs    Kalendertabelle finden und lesen
 scripts/build.mjs       Tabelle → Rennen
 ```
 
-Wikimedia bittet automatisierte Abrufe um eine Kontaktangabe im User-Agent; sie lässt sich als Repository-Variable `WIKI_UA` setzen und im Workflow mit `env: WIKI_UA: ${{ vars.WIKI_UA }}` übergeben.
+Wikimedia bittet automatisierte Abrufe um eine Kontaktangabe im User-Agent und drosselt anonyme Abrufe stärker. Unter **Settings → Secrets and variables → Actions → Variables** lässt sich dafür `WIKI_UA` setzen, z. B. `langstrecken-tracker/1.0 (https://github.com/<benutzer>/langstrecken-tracker)`. Ist Wikipedia einmal nicht erreichbar, bleibt der letzte Stand stehen und die Seite wird trotzdem veröffentlicht.
 
 Termine: Wikipedia (CC BY-SA). Strecken: © OpenStreetMap-Mitwirkende (ODbL).

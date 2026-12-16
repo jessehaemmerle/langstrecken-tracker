@@ -21,6 +21,8 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      WIKI_UA: ${{ vars.WIKI_UA }}   # optional: Kontaktangabe für Wikimedia, siehe README
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
