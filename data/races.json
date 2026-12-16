@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T16:49:05.449Z",
+ "generated": "2026-12-16T17:00:41.250Z",
  "sources": [
   {
    "series": "WEC",
@@ -252,7 +252,7 @@
    "url": "https://en.wikipedia.org/wiki/2026_TCR_World_Tour",
    "revised": "2026-11-28T00:52:41Z",
    "status": "ok",
-   "events": 9
+   "events": 8
   },
   {
    "series": "TCRE",
@@ -263,7 +263,7 @@
    "url": "https://en.wikipedia.org/wiki/2026_TCR_Europe_Touring_Car_Series",
    "revised": "2026-11-02T11:22:51Z",
    "status": "ok",
-   "events": 7
+   "events": 6
   }
  ],
  "events": [
@@ -310,19 +310,19 @@
    "source": "2026 IMSA SportsCar Championship"
   },
   {
-   "id": "alms-2026-dubai-autodrome-01-31",
+   "id": "alms-2026-dubai-01-31",
    "series": [
     "ALMS"
    ],
    "seriesName": "Asian LMS",
    "cat": "lang",
-   "name": "4h Dubai Autodrome",
-   "short": "Dubai Autodrome",
+   "name": "4h Dubai",
+   "short": "Dubai",
    "title": "4 Hours of Dubai",
    "round": "3",
    "circuit": "Dubai Autodrome",
-   "circuitId": "dubai-autodrome",
-   "place": "Dubailand",
+   "circuitId": "dubai",
+   "place": "Dubai",
    "cc": "ae",
    "land": "VAE",
    "colors": [
@@ -331,10 +331,10 @@
     "#FF0000"
    ],
    "tz": "Asia/Dubai",
-   "lat": 25.050633,
-   "lon": 55.239128,
-   "len": null,
-   "turns": null,
+   "lat": 25.0497,
+   "lon": 55.2386,
+   "len": 5.39,
+   "turns": 16,
    "from": "2026-01-31",
    "to": "2026-02-01",
    "firstDay": "2026-01-31T08:00:00.000Z",
@@ -352,19 +352,19 @@
    "source": "2025–26 Asian Le Mans Series"
   },
   {
-   "id": "alms-2026-yas-marina-circuit-02-07",
+   "id": "alms-2026-yasmarina-02-07",
    "series": [
     "ALMS"
    ],
    "seriesName": "Asian LMS",
    "cat": "lang",
-   "name": "4h Yas Marina Circuit",
-   "short": "Yas Marina Circuit",
+   "name": "4h Abu Dhabi",
+   "short": "Abu Dhabi",
    "title": "4 Hours of Abu Dhabi",
    "round": "5",
    "circuit": "Yas Marina Circuit",
-   "circuitId": "yas-marina-circuit",
-   "place": "Yas Island",
+   "circuitId": "yasmarina",
+   "place": "Abu Dhabi",
    "cc": "ae",
    "land": "VAE",
    "colors": [
@@ -373,10 +373,10 @@
     "#FF0000"
    ],
    "tz": "Asia/Dubai",
-   "lat": 24.467222,
-   "lon": 54.603056,
-   "len": null,
-   "turns": null,
+   "lat": 24.4672,
+   "lon": 54.6031,
+   "len": 5.281,
+   "turns": 16,
    "from": "2026-02-07",
    "to": "2026-02-08",
    "firstDay": "2026-02-07T08:00:00.000Z",
@@ -562,19 +562,19 @@
    "source": "2026 Nürburgring Langstrecken-Serie"
   },
   {
-   "id": "tcre-2026-mugello-circuit-03-20",
+   "id": "tcre-2026-mugello-03-20",
    "series": [
     "TCRE"
    ],
    "seriesName": "TCR Europe",
    "cat": "tour",
-   "name": "TCR Europe Mugello Circuit",
-   "short": "Mugello Circuit",
+   "name": "TCR Europe Mugello",
+   "short": "Mugello",
    "title": null,
    "round": "1",
    "circuit": "Mugello Circuit",
-   "circuitId": "mugello-circuit",
-   "place": "",
+   "circuitId": "mugello",
+   "place": "Scarperia",
    "cc": "it",
    "land": "Italien",
    "colors": [
@@ -583,10 +583,10 @@
     "#CE2B37"
    ],
    "tz": "Europe/Rome",
-   "lat": null,
-   "lon": null,
-   "len": null,
-   "turns": null,
+   "lat": 43.9975,
+   "lon": 11.3719,
+   "len": 5.245,
+   "turns": 15,
    "from": "2026-03-20",
    "to": "2026-03-22",
    "firstDay": "2026-03-20T11:00:00.000Z",
@@ -729,19 +729,19 @@
    "source": "2026 IMSA SportsCar Championship"
   },
   {
-   "id": "24h-2026-mugello-circuit-03-22",
+   "id": "24h-2026-mugello-03-22",
    "series": [
     "24H"
    ],
    "seriesName": "24H Series",
    "cat": "lang",
-   "name": "12h Mugello Circuit",
-   "short": "Mugello Circuit",
+   "name": "12h Mugello",
+   "short": "Mugello",
    "title": "Michelin 12 Hours of Mugello",
    "round": "1",
    "circuit": "Mugello Circuit",
-   "circuitId": "mugello-circuit",
-   "place": "",
+   "circuitId": "mugello",
+   "place": "Scarperia",
    "cc": "it",
    "land": "Italien",
    "colors": [
@@ -750,10 +750,10 @@
     "#CE2B37"
    ],
    "tz": "Europe/Rome",
-   "lat": null,
-   "lon": null,
-   "len": null,
-   "turns": null,
+   "lat": 43.9975,
+   "lon": 11.3719,
+   "len": 5.245,
+   "turns": 15,
    "from": "2026-03-20",
    "to": "2026-03-22",
    "firstDay": "2026-03-20T11:00:00.000Z",
@@ -1398,19 +1398,19 @@
    "source": "2026 FIA World Endurance Championship"
   },
   {
-   "id": "tcr-2026-misano-world-circuit-05-10",
+   "id": "tcr-2026-misano-05-10",
    "series": [
     "TCR"
    ],
    "seriesName": "TCR World Tour",
    "cat": "tour",
-   "name": "TCR World Tour Misano World Circuit",
-   "short": "Misano World Circuit",
+   "name": "TCR World Tour Misano",
+   "short": "Misano",
    "title": "R1",
    "round": "1",
    "circuit": "Misano World Circuit",
-   "circuitId": "misano-world-circuit",
-   "place": "",
+   "circuitId": "misano",
+   "place": "Misano Adriatico",
    "cc": "it",
    "land": "Italien",
    "colors": [
@@ -1419,10 +1419,10 @@
     "#CE2B37"
    ],
    "tz": "Europe/Rome",
-   "lat": null,
-   "lon": null,
-   "len": null,
-   "turns": null,
+   "lat": 43.9617,
+   "lon": 12.6833,
+   "len": 4.226,
+   "turns": 16,
    "from": "2026-05-08",
    "to": "2026-05-10",
    "firstDay": "2026-05-08T10:00:00.000Z",
@@ -1734,19 +1734,19 @@
    "source": "2026 IMSA SportsCar Championship"
   },
   {
-   "id": "gtwc-2026-monza-circuit-05-31",
+   "id": "gtwc-2026-monza-05-31",
    "series": [
     "GTWC"
    ],
    "seriesName": "GTWC Endurance",
    "cat": "lang",
-   "name": "3h Autodromo Nazionale Monza",
-   "short": "Autodromo Nazionale Monza",
+   "name": "3h Monza",
+   "short": "Monza",
    "title": "3 Hours of Monza",
    "round": "2",
    "circuit": "Autodromo Nazionale Monza",
-   "circuitId": "monza-circuit",
-   "place": "",
+   "circuitId": "monza",
+   "place": "Monza",
    "cc": "it",
    "land": "Italien",
    "colors": [
@@ -1755,10 +1755,10 @@
     "#CE2B37"
    ],
    "tz": "Europe/Rome",
-   "lat": 45.620556,
-   "lon": 9.289444,
-   "len": null,
-   "turns": null,
+   "lat": 45.6156,
+   "lon": 9.2811,
+   "len": 5.793,
+   "turns": 11,
    "from": "2026-05-30",
    "to": "2026-05-31",
    "firstDay": "2026-05-30T10:00:00.000Z",
@@ -1985,19 +1985,19 @@
    "source": "2026 FIA World Endurance Championship"
   },
   {
-   "id": "tcr-2026-circuit-ricardo-tormo-06-14",
+   "id": "tcr-2026-valencia-06-14",
    "series": [
     "TCR"
    ],
    "seriesName": "TCR World Tour",
    "cat": "tour",
-   "name": "TCR World Tour Circuit Ricardo Tormo",
-   "short": "Circuit Ricardo Tormo",
+   "name": "TCR World Tour Valencia",
+   "short": "Valencia",
    "title": "R3",
    "round": "2",
    "circuit": "Circuit Ricardo Tormo",
-   "circuitId": "circuit-ricardo-tormo",
-   "place": "",
+   "circuitId": "valencia",
+   "place": "Cheste",
    "cc": "es",
    "land": "Spanien",
    "colors": [
@@ -2005,10 +2005,10 @@
     "#F1BF00"
    ],
    "tz": "Europe/Madrid",
-   "lat": null,
-   "lon": null,
-   "len": null,
-   "turns": null,
+   "lat": 39.4858,
+   "lon": -0.6303,
+   "len": 4.005,
+   "turns": 14,
    "from": "2026-06-12",
    "to": "2026-06-14",
    "firstDay": "2026-06-12T10:00:00.000Z",
@@ -2243,13 +2243,13 @@
    ],
    "seriesName": "TCR Europe",
    "cat": "tour",
-   "name": "TCR Europe Hungaroring",
-   "short": "Hungaroring",
+   "name": "TCR Europe Budapest",
+   "short": "Budapest",
    "title": null,
    "round": "4",
    "circuit": "Hungaroring",
    "circuitId": "hungaroring",
-   "place": "",
+   "place": "Mogyoród",
    "cc": "hu",
    "land": "Ungarn",
    "colors": [
@@ -2258,10 +2258,10 @@
     "#477050"
    ],
    "tz": "Europe/Budapest",
-   "lat": null,
-   "lon": null,
-   "len": null,
-   "turns": null,
+   "lat": 47.5789,
+   "lon": 19.2486,
+   "len": 4.381,
+   "turns": 14,
    "from": "2026-07-03",
    "to": "2026-07-05",
    "firstDay": "2026-07-03T10:00:00.000Z",
@@ -2530,19 +2530,19 @@
    "source": "2026 Supercars Championship"
   },
   {
-   "id": "tcr-2026-circuito-internacional-de-vila-real-07-12",
+   "id": "tcr-2026-vilareal-07-12",
    "series": [
     "TCR"
    ],
    "seriesName": "TCR World Tour",
    "cat": "tour",
-   "name": "TCR World Tour Circuito Internacional de Vila Real",
-   "short": "Circuito Internacional de Vila Real",
+   "name": "TCR World Tour Vila Real",
+   "short": "Vila Real",
    "title": "R8",
    "round": "4",
    "circuit": "Circuito Internacional de Vila Real",
-   "circuitId": "circuito-internacional-de-vila-real",
-   "place": "",
+   "circuitId": "vilareal",
+   "place": "Vila Real",
    "cc": "pt",
    "land": "Portugal",
    "colors": [
@@ -2551,9 +2551,9 @@
     "#FFE900"
    ],
    "tz": "Europe/Lisbon",
-   "lat": null,
-   "lon": null,
-   "len": null,
+   "lat": 41.2875,
+   "lon": -7.7392,
+   "len": 4.785,
    "turns": null,
    "from": "2026-07-11",
    "to": "2026-07-12",
@@ -2996,8 +2996,8 @@
    ],
    "seriesName": "Supercars",
    "cat": "tour",
-   "name": "Supercars Queensland Raceway",
-   "short": "Queensland Raceway",
+   "name": "Supercars Queensland",
+   "short": "Queensland",
    "title": "Ipswich Super 440",
    "round": "9",
    "circuit": "Queensland Raceway",
@@ -3576,19 +3576,19 @@
    "source": "2026 IMSA SportsCar Championship"
   },
   {
-   "id": "tcre-2026-autodromo-nazionale-monza-09-25",
+   "id": "tcre-2026-monza-09-25",
    "series": [
     "TCRE"
    ],
    "seriesName": "TCR Europe",
    "cat": "tour",
-   "name": "TCR Europe Autodromo Nazionale Monza",
-   "short": "Autodromo Nazionale Monza",
+   "name": "TCR Europe Monza",
+   "short": "Monza",
    "title": null,
    "round": "5",
    "circuit": "Autodromo Nazionale Monza",
-   "circuitId": "autodromo-nazionale-monza",
-   "place": "",
+   "circuitId": "monza",
+   "place": "Monza",
    "cc": "it",
    "land": "Italien",
    "colors": [
@@ -3597,10 +3597,10 @@
     "#CE2B37"
    ],
    "tz": "Europe/Rome",
-   "lat": null,
-   "lon": null,
-   "len": null,
-   "turns": null,
+   "lat": 45.6156,
+   "lon": 9.2811,
+   "len": 5.793,
+   "turns": 11,
    "from": "2026-09-25",
    "to": "2026-09-27",
    "firstDay": "2026-09-25T10:00:00.000Z",
@@ -3743,19 +3743,19 @@
    "source": "2026 IMSA SportsCar Championship"
   },
   {
-   "id": "tcr-2026-inje-speedium-10-04",
+   "id": "tcr-2026-inje-10-04",
    "series": [
     "TCR"
    ],
    "seriesName": "TCR World Tour",
    "cat": "tour",
-   "name": "TCR World Tour Inje Speedium",
-   "short": "Inje Speedium",
+   "name": "TCR World Tour Inje",
+   "short": "Inje",
    "title": "R10",
    "round": "5",
    "circuit": "Inje Speedium",
-   "circuitId": "inje-speedium",
-   "place": "",
+   "circuitId": "inje",
+   "place": "Inje",
    "cc": "kr",
    "land": "Südkorea",
    "colors": [
@@ -3764,9 +3764,9 @@
     "#2B57D6"
    ],
    "tz": "Asia/Seoul",
-   "lat": null,
-   "lon": null,
-   "len": null,
+   "lat": 38.0006,
+   "lon": 128.2911,
+   "len": 3.908,
    "turns": null,
    "from": "2026-10-02",
    "to": "2026-10-04",
@@ -4079,19 +4079,19 @@
    "source": "2026 GT World Challenge Europe Endurance Cup"
   },
   {
-   "id": "tcr-2026-chengdu-tianfu-international-circuit-10-18",
+   "id": "tcr-2026-chengdu-10-18",
    "series": [
     "TCR"
    ],
    "seriesName": "TCR World Tour",
    "cat": "tour",
-   "name": "TCR World Tour Chengdu Tianfu International Circuit",
-   "short": "Chengdu Tianfu International Circuit",
+   "name": "TCR World Tour Chengdu",
+   "short": "Chengdu",
    "title": "R13",
    "round": "6",
    "circuit": "Chengdu Tianfu International Circuit",
-   "circuitId": "chengdu-tianfu-international-circuit",
-   "place": "",
+   "circuitId": "chengdu",
+   "place": "Chengdu",
    "cc": "cn",
    "land": "China",
    "colors": [
@@ -4099,8 +4099,8 @@
     "#FFFF00"
    ],
    "tz": "Asia/Shanghai",
-   "lat": null,
-   "lon": null,
+   "lat": 30.36,
+   "lon": 104.11,
    "len": null,
    "turns": null,
    "from": "2026-10-16",
@@ -4190,48 +4190,6 @@
    "firstDay": "2026-10-23T10:00:00.000Z",
    "start": "2026-10-23T13:00:00.000Z",
    "end": "2026-10-25T14:30:00.000Z",
-   "hours": 0.5,
-   "hoursKnown": true,
-   "races": 2,
-   "raceHours": 1,
-   "touring": true,
-   "estimated": true,
-   "classes": "TCR",
-   "url": "https://www.tcr-europe.com",
-   "year": 2026,
-   "source": "2026 TCR Europe Touring Car Series"
-  },
-  {
-   "id": "tcre-2026--10-23",
-   "series": [
-    "TCRE",
-    "TCR"
-   ],
-   "seriesName": "TCR Europe · TCR World Tour",
-   "cat": "tour",
-   "name": "TCR Europe ",
-   "short": "",
-   "title": null,
-   "round": "6",
-   "circuit": "",
-   "circuitId": "",
-   "place": "",
-   "cc": "xx",
-   "land": "XX",
-   "colors": [
-    "#FFFFFF",
-    "#8A8F98"
-   ],
-   "tz": "UTC",
-   "lat": null,
-   "lon": null,
-   "len": null,
-   "turns": null,
-   "from": "2026-10-23",
-   "to": "2026-10-25",
-   "firstDay": "2026-10-23T12:00:00.000Z",
-   "start": "2026-10-23T15:00:00.000Z",
-   "end": "2026-10-25T15:30:00.000Z",
    "hours": 0.5,
    "hoursKnown": true,
    "races": 2,
@@ -4368,19 +4326,19 @@
    "source": "2026 Super Taikyu Series"
   },
   {
-   "id": "tcr-2026-zhejiang-international-circuit-10-25",
+   "id": "tcr-2026-zhejiang-10-25",
    "series": [
     "TCR"
    ],
    "seriesName": "TCR World Tour",
    "cat": "tour",
-   "name": "TCR World Tour rowspan=3 nowrap| Zhejiang International Circuit",
-   "short": "rowspan=3 nowrap| Zhejiang International Circuit",
+   "name": "TCR World Tour Zhejiang",
+   "short": "Zhejiang",
    "title": "R16",
    "round": "7",
-   "circuit": "rowspan=3 nowrap| Zhejiang International Circuit",
-   "circuitId": "zhejiang-international-circuit",
-   "place": "",
+   "circuit": "Zhejiang International Circuit",
+   "circuitId": "zhejiang",
+   "place": "Shaoxing",
    "cc": "cn",
    "land": "China",
    "colors": [
@@ -4388,9 +4346,9 @@
     "#FFFF00"
    ],
    "tz": "Asia/Shanghai",
-   "lat": null,
-   "lon": null,
-   "len": null,
+   "lat": 30.0811,
+   "lon": 120.5853,
+   "len": 3.2,
    "turns": null,
    "from": "2026-10-23",
    "to": "2026-10-25",
@@ -4492,18 +4450,18 @@
    "source": "2026 Supercars Championship"
   },
   {
-   "id": "wec-2026-monza-circuit-11-08",
+   "id": "wec-2026-monza-11-08",
    "series": [
     "WEC"
    ],
    "seriesName": "FIA WEC",
    "cat": "lang",
-   "name": "6h Monza Circuit",
-   "short": "Monza Circuit",
+   "name": "6h Monza",
+   "short": "Monza",
    "title": "6 Hours of Monza",
    "round": "8",
-   "circuit": "Monza Circuit",
-   "circuitId": "monza-circuit",
+   "circuit": "Autodromo Nazionale Monza",
+   "circuitId": "monza",
    "place": "Monza",
    "cc": "it",
    "land": "Italien",
@@ -4513,10 +4471,10 @@
     "#CE2B37"
    ],
    "tz": "Europe/Rome",
-   "lat": null,
-   "lon": null,
-   "len": null,
-   "turns": null,
+   "lat": 45.6156,
+   "lon": 9.2811,
+   "len": 5.793,
+   "turns": 11,
    "from": "2026-11-08",
    "to": "2026-11-08",
    "firstDay": "2026-11-08T11:00:00.000Z",
@@ -4617,19 +4575,19 @@
    "source": "2026 Super Taikyu Series"
   },
   {
-   "id": "tcr-2026-guia-circuit-11-22",
+   "id": "tcr-2026-macau-11-22",
    "series": [
     "TCR"
    ],
    "seriesName": "TCR World Tour",
    "cat": "tour",
-   "name": "TCR World Tour Guia Circuit",
-   "short": "Guia Circuit",
+   "name": "TCR World Tour Macau",
+   "short": "Macau",
    "title": "R19",
    "round": "8",
    "circuit": "Guia Circuit",
-   "circuitId": "guia-circuit",
-   "place": "",
+   "circuitId": "macau",
+   "place": "Macau",
    "cc": "mo",
    "land": "Macau",
    "colors": [
@@ -4638,9 +4596,9 @@
     "#FBD116"
    ],
    "tz": "Asia/Macau",
-   "lat": null,
-   "lon": null,
-   "len": null,
+   "lat": 22.1972,
+   "lon": 113.5586,
+   "len": 6.12,
    "turns": null,
    "from": "2026-11-19",
    "to": "2026-11-22",
