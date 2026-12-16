@@ -138,3 +138,11 @@ test('a short row still uses up rowspans to its right', () => {
   const g = parseTable('{|\n! A !! B !! C\n|-\n| a1 || b1 || rowspan="2" | c12\n|-\n| a2\n|-\n| a3 || b3 || c3\n|}');
   assert.deepEqual(g.map(r => r.map(c => c.text.trim())), [['A', 'B', 'C'], ['a1', 'b1', 'c12'], ['a2', '', 'c12'], ['a3', 'b3', 'c3']]);
 });
+
+test('bare nowrap attribute and short names for circuits we do not know', async () => {
+  assert.equal(splitCell(' rowspan=3 nowrap|[[Zhejiang International Circuit]]').text, '[[Zhejiang International Circuit]]');
+  assert.equal(splitCell(' rowspan=3 nowrap|x').rowspan, 3);
+  const { shortName } = await import('../scripts/build.mjs');
+  assert.equal(shortName('Autodromo Nazionale Monza'), 'Monza');
+  assert.equal(shortName('Circuito Internacional de Vila Real'), 'Vila Real');
+});

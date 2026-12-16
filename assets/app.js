@@ -32,10 +32,11 @@ async function load(first) {
 
 const all = () => (S.data ? S.data.events : []);
 const matches = e => (S.cat === 'alle' || e.cat === S.cat) && (!S.series || e.series.includes(S.series));
+// Series with races in the season on show, endurance first, then by number of races.
 const seriesList = () => {
   const m = new Map();
-  for (const e of all()) e.series.forEach((id, i) => { if (!m.has(id)) m.set(id, { id, name: e.seriesName.split(' · ')[i] || id, cat: e.cat, n: 0 }); m.get(id).n++; });
-  return [...m.values()].filter(s => S.cat === 'alle' || s.cat === S.cat);
+  for (const e of seasonOf(all(), Date.now()).events) e.series.forEach((id, i) => { if (!m.has(id)) m.set(id, { id, name: e.seriesName.split(' · ')[i] || id, cat: e.cat, n: 0 }); m.get(id).n++; });
+  return [...m.values()].filter(s => S.cat === 'alle' || s.cat === S.cat).sort((a, b) => (a.cat === b.cat ? b.n - a.n : a.cat === 'lang' ? -1 : 1));
 };
 const yearOf = ms => +fmt(ms, TZ, { year: 'numeric' });
 // The season on show: the year of the next race; finished races of earlier years drop out.

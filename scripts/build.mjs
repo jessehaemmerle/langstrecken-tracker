@@ -69,6 +69,7 @@ export function buildSeries(cfg, wikitext, year) {
     } else dates = parseDateRange(cell(col.date)(r), yearFor);
     if (!dates) continue;
     const raceName = clean(raw.race);
+    if (!clean(raw.circuit)) continue;
     if (/prologue|test day|official test|\btest\b/i.test(raceName)) continue;
     if (col.series >= 0 && !/endurance/i.test(clean(raw.series))) continue;
     if (/^\d+$/.test(raceName) && col.race >= 0 && col.race !== col.circuit) raw.race = '';
@@ -97,7 +98,7 @@ function makeEvent(cfg, g, pins, year) {
   const circuitText = clean(first.circuit), link = firstLink(first.circuit), locText = clean(first.location);
   const known = findCircuit([circuitText, link, locText]);
   const flag = flagCode(first.circuit) || flagCode(first.race) || flagCode(first.location);
-  const pin = (link && pins[link.toLowerCase()]) || pins[circuitText.toLowerCase()] || null;
+  const pin = (link && pins[link.toLowerCase()]) || pins[circuitText.toLowerCase()] || fuzzyPin(pins, [link, circuitText, locText]);
   const cc = known ? known.cc : (FLAG_CC[(flag || '').toLowerCase()] || cfg.defaultCc || 'xx');
   const lat = known ? known.lat : pin ? pin.lat : null, lon = known ? known.lon : pin ? pin.lon : null;
   const tz = known ? known.tz : zoneFor(cc, lon ?? 0, lat ?? 0);
@@ -135,7 +136,7 @@ function makeEvent(cfg, g, pins, year) {
   return {
     id: `${cfg.id}-${year}-${circuitId}-${raceDay.slice(5)}`.toLowerCase(),
     series: [cfg.id], seriesName: cfg.name, cat: cfg.cat,
-    name, short: known ? known.short : circuitText.split(',')[0],
+    name, short: known ? known.short : shortName(circuitText),
     title: raceName || null,
     round: clean(first.round) || null,
     circuit: known ? known.name : circuitText.split(',')[0], circuitId, place: known ? known.place : (locText.split(',')[0] || ''),
@@ -150,11 +151,24 @@ function makeEvent(cfg, g, pins, year) {
   };
 }
 
+// Map pin whose label or link appears in the circuit's names (e.g. "Mugello" in "Mugello Circuit").
+function fuzzyPin(pins, names) {
+  const hay = names.filter(Boolean).map(n => n.toLowerCase());
+  const key = Object.keys(pins).filter(k => k.length >= 4).sort((a, b) => b.length - a.length).find(k => hay.some(h => h.includes(k) || k.includes(h)));
+  return key ? pins[key] : null;
+}
+
+// "Autodromo Nazionale Monza" -> "Monza", "Circuit Ricardo Tormo" -> "Ricardo Tormo".
+export function shortName(s) {
+  const t = s.split(',')[0].replace(/\(.*?\)/g, '').replace(/\b(circuit(o)?( de| of| di)?|autodromo|autódromo|international(e)?|internazionale|internacional|nazionale|motor ?racing|motorsport(s)? park|raceway|speedway|racing course|race ?track|world|grand prix|gp|park|ring\b(?=.)|de la|del|de)\b/gi, ' ').replace(/\s+/g, ' ').trim();
+  return t || s.split(',')[0].trim();
+}
+
 const allLinks = s => [...stripRefs(s || '').matchAll(/\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|[^\]]*)?\]\]/g)].map(m => m[1].trim());
 
 // German, compact names like the widget: "6h Spa", "24h Le Mans", "DTM Norisring".
 function displayName(cfg, raceName, known, circuitText, hours, hoursKnown) {
-  const place = known ? known.short : circuitText.split(',')[0];
+  const place = known ? known.short : shortName(circuitText);
   const label = cfg.id === 'SC' ? 'Supercars' : cfg.name;
   if (/petit le mans/i.test(raceName)) return 'Petit Le Mans';
   if (/1812/.test(raceName)) return '1812 km Katar';

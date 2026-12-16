@@ -43,7 +43,8 @@ const openDepth = s => {
 // "rowspan="3" align=center | text" -> attributes + content.
 export function splitCell(raw) {
   const parts = splitTop(raw, '|');
-  if (parts.length > 1 && /^\s*([\w-]+\s*=\s*("[^"]*"|'[^']*'|[^\s|]+)\s*)+$/.test(parts[0])) {
+  const ATTR = /^\s*(([\w-]+\s*=\s*("[^"]*"|'[^']*'|[^\s|]+)|nowrap|bgcolor|class)\s*)+$/i;
+  if (parts.length > 1 && ATTR.test(parts[0]) && /=/.test(parts[0]) || parts.length > 1 && /^\s*nowrap\s*$/i.test(parts[0])) {
     const attrs = parts[0];
     const num = k => { const m = attrs.match(new RegExp(k + '\\s*=\\s*["\']?(\\d+)')); return m ? +m[1] : 1; };
     return { rowspan: num('rowspan'), colspan: num('colspan'), text: parts.slice(1).join('|') };

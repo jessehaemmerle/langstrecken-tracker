@@ -91,15 +91,17 @@ export function simplify(p, tol) {
   return p.filter((_, i) => keep[i]);
 }
 
+// Overpass asks for few parallel requests; it answers overload with XML/HTML or 429, so wait and retry.
 async function overpass(lat, lon, radius) {
   const q = `[out:json][timeout:60];way["highway"="raceway"](around:${radius},${lat},${lon});out body geom;`;
   let last;
-  for (const url of ENDPOINTS) {
+  for (const [i, url] of [ENDPOINTS[0], ENDPOINTS[0], ...ENDPOINTS.slice(1)].entries()) {
     try {
       const res = await fetch(url, { method: 'POST', headers: { 'User-Agent': UA, 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'data=' + encodeURIComponent(q), signal: AbortSignal.timeout(70000) });
-      if (!res.ok) throw new Error('HTTP ' + res.status);
-      return await res.json();
-    } catch (e) { last = e; await new Promise(r => setTimeout(r, 3000)); }
+      const text = await res.text();
+      if (!res.ok || !text.trimStart().startsWith('{')) throw new Error(res.ok ? 'Overpass ausgelastet' : 'HTTP ' + res.status);
+      return JSON.parse(text);
+    } catch (e) { last = e; await new Promise(r => setTimeout(r, i === 0 ? 15000 : 3000)); }
   }
   throw last;
 }
@@ -110,7 +112,8 @@ async function main() {
   const tracks = JSON.parse(fs.readFileSync(tracksFile, 'utf8'));
   const missing = fs.existsSync(missFile) ? JSON.parse(fs.readFileSync(missFile, 'utf8')) : {};
   const now = Date.now();
-  const wanted = [...new Map(races.events.filter(e => e.lat != null && !tracks[e.circuitId]).map(e => [e.circuitId, e])).values()]
+  // Circuits of coming races first; finished ones are not needed any more.
+  const wanted = [...new Map(races.events.filter(e => e.lat != null && !tracks[e.circuitId] && Date.parse(e.end) > now).sort((a, b) => a.start.localeCompare(b.start)).map(e => [e.circuitId, e])).values()]
     .filter(e => !missing[e.circuitId] || now - Date.parse(missing[e.circuitId].tried) > RETRY_DAYS * 864e5)
     .slice(0, PER_RUN);
   let added = 0;
@@ -128,7 +131,7 @@ async function main() {
     } catch (err) {
       console.log(`! ${e.circuitId}: ${err.message}`);
     }
-    await new Promise(r => setTimeout(r, 1500));
+    await new Promise(r => setTimeout(r, 5000));
   }
   if (added) fs.writeFileSync(tracksFile, JSON.stringify(tracks, null, 1) + '\n');
   fs.writeFileSync(missFile, JSON.stringify(missing, null, 1) + '\n');
