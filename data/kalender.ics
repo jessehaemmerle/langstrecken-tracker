@@ -8,8 +8,1259 @@ X-WR-TIMEZONE:Europe/Vienna
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:imsa-2026-daytona-01-24@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260124T184000Z
+DTEND:20260125T184000Z
+SUMMARY:24h Daytona · IMSA
+LOCATION:Daytona International Speedway\, USA
+DESCRIPTION:IMSA · Runde 1\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/24_Hours_of_Daytona
+URL:https://en.wikipedia.org/wiki/24_Hours_of_Daytona
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:alms-2026-dubai-autodrome-01-31@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260131T080000Z
+DTEND:20260201T120000Z
+SUMMARY:4h Dubai Autodrome · Asian LMS
+LOCATION:Dubai Autodrome\, VAE
+DESCRIPTION:Asian LMS · Runde 3\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://en.wikipedia.org/wiki/4_Hours_of_Dubai
+URL:https://en.wikipedia.org/wiki/4_Hours_of_Dubai
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:alms-2026-yas-marina-circuit-02-07@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260207T080000Z
+DTEND:20260208T120000Z
+SUMMARY:4h Yas Marina Circuit · Asian LMS
+LOCATION:Yas Marina Circuit\, VAE
+DESCRIPTION:Asian LMS · Runde 5\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://en.wikipedia.org/wiki/4_Hours_of_Abu_Dh
+ abi
+URL:https://en.wikipedia.org/wiki/4_Hours_of_Abu_Dhabi
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-2026-bathurst-02-15@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260214T184500Z
+DTEND:20260215T064500Z
+SUMMARY:12h Bathurst · IGTC
+LOCATION:Mount Panorama Circuit\, Australien
+DESCRIPTION:IGTC · Runde 1\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/Bathurst_12_Hour
+URL:https://en.wikipedia.org/wiki/Bathurst_12_Hour
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2026-sydneymp-02-21@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260221T020000Z
+DTEND:20260222T043000Z
+SUMMARY:Sydney 500 · Supercars
+LOCATION:Sydney Motorsport Park\, Australien
+DESCRIPTION:Supercars · Runde 1\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://www.supercars.com
+URL:https://www.supercars.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2026-albertpark-03-06@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260306T020000Z
+DTEND:20260308T043000Z
+SUMMARY:Supercars Melbourne · Supercars
+LOCATION:Albert Park Circuit\, Australien
+DESCRIPTION:Supercars · Runde 2\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://en.wikipedia.org/wiki/Melbourne_SuperSp
+ rint
+URL:https://en.wikipedia.org/wiki/Melbourne_SuperSprint
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:nls-2026-nordschleife-03-14@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260314T110000Z
+DTEND:20260314T150000Z
+SUMMARY:4h Nürburgring · NLS
+LOCATION:Nürburgring Nordschleife\, Deutschland
+DESCRIPTION:NLS · Runde 1\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.nls.de
+URL:https://www.nls.de
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:tcre-2026-mugello-circuit-03-20@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260320T140000Z
+DTEND:20260322T143000Z
+SUMMARY:TCR Europe Mugello Circuit · TCR Europe
+LOCATION:Mugello Circuit\, Italien
+DESCRIPTION:TCR Europe · Runde 1\nStartzeit geschätzt\, die Veranstalter
+  bestätigen sie später.\nhttps://www.tcr-europe.com
+URL:https://www.tcr-europe.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:stai-2026-motegi-03-21@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260321T020000Z
+DTEND:20260322T060000Z
+SUMMARY:4h Motegi · Super Taikyu
+LOCATION:Mobility Resort Motegi\, Japan
+DESCRIPTION:Super Taikyu · Runde 1\nStartzeit geschätzt\, die Veranstalt
+ er bestätigen sie später.\nhttps://supertaikyu.com
+URL:https://supertaikyu.com
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:nls-2026-nordschleife-03-21@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260321T110000Z
+DTEND:20260321T150000Z
+SUMMARY:4h Nürburgring · NLS
+LOCATION:Nürburgring Nordschleife\, Deutschland
+DESCRIPTION:NLS · Runde 2\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.nls.de
+URL:https://www.nls.de
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2026-sebring-03-21@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260321T144000Z
+DTEND:20260322T024000Z
+SUMMARY:12h Sebring · IMSA
+LOCATION:Sebring International Raceway\, USA
+DESCRIPTION:IMSA · Runde 2\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/12_Hours_of_Sebring
+URL:https://en.wikipedia.org/wiki/12_Hours_of_Sebring
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:24h-2026-mugello-circuit-03-22@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260322T110000Z
+DTEND:20260322T230000Z
+SUMMARY:12h Mugello Circuit · 24H Series
+LOCATION:Mugello Circuit\, Italien
+DESCRIPTION:24H Series · Runde 1\nStartzeit geschätzt\, die Veranstalter
+  bestätigen sie später.\nhttps://en.wikipedia.org/wiki/12_Hours_of_Muge
+ llo
+URL:https://en.wikipedia.org/wiki/12_Hours_of_Mugello
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2026-taupo-04-11@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260411T010000Z
+DTEND:20260411T020000Z
+SUMMARY:Supercars Taupō · Supercars
+LOCATION:Taupō International Motorsport Park\, Neuseeland
+DESCRIPTION:Supercars · Runde 3\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://www.supercars.com
+URL:https://www.supercars.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:nls-2026-nordschleife-04-11@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260411T100000Z
+DTEND:20260411T140000Z
+SUMMARY:4h Nürburgring · NLS
+LOCATION:Nürburgring Nordschleife\, Deutschland
+DESCRIPTION:NLS · Runde 3\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.nls.de
+URL:https://www.nls.de
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2026-barcelona-04-12@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260412T100000Z
+DTEND:20260412T140000Z
+SUMMARY:4h Barcelona · ELMS
+LOCATION:Circuit de Barcelona-Catalunya\, Spanien
+DESCRIPTION:ELMS · Runde 1\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/4_Hours_of_Barcelona
+URL:https://en.wikipedia.org/wiki/4_Hours_of_Barcelona
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-2026-paulricard-04-12@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260412T100000Z
+DTEND:20260412T160000Z
+SUMMARY:6h Le Castellet · GTWC Endurance
+LOCATION:Circuit Paul Ricard\, Frankreich
+DESCRIPTION:GTWC Endurance · Runde 1\nStartzeit geschätzt\, die Veransta
+ lter bestätigen sie später.\nhttps://en.wikipedia.org/wiki/4_Hours_of_L
+ e_Castellet
+URL:https://en.wikipedia.org/wiki/4_Hours_of_Le_Castellet
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2026-christchurch-04-18@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260418T010000Z
+DTEND:20260419T033000Z
+SUMMARY:Supercars Christchurch · Supercars
+LOCATION:Euromarque Motorsport Park\, Neuseeland
+DESCRIPTION:Supercars · Runde 4\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://www.supercars.com
+URL:https://www.supercars.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:nls-2026-nordschleife-04-18@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260418T100000Z
+DTEND:20260419T140000Z
+SUMMARY:4h Nürburgring · NLS
+LOCATION:Nürburgring Nordschleife\, Deutschland
+DESCRIPTION:NLS · Runde 4\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.nls.de
+URL:https://www.nls.de
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2026-longbeach-04-18@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260418T200500Z
+DTEND:20260418T214500Z
+SUMMARY:IMSA Long Beach · IMSA
+LOCATION:Long Beach Street Circuit\, USA
+DESCRIPTION:IMSA · Runde 3\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/Grand_Prix_of_Long_Be
+ ach_(IMSA)
+URL:https://en.wikipedia.org/wiki/Grand_Prix_of_Long_Beach_(IMSA)
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:stai-2026-suzuka-04-19@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260419T020000Z
+DTEND:20260419T070000Z
+SUMMARY:5h Suzuka · Super Taikyu
+LOCATION:Suzuka Circuit\, Japan
+DESCRIPTION:Super Taikyu · Runde 2\nStartzeit geschätzt\, die Veranstalt
+ er bestätigen sie später.\nhttps://supertaikyu.com
+URL:https://supertaikyu.com
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:24h-2026-spa-04-19@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260419T100000Z
+DTEND:20260419T220000Z
+SUMMARY:12h Spa · 24H Series
+LOCATION:Circuit de Spa-Francorchamps\, Belgien
+DESCRIPTION:24H Series · Runde 2\nStartzeit geschätzt\, die Veranstalter
+  bestätigen sie später.\nhttps://en.wikipedia.org/wiki/12_Hours_of_Spa-
+ Francorchamps
+URL:https://en.wikipedia.org/wiki/12_Hours_of_Spa-Francorchamps
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2026-imola-04-19@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260419T110000Z
+DTEND:20260419T170000Z
+SUMMARY:6h Imola · FIA WEC
+LOCATION:Autodromo Enzo e Dino Ferrari\, Italien
+DESCRIPTION:FIA WEC · Runde 1\nStartzeit geschätzt\, die Veranstalter be
+ stätigen sie später.\nhttps://en.wikipedia.org/wiki/6_Hours_of_Imola
+URL:https://en.wikipedia.org/wiki/6_Hours_of_Imola
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2026-doningtonnat-04-19@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260419T110000Z
+DTEND:20260419T163000Z
+SUMMARY:BTCC Donington · BTCC
+LOCATION:Donington Park (National)\, Großbritannien
+DESCRIPTION:BTCC · Runde 1\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.btcc.net
+URL:https://www.btcc.net
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2026-redbullring-04-25@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260425T113000Z
+DTEND:20260426T123000Z
+SUMMARY:DTM Spielberg · DTM
+LOCATION:Red Bull Ring\, Österreich
+DESCRIPTION:DTM · Runde 1\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.dtm.com
+URL:https://www.dtm.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2026-paulricard-05-03@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260503T153000Z
+DTEND:20260503T193000Z
+SUMMARY:4h Le Castellet · ELMS
+LOCATION:Circuit Paul Ricard\, Frankreich
+DESCRIPTION:ELMS · Runde 2\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/6_Hours_of_Castellet
+URL:https://en.wikipedia.org/wiki/6_Hours_of_Castellet
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2026-lagunaseca-05-03@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260503T210000Z
+DTEND:20260503T234000Z
+SUMMARY:IMSA Laguna Seca · IMSA
+LOCATION:WeatherTech Raceway Laguna Seca\, USA
+DESCRIPTION:IMSA · Runde 4\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.imsa.com
+URL:https://www.imsa.com
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2026-spa-05-09@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260509T110000Z
+DTEND:20260509T170000Z
+SUMMARY:6h Spa · FIA WEC
+LOCATION:Circuit de Spa-Francorchamps\, Belgien
+DESCRIPTION:FIA WEC · Runde 2\nStartzeit geschätzt\, die Veranstalter be
+ stätigen sie später.\nhttps://en.wikipedia.org/wiki/6_Hours_of_Spa-Fran
+ corchamps
+URL:https://en.wikipedia.org/wiki/6_Hours_of_Spa-Francorchamps
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:tcr-2026-misano-world-circuit-05-10@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260510T100000Z
+DTEND:20260510T150000Z
+SUMMARY:TCR World Tour Misano World Circuit · TCR World Tour
+LOCATION:Misano World Circuit\, Italien
+DESCRIPTION:TCR World Tour · Runde 1\nStartzeit geschätzt\, die Veransta
+ lter bestätigen sie später.\nhttps://www.tcr-worldtour.com
+URL:https://www.tcr-worldtour.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2026-brandsindy-05-10@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260510T110000Z
+DTEND:20260510T163000Z
+SUMMARY:BTCC Brands Hatch · BTCC
+LOCATION:Brands Hatch (Indy)\, Großbritannien
+DESCRIPTION:BTCC · Runde 2\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.btcc.net
+URL:https://www.btcc.net
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:tcre-2026-spa-05-15@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260515T130000Z
+DTEND:20260517T133000Z
+SUMMARY:TCR Europe Spa · TCR Europe
+LOCATION:Circuit de Spa-Francorchamps\, Belgien
+DESCRIPTION:TCR Europe · Runde 2\nStartzeit geschätzt\, die Veranstalter
+  bestätigen sie später.\nhttps://www.tcr-europe.com
+URL:https://www.tcr-europe.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-2026-nordschleife-05-16@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260516T130000Z
+DTEND:20260517T130000Z
+SUMMARY:24h Nürburgring · IGTC
+LOCATION:Nürburgring Nordschleife\, Deutschland
+DESCRIPTION:IGTC · Runde 2\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/N%C3%BCrburgring_24_H
+ ours
+URL:https://en.wikipedia.org/wiki/N%C3%BCrburgring_24_Hours
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2026-symmons-05-23@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260523T030000Z
+DTEND:20260524T053000Z
+SUMMARY:Supercars Tasmanien · Supercars
+LOCATION:Symmons Plains Raceway\, Australien
+DESCRIPTION:Supercars · Runde 5\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://www.supercars.com
+URL:https://www.supercars.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2026-zandvoort-05-23@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260523T113000Z
+DTEND:20260524T123000Z
+SUMMARY:DTM Zandvoort · DTM
+LOCATION:Circuit Zandvoort\, Niederlande
+DESCRIPTION:DTM · Runde 2\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.dtm.com
+URL:https://www.dtm.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2026-snetterton-05-24@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260524T110000Z
+DTEND:20260524T163000Z
+SUMMARY:BTCC Snetterton · BTCC
+LOCATION:Snetterton Circuit\, Großbritannien
+DESCRIPTION:BTCC · Runde 3\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.btcc.net
+URL:https://www.btcc.net
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2026-detroit-05-30@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260530T190500Z
+DTEND:20260530T204500Z
+SUMMARY:IMSA Detroit · IMSA
+LOCATION:Detroit Street Circuit\, USA
+DESCRIPTION:IMSA · Runde 5\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/Detroit_Grand_Prix_(I
+ ndyCar)
+URL:https://en.wikipedia.org/wiki/Detroit_Grand_Prix_(IndyCar)
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-2026-monza-circuit-05-31@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260531T130000Z
+DTEND:20260531T160000Z
+SUMMARY:3h Autodromo Nazionale Monza · GTWC Endurance
+LOCATION:Autodromo Nazionale Monza\, Italien
+DESCRIPTION:GTWC Endurance · Runde 2\nStartzeit geschätzt\, die Veransta
+ lter bestätigen sie später.\nhttps://www.gt-world-challenge-europe.com
+URL:https://www.gt-world-challenge-europe.com
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:tcre-2026-paulricard-06-05@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260605T130000Z
+DTEND:20260607T133000Z
+SUMMARY:TCR Europe Le Castellet · TCR Europe
+LOCATION:Circuit Paul Ricard\, Frankreich
+DESCRIPTION:TCR Europe · Runde 3\nStartzeit geschätzt\, die Veranstalter
+  bestätigen sie später.\nhttps://www.tcr-europe.com
+URL:https://www.tcr-europe.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:stai-2026-fuji-06-06@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260606T060000Z
+DTEND:20260607T060000Z
+SUMMARY:24h Fuji · Super Taikyu
+LOCATION:Fuji Speedway\, Japan
+DESCRIPTION:Super Taikyu · Runde 3\nStartzeit geschätzt\, die Veranstalt
+ er bestätigen sie später.\nhttps://en.wikipedia.org/wiki/Fuji_24_Hours
+URL:https://en.wikipedia.org/wiki/Fuji_24_Hours
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:24h-2026-paulricard-06-07@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260607T100000Z
+DTEND:20260607T220000Z
+SUMMARY:12h Le Castellet · 24H Series
+LOCATION:Circuit Paul Ricard\, Frankreich
+DESCRIPTION:24H Series · Runde 3\nStartzeit geschätzt\, die Veranstalter
+  bestätigen sie später.\nhttps://www.24hseries.com
+URL:https://www.24hseries.com
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2026-oultonpark-06-07@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260607T110000Z
+DTEND:20260607T163000Z
+SUMMARY:BTCC Oulton Park · BTCC
+LOCATION:Oulton Park\, Großbritannien
+DESCRIPTION:BTCC · Runde 4\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.btcc.net
+URL:https://www.btcc.net
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2026-lemans-06-13@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260613T140000Z
+DTEND:20260614T140000Z
+SUMMARY:24h Le Mans · FIA WEC
+LOCATION:Circuit de la Sarthe\, Frankreich
+DESCRIPTION:FIA WEC · Runde 3\nStartzeit geschätzt\, die Veranstalter be
+ stätigen sie später.\nhttps://en.wikipedia.org/wiki/24_Hours_of_Le_Mans
+URL:https://en.wikipedia.org/wiki/24_Hours_of_Le_Mans
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:tcr-2026-circuit-ricardo-tormo-06-14@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260614T100000Z
+DTEND:20260614T150000Z
+SUMMARY:TCR World Tour Circuit Ricardo Tormo · TCR World Tour
+LOCATION:Circuit Ricardo Tormo\, Spanien
+DESCRIPTION:TCR World Tour · Runde 2\nStartzeit geschätzt\, die Veransta
+ lter bestätigen sie später.\nhttps://www.tcr-worldtour.com
+URL:https://www.tcr-worldtour.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2026-hiddenvalley-06-20@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260620T033000Z
+DTEND:20260621T060000Z
+SUMMARY:Supercars Darwin · Supercars
+LOCATION:Hidden Valley Raceway\, Australien
+DESCRIPTION:Supercars · Runde 6\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://www.supercars.com
+URL:https://www.supercars.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:nls-2026-nordschleife-06-20@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260620T100000Z
+DTEND:20260620T140000Z
+SUMMARY:4h Nürburgring · NLS
+LOCATION:Nürburgring Nordschleife\, Deutschland
+DESCRIPTION:NLS · Runde 6\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.nls.de
+URL:https://www.nls.de
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2026-lausitzring-06-20@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260620T113000Z
+DTEND:20260621T123000Z
+SUMMARY:DTM Lausitzring · DTM
+LOCATION:Lausitzring\, Deutschland
+DESCRIPTION:DTM · Runde 3\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.dtm.com
+URL:https://www.dtm.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-2026-spa-06-27@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260627T143000Z
+DTEND:20260628T143000Z
+SUMMARY:24h Spa · GTWC Endurance · IGTC
+LOCATION:Circuit de Spa-Francorchamps\, Belgien
+DESCRIPTION:GTWC Endurance · IGTC · Runde 3\nStartzeit geschätzt\, die 
+ Veranstalter bestätigen sie später.\nhttps://en.wikipedia.org/wiki/Spa_
+ 24_Hours
+URL:https://en.wikipedia.org/wiki/Spa_24_Hours
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2026-watkinsglen-06-28@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260628T144000Z
+DTEND:20260628T204000Z
+SUMMARY:6h Watkins Glen · IMSA
+LOCATION:Watkins Glen International\, USA
+DESCRIPTION:IMSA · Runde 6\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/6_Hours_of_Watkins_Gl
+ en
+URL:https://en.wikipedia.org/wiki/6_Hours_of_Watkins_Glen
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:tcre-2026-hungaroring-07-03@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260703T130000Z
+DTEND:20260705T133000Z
+SUMMARY:TCR Europe Hungaroring · TCR Europe
+LOCATION:Hungaroring\, Ungarn
+DESCRIPTION:TCR Europe · Runde 4\nStartzeit geschätzt\, die Veranstalter
+  bestätigen sie später.\nhttps://www.tcr-europe.com
+URL:https://www.tcr-europe.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:stai-2026-sugo-07-04@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260704T020000Z
+DTEND:20260705T060000Z
+SUMMARY:4h Sugo · Super Taikyu
+LOCATION:Sportsland SUGO\, Japan
+DESCRIPTION:Super Taikyu · Runde 4\nStartzeit geschätzt\, die Veranstalt
+ er bestätigen sie später.\nhttps://supertaikyu.com
+URL:https://supertaikyu.com
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2026-norisring-07-04@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260704T113000Z
+DTEND:20260705T123000Z
+SUMMARY:DTM Norisring · DTM
+LOCATION:Norisring\, Deutschland
+DESCRIPTION:DTM · Runde 4\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.dtm.com
+URL:https://www.dtm.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2026-imola-07-05@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260705T100000Z
+DTEND:20260705T140000Z
+SUMMARY:4h Imola · ELMS
+LOCATION:Autodromo Enzo e Dino Ferrari\, Italien
+DESCRIPTION:ELMS · Runde 3\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/4_Hours_of_Imola
+URL:https://en.wikipedia.org/wiki/4_Hours_of_Imola
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:24h-2026-nurburgring-07-05@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260705T100000Z
+DTEND:20260705T220000Z
+SUMMARY:12h Nürburgring · 24H Series
+LOCATION:Nürburgring\, Deutschland
+DESCRIPTION:24H Series · Runde 4\nStartzeit geschätzt\, die Veranstalter
+  bestätigen sie später.\nhttps://www.24hseries.com
+URL:https://www.24hseries.com
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:tcr-2026-paulricard-07-05@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260705T100000Z
+DTEND:20260705T150000Z
+SUMMARY:TCR World Tour Le Castellet · TCR World Tour
+LOCATION:Circuit Paul Ricard\, Frankreich
+DESCRIPTION:TCR World Tour · Runde 3\nStartzeit geschätzt\, die Veransta
+ lter bestätigen sie später.\nhttps://www.tcr-worldtour.com
+URL:https://www.tcr-worldtour.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2026-townsville-07-11@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260711T030000Z
+DTEND:20260712T053000Z
+SUMMARY:Townsville 500 · Supercars
+LOCATION:Reid Park Street Circuit\, Australien
+DESCRIPTION:Supercars · Runde 7\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://en.wikipedia.org/wiki/Townsville_500
+URL:https://en.wikipedia.org/wiki/Townsville_500
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:tcr-2026-circuito-internacional-de-vila-real-07-12@langstrecken-tracke
+ r
+DTSTAMP:20261216T164905Z
+DTSTART:20260712T110000Z
+DTEND:20260712T160000Z
+SUMMARY:TCR World Tour Circuito Internacional de Vila Real · TCR World To
+ ur
+LOCATION:Circuito Internacional de Vila Real\, Portugal
+DESCRIPTION:TCR World Tour · Runde 4\nStartzeit geschätzt\, die Veransta
+ lter bestätigen sie später.\nhttps://www.tcr-worldtour.com
+URL:https://www.tcr-worldtour.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2026-interlagos-07-12@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260712T143000Z
+DTEND:20260712T203000Z
+SUMMARY:6h São Paulo · FIA WEC
+LOCATION:Autódromo José Carlos Pace\, Brasilien
+DESCRIPTION:FIA WEC · Runde 4\nStartzeit geschätzt\, die Veranstalter be
+ stätigen sie später.\nhttps://en.wikipedia.org/wiki/6_Hours_of_S%C3%A3o
+ _Paulo
+URL:https://en.wikipedia.org/wiki/6_Hours_of_S%C3%A3o_Paulo
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2026-ctmp-07-12@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260712T180000Z
+DTEND:20260712T204000Z
+SUMMARY:IMSA Mosport · IMSA
+LOCATION:Canadian Tire Motorsport Park\, Kanada
+DESCRIPTION:IMSA · Runde 7\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/Chevrolet_Grand_Prix
+URL:https://en.wikipedia.org/wiki/Chevrolet_Grand_Prix
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2026-oschersleben-07-25@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260725T113000Z
+DTEND:20260726T123000Z
+SUMMARY:DTM Oschersleben · DTM
+LOCATION:Motorsport Arena Oschersleben\, Deutschland
+DESCRIPTION:DTM · Runde 5\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.dtm.com
+URL:https://www.dtm.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:stai-2026-autopolis-07-26@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260726T020000Z
+DTEND:20260726T070000Z
+SUMMARY:5h Autopolis · Super Taikyu
+LOCATION:Autopolis\, Japan
+DESCRIPTION:Super Taikyu · Runde 5\nStartzeit geschätzt\, die Veranstalt
+ er bestätigen sie später.\nhttps://supertaikyu.com
+URL:https://supertaikyu.com
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2026-thruxton-07-26@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260726T110000Z
+DTEND:20260726T163000Z
+SUMMARY:BTCC Thruxton · BTCC
+LOCATION:Thruxton Circuit\, Großbritannien
+DESCRIPTION:BTCC · Runde 5\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.btcc.net
+URL:https://www.btcc.net
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2026-wanneroo-08-01@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260801T050000Z
+DTEND:20260802T073000Z
+SUMMARY:Supercars Perth · Supercars
+LOCATION:Wanneroo Raceway\, Australien
+DESCRIPTION:Supercars · Runde 8\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://www.supercars.com
+URL:https://www.supercars.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:nls-2026-nordschleife-08-01@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260801T100000Z
+DTEND:20260801T160000Z
+SUMMARY:6h Nürburgring · NLS
+LOCATION:Nürburgring Nordschleife\, Deutschland
+DESCRIPTION:NLS · Runde 7\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.nls.de
+URL:https://www.nls.de
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2026-roadamerica-08-02@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260802T161000Z
+DTEND:20260802T221000Z
+SUMMARY:6h Road America · IMSA
+LOCATION:Road America\, USA
+DESCRIPTION:IMSA · Runde 8\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/SportsCar_Endurance_G
+ rand_Prix
+URL:https://en.wikipedia.org/wiki/SportsCar_Endurance_Grand_Prix
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2026-knockhill-08-09@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260809T110000Z
+DTEND:20260809T163000Z
+SUMMARY:BTCC Knockhill · BTCC
+LOCATION:Knockhill Racing Circuit\, Großbritannien
+DESCRIPTION:BTCC · Runde 6\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.btcc.net
+URL:https://www.btcc.net
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2026-nurburgring-08-15@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260815T113000Z
+DTEND:20260816T123000Z
+SUMMARY:DTM Nürburgring · DTM
+LOCATION:Nürburgring\, Deutschland
+DESCRIPTION:DTM · Runde 6\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.dtm.com
+URL:https://www.dtm.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2026-queensland-raceway-08-22@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260822T030000Z
+DTEND:20260823T053000Z
+SUMMARY:Supercars Queensland Raceway · Supercars
+LOCATION:Queensland Raceway\, Australien
+DESCRIPTION:Supercars · Runde 9\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://www.supercars.com
+URL:https://www.supercars.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2026-spa-08-23@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260823T100000Z
+DTEND:20260823T140000Z
+SUMMARY:4h Spa · ELMS
+LOCATION:Circuit de Spa-Francorchamps\, Belgien
+DESCRIPTION:ELMS · Runde 4\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/4_Hours_of_Spa-Franco
+ rchamps
+URL:https://en.wikipedia.org/wiki/4_Hours_of_Spa-Francorchamps
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2026-donington-08-23@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260823T110000Z
+DTEND:20260823T163000Z
+SUMMARY:BTCC Donington · BTCC
+LOCATION:Donington Park (GP)\, Großbritannien
+DESCRIPTION:BTCC · Runde 7\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.btcc.net
+URL:https://www.btcc.net
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2026-vir-08-23@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260823T180000Z
+DTEND:20260823T204000Z
+SUMMARY:IMSA VIR · IMSA
+LOCATION:Virginia International Raceway\, USA
+DESCRIPTION:IMSA · Runde 9\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/GT_Challenge_at_VIR
+URL:https://en.wikipedia.org/wiki/GT_Challenge_at_VIR
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-2026-nurburgring-08-30@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260830T130000Z
+DTEND:20260830T160000Z
+SUMMARY:3h Nürburgring · GTWC Endurance
+LOCATION:Nürburgring\, Deutschland
+DESCRIPTION:GTWC Endurance · Runde 4\nStartzeit geschätzt\, die Veransta
+ lter bestätigen sie später.\nhttps://www.gt-world-challenge-europe.com
+URL:https://www.gt-world-challenge-europe.com
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2026-croft-09-06@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260906T110000Z
+DTEND:20260906T163000Z
+SUMMARY:BTCC Croft · BTCC
+LOCATION:Croft Circuit\, Großbritannien
+DESCRIPTION:BTCC · Runde 8\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.btcc.net
+URL:https://www.btcc.net
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2026-cota-09-06@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260906T170000Z
+DTEND:20260906T230000Z
+SUMMARY:6h Austin · FIA WEC
+LOCATION:Circuit of the Americas\, USA
+DESCRIPTION:FIA WEC · Runde 5\nStartzeit geschätzt\, die Veranstalter be
+ stätigen sie später.\nhttps://en.wikipedia.org/wiki/Lone_Star_Le_Mans
+URL:https://en.wikipedia.org/wiki/Lone_Star_Le_Mans
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:nls-2026-nordschleife-09-12@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260912T100000Z
+DTEND:20260913T140000Z
+SUMMARY:4h Nürburgring · NLS
+LOCATION:Nürburgring Nordschleife\, Deutschland
+DESCRIPTION:NLS · Runde 8\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.nls.de
+URL:https://www.nls.de
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2026-sachsenring-09-12@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260912T113000Z
+DTEND:20260913T123000Z
+SUMMARY:DTM Sachsenring · DTM
+LOCATION:Sachsenring\, Deutschland
+DESCRIPTION:DTM · Runde 7\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.dtm.com
+URL:https://www.dtm.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2026-thebend-09-13@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260913T023000Z
+DTEND:20260913T053000Z
+SUMMARY:The Bend 500 · Supercars
+LOCATION:The Bend Motorsport Park\, Australien
+DESCRIPTION:Supercars · Runde 10\nStartzeit geschätzt\, die Veranstalter
+  bestätigen sie später.\nhttps://en.wikipedia.org/wiki/The_Bend_500
+URL:https://en.wikipedia.org/wiki/The_Bend_500
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-2026-suzuka-09-13@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260913T033000Z
+DTEND:20260913T090000Z
+SUMMARY:1000 km Suzuka · IGTC
+LOCATION:Suzuka Circuit\, Japan
+DESCRIPTION:IGTC · Runde 4\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/Suzuka_1000_km
+URL:https://en.wikipedia.org/wiki/Suzuka_1000_km
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2026-silverstone-09-13@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260913T110000Z
+DTEND:20260913T150000Z
+SUMMARY:4h Silverstone · ELMS
+LOCATION:Silverstone Circuit\, Großbritannien
+DESCRIPTION:ELMS · Runde 5\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/4_Hours_of_Silverston
+ e
+URL:https://en.wikipedia.org/wiki/4_Hours_of_Silverstone
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:24h-2026-barcelona-09-19@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260919T100000Z
+DTEND:20260920T100000Z
+SUMMARY:24h Barcelona · 24H Series
+LOCATION:Circuit de Barcelona-Catalunya\, Spanien
+DESCRIPTION:24H Series · Runde 5\nStartzeit geschätzt\, die Veranstalter
+  bestätigen sie später.\nhttps://en.wikipedia.org/wiki/24_Hours_of_Barc
+ elona
+URL:https://en.wikipedia.org/wiki/24_Hours_of_Barcelona
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2026-indianapolis-09-20@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260920T180000Z
+DTEND:20260920T204000Z
+SUMMARY:IMSA Indianapolis · IMSA
+LOCATION:Indianapolis Motor Speedway\, USA
+DESCRIPTION:IMSA · Runde 10\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/IMSA_Battle_on_the_Br
+ icks
+URL:https://en.wikipedia.org/wiki/IMSA_Battle_on_the_Bricks
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:tcre-2026-autodromo-nazionale-monza-09-25@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260925T130000Z
+DTEND:20260927T133000Z
+SUMMARY:TCR Europe Autodromo Nazionale Monza · TCR Europe
+LOCATION:Autodromo Nazionale Monza\, Italien
+DESCRIPTION:TCR Europe · Runde 5\nStartzeit geschätzt\, die Veranstalter
+  bestätigen sie später.\nhttps://www.tcr-europe.com
+URL:https://www.tcr-europe.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2026-fuji-09-27@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260927T020000Z
+DTEND:20260927T080000Z
+SUMMARY:6h Fuji · FIA WEC
+LOCATION:Fuji Speedway\, Japan
+DESCRIPTION:FIA WEC · Runde 6\nStartzeit geschätzt\, die Veranstalter be
+ stätigen sie später.\nhttps://en.wikipedia.org/wiki/6_Hours_of_Fuji
+URL:https://en.wikipedia.org/wiki/6_Hours_of_Fuji
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2026-silverstone-09-27@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20260927T110000Z
+DTEND:20260927T163000Z
+SUMMARY:BTCC Silverstone · BTCC
+LOCATION:Silverstone Circuit\, Großbritannien
+DESCRIPTION:BTCC · Runde 9\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.btcc.net
+URL:https://www.btcc.net
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2026-roadatlanta-10-03@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20261003T161000Z
+DTEND:20261004T021000Z
+SUMMARY:Petit Le Mans · IMSA
+LOCATION:Michelin Raceway Road Atlanta\, USA
+DESCRIPTION:IMSA · Runde 11\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/Petit_Le_Mans
+URL:https://en.wikipedia.org/wiki/Petit_Le_Mans
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:tcr-2026-inje-speedium-10-04@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20261004T030000Z
+DTEND:20261004T080000Z
+SUMMARY:TCR World Tour Inje Speedium · TCR World Tour
+LOCATION:Inje Speedium\, Südkorea
+DESCRIPTION:TCR World Tour · Runde 5\nStartzeit geschätzt\, die Veransta
+ lter bestätigen sie später.\nhttps://www.tcr-worldtour.com
+URL:https://www.tcr-worldtour.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:nls-2026-nordschleife-10-10@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20261010T100000Z
+DTEND:20261010T140000Z
+SUMMARY:4h Nürburgring · NLS
+LOCATION:Nürburgring Nordschleife\, Deutschland
+DESCRIPTION:NLS · Runde 10\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.nls.de
+URL:https://www.nls.de
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2026-portimao-10-10@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20261010T110000Z
+DTEND:20261010T150000Z
+SUMMARY:4h Portimão · ELMS
+LOCATION:Algarve International Circuit\, Portugal
+DESCRIPTION:ELMS · Runde 6\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/4_Hours_of_Portim%C3%
+ A3o
+URL:https://en.wikipedia.org/wiki/4_Hours_of_Portim%C3%A3o
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2026-hockenheim-10-10@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20261010T113000Z
+DTEND:20261011T123000Z
+SUMMARY:DTM Hockenheim · DTM
+LOCATION:Hockenheimring\, Deutschland
+DESCRIPTION:DTM · Runde 8\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.dtm.com
+URL:https://www.dtm.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-2026-indianapolis-10-10@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20261010T150000Z
+DTEND:20261010T230000Z
+SUMMARY:8h Indianapolis · IGTC
+LOCATION:Indianapolis Motor Speedway\, USA
+DESCRIPTION:IGTC · Runde 5\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/Indianapolis_8_Hour
+URL:https://en.wikipedia.org/wiki/Indianapolis_8_Hour
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2026-bathurst-10-11@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20261011T001500Z
+DTEND:20261011T064500Z
+SUMMARY:Bathurst 1000 · Supercars
+LOCATION:Mount Panorama Circuit\, Australien
+DESCRIPTION:Supercars · Runde 11\nStartzeit geschätzt\, die Veranstalter
+  bestätigen sie später.\nhttps://en.wikipedia.org/wiki/Bathurst_1000
+URL:https://en.wikipedia.org/wiki/Bathurst_1000
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2026-brandsgp-10-11@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20261011T110000Z
+DTEND:20261011T163000Z
+SUMMARY:BTCC Brands Hatch · BTCC
+LOCATION:Brands Hatch (GP)\, Großbritannien
+DESCRIPTION:BTCC · Runde 10\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.btcc.net
+URL:https://www.btcc.net
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-2026-portimao-10-17@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20261017T140000Z
+DTEND:20261017T170000Z
+SUMMARY:3h Portimão · GTWC Endurance
+LOCATION:Algarve International Circuit\, Portugal
+DESCRIPTION:GTWC Endurance · Runde 5\nStartzeit geschätzt\, die Veransta
+ lter bestätigen sie später.\nhttps://www.gt-world-challenge-europe.com
+URL:https://www.gt-world-challenge-europe.com
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:tcr-2026-chengdu-tianfu-international-circuit-10-18@langstrecken-track
+ er
+DTSTAMP:20261216T164905Z
+DTSTART:20261018T040000Z
+DTEND:20261018T090000Z
+SUMMARY:TCR World Tour Chengdu Tianfu International Circuit · TCR World T
+ our
+LOCATION:Chengdu Tianfu International Circuit\, China
+DESCRIPTION:TCR World Tour · Runde 6\nStartzeit geschätzt\, die Veransta
+ lter bestätigen sie später.\nhttps://www.tcr-worldtour.com
+URL:https://www.tcr-worldtour.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2026-barcelona-10-18@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20261018T110000Z
+DTEND:20261018T170000Z
+SUMMARY:6h Barcelona · FIA WEC
+LOCATION:Circuit de Barcelona-Catalunya\, Spanien
+DESCRIPTION:FIA WEC · Runde 7\nStartzeit geschätzt\, die Veranstalter be
+ stätigen sie später.\nhttps://en.wikipedia.org/wiki/6_Hours_of_Barcelon
+ a
+URL:https://en.wikipedia.org/wiki/6_Hours_of_Barcelona
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:tcre-2026-barcelona-10-23@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20261023T130000Z
+DTEND:20261025T143000Z
+SUMMARY:TCR Europe Barcelona · TCR Europe
+LOCATION:Circuit de Barcelona-Catalunya\, Spanien
+DESCRIPTION:TCR Europe · Runde 6\nStartzeit geschätzt\, die Veranstalter
+  bestätigen sie später.\nhttps://www.tcr-europe.com
+URL:https://www.tcr-europe.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:tcre-2026--10-23@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20261023T150000Z
+DTEND:20261025T153000Z
+SUMMARY:TCR Europe  · TCR Europe · TCR World Tour
+LOCATION:\, XX
+DESCRIPTION:TCR Europe · TCR World Tour · Runde 6\nStartzeit geschätzt\
+ , die Veranstalter bestätigen sie später.\nhttps://www.tcr-europe.com
+URL:https://www.tcr-europe.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2026-goldcoast-10-24@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20261024T030000Z
+DTEND:20261025T053000Z
+SUMMARY:Gold Coast 500 · Supercars
+LOCATION:Surfers Paradise Street Circuit\, Australien
+DESCRIPTION:Supercars · Runde 12\nStartzeit geschätzt\, die Veranstalter
+  bestätigen sie später.\nhttps://en.wikipedia.org/wiki/Gold_Coast_500
+URL:https://en.wikipedia.org/wiki/Gold_Coast_500
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2026-lusail-10-24@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20261024T100000Z
+DTEND:20261024T200000Z
+SUMMARY:1812 km Katar · FIA WEC
+LOCATION:Lusail International Circuit\, Katar
+DESCRIPTION:FIA WEC · Runde Qatar 1812 km\nStartzeit geschätzt\, die Ver
+ anstalter bestätigen sie später.\nhttps://en.wikipedia.org/wiki/Qatar_1
+ 812_km
+URL:https://en.wikipedia.org/wiki/Qatar_1812_km
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:stai-2026-okayama-10-25@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20261025T020000Z
+DTEND:20261025T050000Z
+SUMMARY:3h Okayama · Super Taikyu
+LOCATION:Okayama International Circuit\, Japan
+DESCRIPTION:Super Taikyu · Runde 6\nStartzeit geschätzt\, die Veranstalt
+ er bestätigen sie später.\nhttps://supertaikyu.com
+URL:https://supertaikyu.com
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:tcr-2026-zhejiang-international-circuit-10-25@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20261025T040000Z
+DTEND:20261025T090000Z
+SUMMARY:TCR World Tour rowspan=3 nowrap| Zhejiang International Circuit ·
+  TCR World Tour
+LOCATION:rowspan=3 nowrap| Zhejiang International Circuit\, China
+DESCRIPTION:TCR World Tour · Runde 7\nStartzeit geschätzt\, die Veransta
+ lter bestätigen sie später.\nhttps://www.tcr-worldtour.com
+URL:https://www.tcr-worldtour.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2026-sakhir-11-07@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20261107T110000Z
+DTEND:20261107T190000Z
+SUMMARY:8h Bahrain · FIA WEC
+LOCATION:Bahrain International Circuit\, Bahrain
+DESCRIPTION:FIA WEC · Runde 8 Hours of Bahrain\nStartzeit geschätzt\, di
+ e Veranstalter bestätigen sie später.\nhttps://en.wikipedia.org/wiki/8_
+ Hours_of_Bahrain
+URL:https://en.wikipedia.org/wiki/8_Hours_of_Bahrain
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2026-sandown-11-08@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20261108T010000Z
+DTEND:20261108T040000Z
+SUMMARY:Sandown 500 · Supercars
+LOCATION:Sandown Raceway\, Australien
+DESCRIPTION:Supercars · Runde 13\nStartzeit geschätzt\, die Veranstalter
+  bestätigen sie später.\nhttps://en.wikipedia.org/wiki/Sandown_SuperSpr
+ int
+URL:https://en.wikipedia.org/wiki/Sandown_SuperSprint
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2026-monza-circuit-11-08@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20261108T120000Z
+DTEND:20261108T180000Z
+SUMMARY:6h Monza Circuit · FIA WEC
+LOCATION:Monza Circuit\, Italien
+DESCRIPTION:FIA WEC · Runde 8\nStartzeit geschätzt\, die Veranstalter be
+ stätigen sie später.\nhttps://en.wikipedia.org/wiki/6_Hours_of_Monza
+URL:https://en.wikipedia.org/wiki/6_Hours_of_Monza
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
 UID:alms-2027-paulricard-11-14@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20261114T110000Z
 DTEND:20261115T150000Z
 SUMMARY:4h Le Castellet · Asian LMS
@@ -21,8 +1272,44 @@ URL:https://en.wikipedia.org/wiki/4_Hours_of_Le_Castellet
 CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
+UID:stai-2026-fuji-11-15@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20261115T060000Z
+DTEND:20261115T100000Z
+SUMMARY:4h Fuji · Super Taikyu
+LOCATION:Fuji Speedway\, Japan
+DESCRIPTION:Super Taikyu · Runde 7\nStartzeit geschätzt\, die Veranstalt
+ er bestätigen sie später.\nhttps://supertaikyu.com
+URL:https://supertaikyu.com
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:tcr-2026-guia-circuit-11-22@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20261122T040000Z
+DTEND:20261122T090000Z
+SUMMARY:TCR World Tour Guia Circuit · TCR World Tour
+LOCATION:Guia Circuit\, Macau
+DESCRIPTION:TCR World Tour · Runde 8\nStartzeit geschätzt\, die Veransta
+ lter bestätigen sie später.\nhttps://www.tcr-worldtour.com
+URL:https://www.tcr-worldtour.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2026-adelaide-11-27@langstrecken-tracker
+DTSTAMP:20261216T164905Z
+DTSTART:20261127T023000Z
+DTEND:20261129T050000Z
+SUMMARY:Supercars Adelaide · Supercars
+LOCATION:Adelaide Street Circuit\, Australien
+DESCRIPTION:Supercars · Runde 14\nStartzeit geschätzt\, die Veranstalter
+  bestätigen sie später.\nhttps://en.wikipedia.org/wiki/Adelaide_500
+URL:https://en.wikipedia.org/wiki/Adelaide_500
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
 UID:24h-2027-kyalami@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270109T110000Z
 DTEND:20270110T110000Z
 SUMMARY:24h Kyalami · 24H Series
@@ -34,7 +1321,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:alms-2027-jerez-01-16@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270116T110000Z
 DTEND:20270117T150000Z
 SUMMARY:4h Jerez · Asian LMS
@@ -46,7 +1333,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:imsa-2027-daytona-01-30@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270130T184000Z
 DTEND:20270131T184000Z
 SUMMARY:24h Daytona · IMSA
@@ -58,7 +1345,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:igtc-2027-bathurst-02-14@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270213T184500Z
 DTEND:20270214T064500Z
 SUMMARY:12h Bathurst · IGTC
@@ -70,7 +1357,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:alms-2027-portimao-02-20@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270220T120000Z
 DTEND:20270221T160000Z
 SUMMARY:4h Portimão · Asian LMS
@@ -83,7 +1370,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:sc-2027-sydneymp-02-27@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270227T020000Z
 DTEND:20270228T043000Z
 SUMMARY:Supercars Sydney · Supercars
@@ -95,7 +1382,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:sc-2027-symmons-03-13@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270313T020000Z
 DTEND:20270314T043000Z
 SUMMARY:Supercars Tasmanien · Supercars
@@ -107,7 +1394,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:elms-2027-barcelona-03-14@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270314T110000Z
 DTEND:20270314T150000Z
 SUMMARY:4h Barcelona · ELMS
@@ -119,7 +1406,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:imsa-2027-sebring-03-20@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270320T144000Z
 DTEND:20270321T024000Z
 SUMMARY:12h Sebring · IMSA
@@ -131,7 +1418,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-lusail-03-27@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270327T100000Z
 DTEND:20270327T200000Z
 SUMMARY:1812 km Katar · FIA WEC
@@ -143,7 +1430,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:stai-2027-motegi-03-28@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270328T020000Z
 DTEND:20270328T070000Z
 SUMMARY:Super Taikyu Motegi · Super Taikyu
@@ -155,7 +1442,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:sc-2027-albertpark-04-02@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270402T020000Z
 DTEND:20270404T053000Z
 SUMMARY:Supercars Melbourne · Supercars
@@ -168,7 +1455,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-imola-04-11@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270411T110000Z
 DTEND:20270411T170000Z
 SUMMARY:6h Imola · FIA WEC
@@ -180,7 +1467,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:btcc-2027-doningtonnat-04-11@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270411T110000Z
 DTEND:20270411T163000Z
 SUMMARY:BTCC Donington · BTCC
@@ -192,7 +1479,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:gtwc-2027-paulricard-04-17@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270417T100000Z
 DTEND:20270417T160000Z
 SUMMARY:6h Le Castellet · GTWC Endurance
@@ -205,7 +1492,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:imsa-2027-longbeach-04-17@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270417T200500Z
 DTEND:20270417T214500Z
 SUMMARY:IMSA Long Beach · IMSA
@@ -218,7 +1505,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-redbullring-04-24@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270424T113000Z
 DTEND:20270425T123000Z
 SUMMARY:DTM Spielberg · DTM
@@ -230,7 +1517,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-silverstone-04-25@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270425T110000Z
 DTEND:20270425T170000Z
 SUMMARY:6h Silverstone · FIA WEC
@@ -243,7 +1530,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:elms-2027-paulricard-05-01@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270501T153000Z
 DTEND:20270501T193000Z
 SUMMARY:4h Le Castellet · ELMS
@@ -255,7 +1542,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:imsa-2027-lagunaseca-05-02@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270502T210000Z
 DTEND:20270502T234000Z
 SUMMARY:IMSA Laguna Seca · IMSA
@@ -267,7 +1554,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:sc-2027-christchurch-05-08@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270508T010000Z
 DTEND:20270509T033000Z
 SUMMARY:Supercars Christchurch · Supercars
@@ -279,7 +1566,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-oschersleben-05-08@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270508T113000Z
 DTEND:20270509T123000Z
 SUMMARY:DTM Oschersleben · DTM
@@ -291,7 +1578,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:btcc-2027-brandsindy-05-09@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270509T110000Z
 DTEND:20270509T163000Z
 SUMMARY:BTCC Brands Hatch · BTCC
@@ -303,7 +1590,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:igtc-2027-cota-05-09@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270509T160000Z
 DTEND:20270510T000000Z
 SUMMARY:8h Austin · IGTC
@@ -315,7 +1602,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:sc-2027-taupo-05-15@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270515T010000Z
 DTEND:20270516T033000Z
 SUMMARY:Supercars Taupō · Supercars
@@ -327,7 +1614,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-spa-05-15@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270515T110000Z
 DTEND:20270515T170000Z
 SUMMARY:6h Spa · FIA WEC
@@ -340,7 +1627,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:gtwc-2027-imola-05-23@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270523T130000Z
 DTEND:20270523T160000Z
 SUMMARY:3h Imola · GTWC Endurance
@@ -352,7 +1639,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:igtc-2027-nordschleife-05-29@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270529T130000Z
 DTEND:20270530T130000Z
 SUMMARY:24h Nürburgring · IGTC
@@ -365,7 +1652,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:btcc-2027-snetterton-05-30@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270530T110000Z
 DTEND:20270530T163000Z
 SUMMARY:BTCC Snetterton · BTCC
@@ -377,7 +1664,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:stai-2027-fuji-06-05@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270605T060000Z
 DTEND:20270606T060000Z
 SUMMARY:24h Fuji · Super Taikyu
@@ -389,7 +1676,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:imsa-2027-detroit-06-05@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270605T190500Z
 DTEND:20270605T204500Z
 SUMMARY:IMSA Detroit · IMSA
@@ -402,7 +1689,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-lemans-06-12@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270612T140000Z
 DTEND:20270613T140000Z
 SUMMARY:24h Le Mans · FIA WEC
@@ -414,7 +1701,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:btcc-2027-oultonpark-06-13@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270613T110000Z
 DTEND:20270613T163000Z
 SUMMARY:BTCC Oulton Park · BTCC
@@ -426,7 +1713,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:sc-2027-hiddenvalley-06-19@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270619T033000Z
 DTEND:20270620T060000Z
 SUMMARY:Supercars Darwin · Supercars
@@ -438,7 +1725,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-lausitzring-06-19@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270619T113000Z
 DTEND:20270620T123000Z
 SUMMARY:DTM Lausitzring · DTM
@@ -450,7 +1737,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:gtwc-2027-spa-06-26@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270626T143000Z
 DTEND:20270627T143000Z
 SUMMARY:24h Spa · GTWC Endurance · IGTC
@@ -463,7 +1750,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:imsa-2027-watkinsglen-06-27@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270627T144000Z
 DTEND:20270627T204000Z
 SUMMARY:6h Watkins Glen · IMSA
@@ -476,7 +1763,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-norisring-07-03@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270703T113000Z
 DTEND:20270704T123000Z
 SUMMARY:DTM Norisring · DTM
@@ -488,7 +1775,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:elms-2027-imola-07-04@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270704T100000Z
 DTEND:20270704T140000Z
 SUMMARY:4h Imola · ELMS
@@ -500,7 +1787,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:sc-2027-townsville-07-10@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270710T030000Z
 DTEND:20270711T053000Z
 SUMMARY:Townsville 500 · Supercars
@@ -512,7 +1799,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-interlagos-07-11@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270711T143000Z
 DTEND:20270711T203000Z
 SUMMARY:6h São Paulo · FIA WEC
@@ -525,7 +1812,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:imsa-2027-ctmp-07-11@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270711T180000Z
 DTEND:20270711T204000Z
 SUMMARY:IMSA Mosport · IMSA
@@ -537,7 +1824,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:stai-2027-autopolis-07-25@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270725T020000Z
 DTEND:20270725T070000Z
 SUMMARY:Super Taikyu Autopolis · Super Taikyu
@@ -549,7 +1836,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:btcc-2027-thruxton-07-25@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270725T110000Z
 DTEND:20270725T163000Z
 SUMMARY:BTCC Thruxton · BTCC
@@ -561,7 +1848,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:sc-2027-wanneroo-08-07@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270807T050000Z
 DTEND:20270808T073000Z
 SUMMARY:Supercars Perth · Supercars
@@ -573,7 +1860,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-zandvoort-08-07@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270807T113000Z
 DTEND:20270808T123000Z
 SUMMARY:DTM Zandvoort · DTM
@@ -585,7 +1872,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:btcc-2027-knockhill-08-08@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270808T110000Z
 DTEND:20270808T163000Z
 SUMMARY:BTCC Knockhill · BTCC
@@ -597,7 +1884,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:imsa-2027-roadamerica-08-08@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270808T161000Z
 DTEND:20270808T221000Z
 SUMMARY:6h Road America · IMSA
@@ -610,7 +1897,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:btcc-2027-croft-08-15@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270815T110000Z
 DTEND:20270815T163000Z
 SUMMARY:BTCC Croft · BTCC
@@ -622,7 +1909,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-nurburgring-08-21@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270821T113000Z
 DTEND:20270822T123000Z
 SUMMARY:DTM Nürburgring · DTM
@@ -634,7 +1921,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:elms-2027-spa-08-22@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270822T100000Z
 DTEND:20270822T140000Z
 SUMMARY:4h Spa · ELMS
@@ -647,7 +1934,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:imsa-2027-vir-08-22@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270822T180000Z
 DTEND:20270822T204000Z
 SUMMARY:IMSA VIR · IMSA
@@ -659,7 +1946,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:stai-2027-sugo-08-29@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270829T020000Z
 DTEND:20270829T070000Z
 SUMMARY:Super Taikyu Sugo · Super Taikyu
@@ -671,7 +1958,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:sc-2027-sandown-08-29@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270829T020000Z
 DTEND:20270829T050000Z
 SUMMARY:Sandown 500 · Supercars
@@ -683,7 +1970,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:gtwc-2027-nurburgring-08-29@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270829T130000Z
 DTEND:20270829T160000Z
 SUMMARY:3h Nürburgring · GTWC Endurance
@@ -695,7 +1982,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:igtc-2027-suzuka-09-05@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270905T033000Z
 DTEND:20270905T090000Z
 SUMMARY:1000 km Suzuka · IGTC
@@ -707,7 +1994,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:elms-2027-silverstone-09-05@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270905T110000Z
 DTEND:20270905T150000Z
 SUMMARY:4h Silverstone · ELMS
@@ -720,7 +2007,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:btcc-2027-donington-09-12@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270912T110000Z
 DTEND:20270912T163000Z
 SUMMARY:BTCC Donington · BTCC
@@ -732,7 +2019,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-cota-09-12@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270912T170000Z
 DTEND:20270912T230000Z
 SUMMARY:6h Austin · FIA WEC
@@ -744,7 +2031,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:sc-2027-thebend-09-19@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270919T023000Z
 DTEND:20270919T053000Z
 SUMMARY:The Bend 500 · Supercars
@@ -756,7 +2043,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:imsa-2027-indianapolis-09-19@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270919T180000Z
 DTEND:20270919T204000Z
 SUMMARY:IMSA Indianapolis · IMSA
@@ -769,7 +2056,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-sachsenring-09-25@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270925T113000Z
 DTEND:20270926T123000Z
 SUMMARY:DTM Sachsenring · DTM
@@ -781,7 +2068,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-fuji-09-26@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270926T020000Z
 DTEND:20270926T080000Z
 SUMMARY:6h Fuji · FIA WEC
@@ -793,7 +2080,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:btcc-2027-silverstone-09-26@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20270926T110000Z
 DTEND:20270926T163000Z
 SUMMARY:BTCC Silverstone · BTCC
@@ -805,7 +2092,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:stai-2027-suzuka-10-03@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20271003T020000Z
 DTEND:20271003T070000Z
 SUMMARY:Super Taikyu Suzuka · Super Taikyu
@@ -817,7 +2104,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-hockenheim-10-09@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20271009T113000Z
 DTEND:20271010T123000Z
 SUMMARY:DTM Hockenheim · DTM
@@ -829,7 +2116,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:imsa-2027-roadatlanta-10-09@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20271009T161000Z
 DTEND:20271010T021000Z
 SUMMARY:Petit Le Mans · IMSA
@@ -841,7 +2128,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:sc-2027-bathurst-10-10@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20271010T001500Z
 DTEND:20271010T064500Z
 SUMMARY:Bathurst 1000 · Supercars
@@ -853,7 +2140,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:btcc-2027-brandsgp-10-10@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20271010T110000Z
 DTEND:20271010T163000Z
 SUMMARY:BTCC Brands Hatch · BTCC
@@ -865,7 +2152,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:elms-2027-portimao-10-16@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20271016T110000Z
 DTEND:20271016T150000Z
 SUMMARY:4h Portimão · ELMS
@@ -878,7 +2165,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:sc-2027-goldcoast-10-23@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20271023T030000Z
 DTEND:20271024T053000Z
 SUMMARY:Gold Coast 500 · Supercars
@@ -890,7 +2177,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:gtwc-2027-barcelona-10-24@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20271024T130000Z
 DTEND:20271024T160000Z
 SUMMARY:3h Barcelona · GTWC Endurance
@@ -902,7 +2189,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:stai-2027-okayama-10-31@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20271031T020000Z
 DTEND:20271031T070000Z
 SUMMARY:Super Taikyu Okayama · Super Taikyu
@@ -914,7 +2201,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:sc-2027-phillipisland-11-06@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20271106T020000Z
 DTEND:20271107T043000Z
 SUMMARY:Phillip Island 500 · Supercars
@@ -927,7 +2214,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-sakhir-11-06@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20271106T110000Z
 DTEND:20271106T190000Z
 SUMMARY:8h Bahrain · FIA WEC
@@ -939,7 +2226,7 @@ CATEGORIES:Langstrecke
 END:VEVENT
 BEGIN:VEVENT
 UID:sc-2027-adelaide-11-26@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20271126T023000Z
 DTEND:20271128T050000Z
 SUMMARY:Supercars Adelaide · Supercars
@@ -951,7 +2238,7 @@ CATEGORIES:Tourenwagen
 END:VEVENT
 BEGIN:VEVENT
 UID:stai-2027-fuji-12-05@langstrecken-tracker
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261216T164905Z
 DTSTART:20271205T060000Z
 DTEND:20271205T110000Z
 SUMMARY:Super Taikyu Fuji · Super Taikyu
