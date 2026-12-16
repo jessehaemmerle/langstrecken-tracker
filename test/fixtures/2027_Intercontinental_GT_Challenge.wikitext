@@ -1,0 +1,241 @@
+{{Short description|Motorsport event}}{{Use dmy dates|date=October 2025}}{{Motorsport season
+|series = Intercontinental GT Challenge
+|year = 2027
+|previous = 2026
+|next = 2028
+}}
+
+The '''2027 Intercontinental GT Challenge''' will be the twelfth season of the [[Intercontinental GT Challenge]]. The season will begin with the [[Bathurst 12 Hour]] in [[Australia]] on 15 February and it is scheduled to conclude with the [[Suzuka 1000 km]] in [[Japan]] on 5 September.
+
+==Calendar==
+The provisional calendar was released on 26 June 2026 at the [[SRO Motorsports Group|SRO]]'s annual [[Spa 24 Hours|24 Hours of Spa]] press conference, featuring five rounds.<ref>{{cite web|url=https://www.dailysportscar.com/2026/06/26/2027-igtc-calendar.html|title=Texas 8 Hour At CoTA To Replace Indy Race On 2027 IGTC Calendar|website=Dailysportscar|last=Kilbey|first=Stephen|date=26 June 2026|access-date=26 June 2026}}</ref><ref>{{cite web|url=https://www.dailysportscar.com/2026/07/27/adac-launches-24h-nurburgring-series.html|title=ADAC Launches 24H Nürburgring Series|website=Dailysportscar|last=Wane|first=Ewan|date=27 July 2026|access-date=27 July 2026}}</ref> 
+
+{{legend|#DFFFDF|Also part of the [[2027 GT World Challenge Europe Endurance Cup|GT World Challenge Europe]]}}
+{{legend|#FFCCCC|Also part of the [[2027 GT World Challenge America|GT World Challenge America]]}}
+{{legend|#BBEFEF|Also part of the [[2027 Super GT Series|Super GT Series (GT300 class)]]}}
+{| class="wikitable" style=font-size:85%;
+! Round
+! Race
+! Circuit
+! Date
+! Location
+|-
+! 1
+| {{flagicon|AUS}} [[Meguiar's]] [[Bathurst 12 Hour]]
+| [[Mount Panorama Circuit]], [[Bathurst, New South Wales]], Australia
+| 11–14 February
+| rowspan="5" |
+{{location map+ |World |float=right |width=375 |caption=|places=
+{{location map~ |World |lat=-33.4475 |long=149.556389 |label='''[[Mount Panorama Circuit|Bathurst]]''' |position=left}}
+{{location map~ |World |lat=30.132778 |long=-97.641111 |label='''[[Circuit of the Americas|Austin]]''' |position=left}}
+{{location map~ |World |lat=50.335556 |long=6.9475 |label='''[[Nürburgring]]''' |position=right}}
+{{location map~ |World |lat=50.437222 |long=5.971389 |label='''[[Circuit de Spa-Francorchamps|Spa]]''' |position=top}}
+{{location map~ |World |lat=34.839163 |long=136.537664516 |label='''[[Suzuka Circuit|Suzuka]]''' |position=Left}}
+}}
+|-bgcolor=#FFCCCC
+! 2
+| {{flagicon|USA}} [[Texas 8 Hour]] Presented by [[Amazon Web Services|AWS]]
+| [[Circuit of the Americas]], [[Austin, Texas]], United States
+| 7–9 May
+|-
+! 3
+| {{flagicon|DEU}} [[ADAC]] Ravenol [[Nürburgring 24 Hours]]
+| [[Nürburgring|Nürburgring Nordschleife]], [[Nürburg]], Germany
+| 27–30 May
+|-bgcolor=#DFFFDF
+! 4
+| {{flagicon|BEL}} [[CrowdStrike]] [[Spa 24 Hours|24 Hours of Spa]]
+| [[Circuit de Spa-Francorchamps]], [[Stavelot]], Belgium
+| 24–27 June
+|-bgcolor=#BBEFEF
+! 5
+| {{flagicon|JPN}} [[Suzuka 1000 km]]
+| [[Suzuka Circuit|Suzuka International Racing Course]], [[Suzuka, Mie|Suzuka, Mie Prefecture]], Japan
+| 4–5 September
+|-
+! colspan="5" |Source:<ref>{{cite web|url=https://www.intercontinentalgtchallenge.com/news/1962/inaugural-texas-8-hour-and-super-gt-partnership-headline-igtcs-2027-shake-up|title=Inaugural Texas 8 Hour and Super GT partnership headline IGTC’s 2027 shake-up|website=intercontinental-gt-challenge.com|publisher=[[SRO Motorsports Group]]|date=26 June 2026|access-date=26 June 2026}}</ref>
+|}
+
+==Entries==
+{|
+|
+{| class="wikitable" style="font-size:85%;"
+! Manufacturer
+! Team
+! Car
+! {{Tooltip|No.|Car number}}
+! Drivers
+! Class
+! Rounds
+|-
+! rowspan="10" | [[Chevrolet]]
+| rowspan="7" | {{flagicon|MYS}} Johor Motorsports Team JMR
+| rowspan="10" | [[Chevrolet Corvette Z06 GT3.R]]
+| rowspan="3" align="center" | 2
+| {{flagicon|GBR}} [[Alexander Sims]]<ref name="JohorJMR">{{cite news|url=https://sportscar365.com/sro/igtc/jmr-firms-up-two-car-bathurst-12h-corvette-entry/|title=1JMR Firms Up Two-Car Bathurst 12H Corvette Entry|website=Sportscar365|publisher=Jamie Klein Media|last=Klein|first=Jamie|date=16 December 2026|access-date=16 December 2026}}</ref>
+| rowspan="3" align="center"| '''<span style="padding:1px 4px; color:white; background-color:red;">P</span>'''
+| rowspan="3" | TBC
+|-
+| {{flagicon|NZL}} [[Earl Bamber]]<ref name="JohorJMR"/>
+|-
+| {{flagicon|NED}} [[Nicky Catsburg]]<ref name="JohorJMR"/>
+|-
+| rowspan="4" align="center" | 99
+| {{flagicon|GBR}} [[Ben Green (racing driver)|Ben Green]]<ref name="JohorJMR"/>
+| rowspan="4" align="center"| '''<span style="padding:1px 4px; color:red; background-color:#8FCFDF;">PA</span>'''
+| rowspan="4" | TBC
+|-
+| {{flagicon|AUS}} [[Jordan Love (racing driver)|Jordan Love]]<ref name="JohorJMR"/>
+|-
+| {{flagicon|MYS}} [[Tunku Abdul Rahman Hassanal Jefri|Prince Jefri Ibrahim]]<ref name="JohorJMR"/>
+|-
+| {{flagicon|MYS}} [[Tunku Abu Bakar|Prince Abu Bakar Ibrahim]]<ref name="JohorJMR"/>
+|-
+| rowspan="3" | {{flagicon|CAN}} [[Andrew Wojteczko Autosport|13 Autosport]]
+| rowspan="3" align="center" | 13
+| {{flagicon|GBR}} [[Matt Bell (British racing driver)|Matt Bell]]<ref name="13Autosport">{{cite news|url=https://sportscar365.com/other-series/n24/13-autosport-set-for-bathurst-12h-debut-n24-plans/|title=13 Autosport Set for Bathurst 12H Debut; N24 Plans in Works|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=ohn|date=5 October 2026|access-date=5 October 2026}}</ref>
+| rowspan="3" align="center"| '''<span style="padding:1px 4px; color:white; background-color:#CD7F32;">B</span>'''
+| rowspan="3" | TBC
+|-
+| {{flagicon|CAN}} [[Orey Fidani]]<ref name="13Autosport"/>
+|-
+| {{flagicon|DEU}} [[Lars Kern]]<ref name="13Autosport"/>
+|-
+! rowspan="4" | [[Ferrari]]
+| rowspan="4" | {{flagicon|DNK}} [[AF Corse|Selected Car Racing]]
+| rowspan="4" | [[Ferrari 296#296 GT3 Evo|Ferrari 296 GT3 Evo]]
+| rowspan="4" align="center" | 71
+| {{flagicon|DNK}} [[Sebastian Øgaard]]<ref name="OgaardSelectedCar">{{Cite news|url=https://www.endurance-info.com/auto/article/122358-selected-car-racing-mise-sur-sebastian-ogaard-en-2027|title=Selected Car Racing mise sur Sebastian Øgaard en 2027|website=Endurance-Info|language=fr|date=15 December 2026|access-date=15 December 2026}}</ref>
+| rowspan="4" align="center" | '''<span style="padding:1px 4px; color:black; background-color:gold;">G</span>'''
+| rowspan="4" | TBC
+|-
+| {{flagicon|DNK}} [[Frederik Schandorff]]<ref name="OgaardSelectedCar"/>
+|-
+| {{flagicon image|flag of none.svg}} TBA
+|-
+| {{flagicon image|flag of none.svg}} TBA
+|-
+! rowspan="10" | [[Ford Motor Company|Ford]]
+| rowspan="4" | {{flagicon|DEU}} [[Haupt Racing Team|HRT]] [[Ford Racing]]
+| rowspan="10" | [[Ford Mustang GT3#Ford Mustang GT3 Evo|Ford Mustang GT3 Evo]]
+| rowspan="4" align="center" | TBA
+| {{flagicon|NOR}} Emil Gjerdrum<ref>{{cite web|url=https://www.endurance-info.com/auto/article/122249-emil-gjerdrum-vers-les-24-heures-de-spa-avec-hrt-et-ford|title=Emil Gjerdrum vers les 24 Heures de Spa avec HRT et Ford|website=Endurance-Info|language=fr|date=2 December 2026|access-date=2 December 2026}}</ref>
+| rowspan="4" align="center" | 
+| rowspan="4" | TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+|-
+| {{flagicon image|flag of none.svg}} TBA
+|-
+| {{flagicon image|flag of none.svg}} TBA
+|-
+| rowspan="3" | {{flagicon|AUS}} [[Grove Racing]]
+| rowspan="3" align="center" | TBA
+| {{flagicon|AUS}} [[Kai Allen]]<ref name="GroveFord">{{cite news|url=https://speedcafe.com/bathurst-12-hour-news-2026-grove-racing-enters-ford-mustang-gt3-matt-payne-kai-allen-2027/|title=Grove Racing enters Bathurst 12 Hour with Ford Mustang GT3 |website=[[Speed Cafe]]|last=Chapman|first=Simon|date=4 December 2026|access-date=4 December 2026}}</ref>
+| rowspan="3" align="center"| '''<span style="padding:1px 4px; color:white; background-color:red;">P</span>'''
+| rowspan="3" | TBC
+|-
+| {{flagicon|GBR}} [[Ben Barker (racing driver)|Ben Barker]]<ref name="CampbellBarker"/>
+|-
+| {{flagicon|NZL}} [[Matt Payne]]<ref name="GroveFord"/>
+|-
+| rowspan="3" | {{flagicon|AUS}} [[Triple Eight Race Engineering]]
+| rowspan="3" align="center" | TBA
+| {{flagicon|AUS}} [[Will Brown (racing driver)|Will Brown]]<ref name="TripleEightFord">{{cite news|url=https://sportscar365.com/sro/igtc/triple-eight-reveals-ford-mustang-bathurst-12h-entry/|title=Triple Eight Reveals Mustang GT3 EVO Bathurst 12H Entry|website=Sportscar365|publisher=John Dagys Media|last=Klein|first=Jamie|date=4 November 2026|access-date=4 November 2026}}</ref>
+| rowspan="3" align="center"| '''<span style="padding:1px 4px; color:white; background-color:red;">P</span>'''
+| rowspan="3" | TBC
+|-
+| {{flagicon|AUS}} [[Matt Campbell (racing driver)|Matt Campbell]]<ref name="CampbellBarker">{{cite news|url=https://sportscar365.com/sro/igtc/campbell-barker-complete-triple-eight-grove-bathurst-lineups/|title=Campbell, Barker in Triple Eight, Grove Bathurst 12H Lineups|website=Sportscar365|publisher=John Dagys Media|last=Klein|first=Jamie|date=15 December 2026|access-date=15 December 2026}}</ref>
+|-
+| {{flagicon|AUS}} [[Broc Feeney]]<ref name="TripleEightFord"/>
+|-
+! rowspan="7" | [[Mercedes-AMG]]
+| rowspan="3" | {{flagicon|AUS}} Scott Taylor Motorsport
+| rowspan="7" | [[Mercedes-AMG GT#AMG GT3 Evo (2020–2029)|Mercedes-AMG GT3 Evo]]
+| rowspan="3" align="center" | 222
+| {{flagicon|AUS}} [[Chaz Mostert]]<ref name="STMAMG">{{cite news|url=https://sportscar365.com/sro/igtc/stm-mercedes-amg-first-confirmed-bathurst-12h-entry/|title=STM Mercedes-AMG First Confirmed Bathurst 12H Entry|website=Sportscar365|publisher=John Dagys Media|date=16 October 2026|access-date=16 October 2026}}</ref>
+| rowspan="3" align="center"| '''<span style="padding:1px 4px; color:white; background-color:red;">P</span>'''
+| rowspan="3" | TBC
+|-
+| {{flagicon|AUS}} [[Thomas Randle]]<ref name="STMAMG"/>
+|-
+| {{flagicon|AUS}} [[Cameron Waters]]<ref name="STMAMG"/>
+|-
+| rowspan="4" | {{flagicon|DEU}} [[Team Motopark]]<ref name="SROAcademy">{{cite news|url=https://www.gt-world-challenge-asia.com/news/937/career-changing-opportunities-up-for-grabs-with-expanded-sro-gt-academy|title=Career-changing opportunities up for grabs with expanded SRO GT Academy|work=[[GT World Challenge Asia]]|date=27 January 2026|access-date=27 January 2026}}</ref><ref name="SROAcademySPA">{{cite web|url=https://sportscar365.com/sro/world-challenge-europe/motopark-to-run-sro-academy-24h-spa-mercedes-amg/|title=Motopark to Run SRO Academy 24H Spa Mercedes-AMG|date=24 September 2026|last=Lickorish|first=Stephen|website=Sportscar365|publisher=John Dagys Media|access-date=24 September 2026}}</ref>
+| rowspan="4" align="center" | TBA
+| {{flagicon|AUS}} Oscar Targett<ref name="TargettAcademy">{{cite news|url=https://www.gt-world-challenge-australia.com/news/558/schumacher-crowned-as-champion-in-epic-season-finale|title=Schumacher crowned as champion in epic season finale|work=[[GT World Challenge Australia]]|date=29 November 2026|access-date=29 November 2026}}</ref>
+| rowspan="4" align="center" | '''<span style="padding:1px 4px; color:black; background-color:#DFDFDF;">S</span>'''
+| rowspan="4" | TBC
+|-
+| {{flagicon|ZAF}} [[Jarrod Waberski]]<ref name="WaberskiAcademy">{{cite news|url=https://www.britishgt.com/news/1290/british-gts-sro-gt-academy-winner-waberski-first-to-seal-24-hours-of-spa-seat|title=British GT's SRO GT Academy winner Waberski first to seal 24 Hours of Spa seat|work=[[British GT Championship]]|date=28 September 2026|access-date=29 September 2026}}</ref>
+|-
+| {{flagicon|NZL}} [[Ryan Yardley]]<ref name="YardleyAcademy">{{cite news|url=https://www.gt-world-challenge-america.com/news/1592/ryan-yardley-gt-academy-winner|title=Ryan Yardley Secures 2027 CrowdStrike 24 Hours of Spa Seat with SRO GT Academy Victory|work=[[GT World Challenge America]]|date=13 October 2026|access-date=13 October 2026}}</ref>
+|-
+| {{flagicon|CHN}} [[Yu Kuai]]<ref name="YuAcademy">{{cite news|url=https://www.gt-world-challenge-asia.com/news/1031/shanghai-race-2-victory-seals-lus-long-awaited-title|title=Shanghai Race 2: Victory seals Lu's long-awaited title|work=[[GT World Challenge Asia]]|date=1 November 2026|access-date=1 November 2026}}</ref>
+|-
+! rowspan="3" | [[Porsche]]
+| rowspan="3" | {{flagicon|SMR}} Tsunami RT
+| rowspan="3" | [[Porsche 911 GT3#992.2 GT3 R (2026–present)|Porsche 911 GT3 R (992.2)]]
+| rowspan="3" align="center" | 79
+| style="background-color:#FFCCCC" | {{flagicon|ITA}} Johannes Zelger<ref name="TsunamiBathurst">{{cite news|url=https://sportscar365.com/sro/igtc/tsunami-rt-locks-in-second-bathurst-12h-attempt/|title=Tsunami RT Locks In Second Bathurst 12H Attempt|website=Sportscar365|publisher=John Dagys Media|date=27 October 2026|access-date=27 October 2026}}</ref>
+| rowspan="3" align="center"| 
+| rowspan="3" | TBC
+|-
+| {{flagicon image|Flag of None.svg}} TBA
+|-
+| {{flagicon image|Flag of None.svg}} TBA
+|-
+! colspan="8" |Source:
+|}
+|valign="top"|
+{| class="wikitable" style="font-size:85%;"
+! Icon
+! Class
+|-
+|align="center" | '''<span style="padding:1px 4px; color:white; background-color:red;">P</span>'''
+| Pro Cup
+|-
+|align="center" | '''<span style="padding:1px 4px; color:black; background-color:gold;">G</span>'''
+|Gold Cup
+|-
+|align="center" | '''<span style="padding:1px 4px; color:black; background-color:#DFDFDF;">S</span>'''
+| Silver Cup
+|-
+|align="center" | '''<span style="padding:1px 4px; color:white; background-color:#CD7F32;">B</span>'''
+|Bronze Cup
+|-
+|align="center" | '''<span style="padding:1px 4px; color:red; background-color:#8FCFDF;">PA</span>'''
+| Pro-Am Cup
+|-
+|align="center" | '''<span style="padding:1px 4px; color:white; background-color:blue;">Am</span>'''
+| Am Cup
+|-
+| align="center" style="background-color:#FFCCCC" |
+|Independent Cup
+|}
+|}
+
+== See also ==
+* [[2027 British GT Championship]]
+* [[2027 GT World Challenge America]]
+* [[2027 GT World Challenge Asia]]
+* [[2027 GT World Challenge Australia]]
+* [[2027 GT World Challenge Europe Endurance Cup]]
+* [[2027 GT World Challenge Europe Sprint Cup]]
+
+==Notes==
+{{notelist}}
+{{reflist|group="N"}}
+
+==References==
+{{reflist}}
+
+== External links ==
+*{{Official website|https://www.intercontinentalgtchallenge.com/}}
+
+{{FIA GT Championship Seasons}}
+{{DEFAULTSORT:Intercontinental GT Challenge}}
+
+[[Category:Scheduled motorsport seasons|Intercontinental GT Challenge]]
+[[Category:2027 in motorsport|Intercontinental GT Challenge]]
+[[Category:Intercontinental GT Challenge]]

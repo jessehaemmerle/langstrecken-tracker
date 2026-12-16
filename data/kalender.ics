@@ -1,0 +1,964 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//langstrecken-tracker//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Langstrecke & Tourenwagen
+X-WR-TIMEZONE:Europe/Vienna
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:alms-2027-paulricard-11-14@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20261114T110000Z
+DTEND:20261115T150000Z
+SUMMARY:4h Le Castellet · Asian LMS
+LOCATION:Circuit Paul Ricard\, Frankreich
+DESCRIPTION:Asian LMS · Runde 1\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://en.wikipedia.org/wiki/4_Hours_of_Le_Cas
+ tellet
+URL:https://en.wikipedia.org/wiki/4_Hours_of_Le_Castellet
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:24h-2027-kyalami@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270109T110000Z
+DTEND:20270110T110000Z
+SUMMARY:24h Kyalami · 24H Series
+LOCATION:Kyalami Grand Prix Circuit\, Südafrika
+DESCRIPTION:24H Series\nStartzeit geschätzt\, die Veranstalter bestätige
+ n sie später.\nhttps://www.24hseries.com
+URL:https://www.24hseries.com
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:alms-2027-jerez-01-16@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270116T110000Z
+DTEND:20270117T150000Z
+SUMMARY:4h Jerez · Asian LMS
+LOCATION:Circuito de Jerez\, Spanien
+DESCRIPTION:Asian LMS · Runde 3\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://en.wikipedia.org/wiki/4_Hours_of_Jerez
+URL:https://en.wikipedia.org/wiki/4_Hours_of_Jerez
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-daytona-01-30@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270130T184000Z
+DTEND:20270131T184000Z
+SUMMARY:24h Daytona · IMSA
+LOCATION:Daytona International Speedway\, USA
+DESCRIPTION:IMSA · Runde 1\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/24_Hours_of_Daytona
+URL:https://en.wikipedia.org/wiki/24_Hours_of_Daytona
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-2027-bathurst-02-14@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270213T184500Z
+DTEND:20270214T064500Z
+SUMMARY:12h Bathurst · IGTC
+LOCATION:Mount Panorama Circuit\, Australien
+DESCRIPTION:IGTC · Runde 1\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/Bathurst_12_Hour
+URL:https://en.wikipedia.org/wiki/Bathurst_12_Hour
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:alms-2027-portimao-02-20@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270220T120000Z
+DTEND:20270221T160000Z
+SUMMARY:4h Portimão · Asian LMS
+LOCATION:Algarve International Circuit\, Portugal
+DESCRIPTION:Asian LMS · Runde 5\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://en.wikipedia.org/wiki/4_Hours_of_Portim
+ %C3%A3o
+URL:https://en.wikipedia.org/wiki/4_Hours_of_Portim%C3%A3o
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2027-sydneymp-02-27@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270227T020000Z
+DTEND:20270228T043000Z
+SUMMARY:Supercars Sydney · Supercars
+LOCATION:Sydney Motorsport Park\, Australien
+DESCRIPTION:Supercars · Runde 1\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://www.supercars.com
+URL:https://www.supercars.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2027-symmons-03-13@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270313T020000Z
+DTEND:20270314T043000Z
+SUMMARY:Supercars Tasmanien · Supercars
+LOCATION:Symmons Plains Raceway\, Australien
+DESCRIPTION:Supercars · Runde 2\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://www.supercars.com
+URL:https://www.supercars.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-barcelona-03-14@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270314T110000Z
+DTEND:20270314T150000Z
+SUMMARY:4h Barcelona · ELMS
+LOCATION:Circuit de Barcelona-Catalunya\, Spanien
+DESCRIPTION:ELMS · Runde 1\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/4_Hours_of_Barcelona
+URL:https://en.wikipedia.org/wiki/4_Hours_of_Barcelona
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-sebring-03-20@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270320T144000Z
+DTEND:20270321T024000Z
+SUMMARY:12h Sebring · IMSA
+LOCATION:Sebring International Raceway\, USA
+DESCRIPTION:IMSA · Runde 2\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/12_Hours_of_Sebring
+URL:https://en.wikipedia.org/wiki/12_Hours_of_Sebring
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-lusail-03-27@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270327T100000Z
+DTEND:20270327T200000Z
+SUMMARY:1812 km Katar · FIA WEC
+LOCATION:Lusail International Circuit\, Katar
+DESCRIPTION:FIA WEC · Runde 1\nStartzeit geschätzt\, die Veranstalter be
+ stätigen sie später.\nhttps://en.wikipedia.org/wiki/Qatar_1812_km
+URL:https://en.wikipedia.org/wiki/Qatar_1812_km
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:stai-2027-motegi-03-28@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270328T020000Z
+DTEND:20270328T070000Z
+SUMMARY:Super Taikyu Motegi · Super Taikyu
+LOCATION:Mobility Resort Motegi\, Japan
+DESCRIPTION:Super Taikyu · Runde 1\nStartzeit geschätzt\, die Veranstalt
+ er bestätigen sie später.\nhttps://supertaikyu.com
+URL:https://supertaikyu.com
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2027-albertpark-04-02@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270402T020000Z
+DTEND:20270404T053000Z
+SUMMARY:Supercars Melbourne · Supercars
+LOCATION:Albert Park Circuit\, Australien
+DESCRIPTION:Supercars · Runde 3\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://en.wikipedia.org/wiki/Melbourne_SuperSp
+ rint
+URL:https://en.wikipedia.org/wiki/Melbourne_SuperSprint
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-imola-04-11@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270411T110000Z
+DTEND:20270411T170000Z
+SUMMARY:6h Imola · FIA WEC
+LOCATION:Autodromo Enzo e Dino Ferrari\, Italien
+DESCRIPTION:FIA WEC · Runde 2\nStartzeit geschätzt\, die Veranstalter be
+ stätigen sie später.\nhttps://en.wikipedia.org/wiki/6_Hours_of_Imola
+URL:https://en.wikipedia.org/wiki/6_Hours_of_Imola
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2027-doningtonnat-04-11@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270411T110000Z
+DTEND:20270411T163000Z
+SUMMARY:BTCC Donington · BTCC
+LOCATION:Donington Park (National)\, Großbritannien
+DESCRIPTION:BTCC · Runde 1\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.btcc.net
+URL:https://www.btcc.net
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-2027-paulricard-04-17@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270417T100000Z
+DTEND:20270417T160000Z
+SUMMARY:6h Le Castellet · GTWC Endurance
+LOCATION:Circuit Paul Ricard\, Frankreich
+DESCRIPTION:GTWC Endurance · Runde 1\nStartzeit geschätzt\, die Veransta
+ lter bestätigen sie später.\nhttps://en.wikipedia.org/wiki/4_Hours_of_C
+ astellet
+URL:https://en.wikipedia.org/wiki/4_Hours_of_Castellet
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-longbeach-04-17@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270417T200500Z
+DTEND:20270417T214500Z
+SUMMARY:IMSA Long Beach · IMSA
+LOCATION:Long Beach Street Circuit\, USA
+DESCRIPTION:IMSA · Runde 3\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/Grand_Prix_of_Long_Be
+ ach_(IMSA)
+URL:https://en.wikipedia.org/wiki/Grand_Prix_of_Long_Beach_(IMSA)
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-redbullring-04-24@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270424T113000Z
+DTEND:20270425T123000Z
+SUMMARY:DTM Spielberg · DTM
+LOCATION:Red Bull Ring\, Österreich
+DESCRIPTION:DTM · Runde 1\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.dtm.com
+URL:https://www.dtm.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-silverstone-04-25@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270425T110000Z
+DTEND:20270425T170000Z
+SUMMARY:6h Silverstone · FIA WEC
+LOCATION:Silverstone Circuit\, Großbritannien
+DESCRIPTION:FIA WEC · Runde 3\nStartzeit geschätzt\, die Veranstalter be
+ stätigen sie später.\nhttps://en.wikipedia.org/wiki/6_Hours_of_Silverst
+ one
+URL:https://en.wikipedia.org/wiki/6_Hours_of_Silverstone
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-paulricard-05-01@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270501T153000Z
+DTEND:20270501T193000Z
+SUMMARY:4h Le Castellet · ELMS
+LOCATION:Circuit Paul Ricard\, Frankreich
+DESCRIPTION:ELMS · Runde 2\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/6_Hours_of_Castellet
+URL:https://en.wikipedia.org/wiki/6_Hours_of_Castellet
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-lagunaseca-05-02@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270502T210000Z
+DTEND:20270502T234000Z
+SUMMARY:IMSA Laguna Seca · IMSA
+LOCATION:WeatherTech Raceway Laguna Seca\, USA
+DESCRIPTION:IMSA · Runde 4\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.imsa.com
+URL:https://www.imsa.com
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2027-christchurch-05-08@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270508T010000Z
+DTEND:20270509T033000Z
+SUMMARY:Supercars Christchurch · Supercars
+LOCATION:Euromarque Motorsport Park\, Neuseeland
+DESCRIPTION:Supercars · Runde 4\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://www.supercars.com
+URL:https://www.supercars.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-oschersleben-05-08@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270508T113000Z
+DTEND:20270509T123000Z
+SUMMARY:DTM Oschersleben · DTM
+LOCATION:Motorsport Arena Oschersleben\, Deutschland
+DESCRIPTION:DTM · Runde 2\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.dtm.com
+URL:https://www.dtm.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2027-brandsindy-05-09@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270509T110000Z
+DTEND:20270509T163000Z
+SUMMARY:BTCC Brands Hatch · BTCC
+LOCATION:Brands Hatch (Indy)\, Großbritannien
+DESCRIPTION:BTCC · Runde 2\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.btcc.net
+URL:https://www.btcc.net
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-2027-cota-05-09@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270509T160000Z
+DTEND:20270510T000000Z
+SUMMARY:8h Austin · IGTC
+LOCATION:Circuit of the Americas\, USA
+DESCRIPTION:IGTC · Runde 2\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/Texas_8_Hour
+URL:https://en.wikipedia.org/wiki/Texas_8_Hour
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2027-taupo-05-15@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270515T010000Z
+DTEND:20270516T033000Z
+SUMMARY:Supercars Taupō · Supercars
+LOCATION:Taupō International Motorsport Park\, Neuseeland
+DESCRIPTION:Supercars · Runde 6\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://www.supercars.com
+URL:https://www.supercars.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-spa-05-15@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270515T110000Z
+DTEND:20270515T170000Z
+SUMMARY:6h Spa · FIA WEC
+LOCATION:Circuit de Spa-Francorchamps\, Belgien
+DESCRIPTION:FIA WEC · Runde 4\nStartzeit geschätzt\, die Veranstalter be
+ stätigen sie später.\nhttps://en.wikipedia.org/wiki/6_Hours_of_Spa-Fran
+ corchamps
+URL:https://en.wikipedia.org/wiki/6_Hours_of_Spa-Francorchamps
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-2027-imola-05-23@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270523T130000Z
+DTEND:20270523T160000Z
+SUMMARY:3h Imola · GTWC Endurance
+LOCATION:Autodromo Enzo e Dino Ferrari\, Italien
+DESCRIPTION:GTWC Endurance · Runde 2\nStartzeit geschätzt\, die Veransta
+ lter bestätigen sie später.\nhttps://www.gt-world-challenge-europe.com
+URL:https://www.gt-world-challenge-europe.com
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-2027-nordschleife-05-29@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270529T130000Z
+DTEND:20270530T130000Z
+SUMMARY:24h Nürburgring · IGTC
+LOCATION:Nürburgring Nordschleife\, Deutschland
+DESCRIPTION:IGTC · Runde 3\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/N%C3%BCrburgring_24_H
+ ours
+URL:https://en.wikipedia.org/wiki/N%C3%BCrburgring_24_Hours
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2027-snetterton-05-30@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270530T110000Z
+DTEND:20270530T163000Z
+SUMMARY:BTCC Snetterton · BTCC
+LOCATION:Snetterton Circuit\, Großbritannien
+DESCRIPTION:BTCC · Runde 3\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.btcc.net
+URL:https://www.btcc.net
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:stai-2027-fuji-06-05@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270605T060000Z
+DTEND:20270606T060000Z
+SUMMARY:24h Fuji · Super Taikyu
+LOCATION:Fuji Speedway\, Japan
+DESCRIPTION:Super Taikyu · Runde 2\nStartzeit geschätzt\, die Veranstalt
+ er bestätigen sie später.\nhttps://en.wikipedia.org/wiki/Fuji_24_Hours
+URL:https://en.wikipedia.org/wiki/Fuji_24_Hours
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-detroit-06-05@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270605T190500Z
+DTEND:20270605T204500Z
+SUMMARY:IMSA Detroit · IMSA
+LOCATION:Detroit Street Circuit\, USA
+DESCRIPTION:IMSA · Runde 5\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/Detroit_Grand_Prix_(I
+ ndyCar)
+URL:https://en.wikipedia.org/wiki/Detroit_Grand_Prix_(IndyCar)
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-lemans-06-12@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270612T140000Z
+DTEND:20270613T140000Z
+SUMMARY:24h Le Mans · FIA WEC
+LOCATION:Circuit de la Sarthe\, Frankreich
+DESCRIPTION:FIA WEC · Runde 5\nStartzeit geschätzt\, die Veranstalter be
+ stätigen sie später.\nhttps://en.wikipedia.org/wiki/24_Hours_of_Le_Mans
+URL:https://en.wikipedia.org/wiki/24_Hours_of_Le_Mans
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2027-oultonpark-06-13@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270613T110000Z
+DTEND:20270613T163000Z
+SUMMARY:BTCC Oulton Park · BTCC
+LOCATION:Oulton Park\, Großbritannien
+DESCRIPTION:BTCC · Runde 4\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.btcc.net
+URL:https://www.btcc.net
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2027-hiddenvalley-06-19@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270619T033000Z
+DTEND:20270620T060000Z
+SUMMARY:Supercars Darwin · Supercars
+LOCATION:Hidden Valley Raceway\, Australien
+DESCRIPTION:Supercars · Runde 6\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://www.supercars.com
+URL:https://www.supercars.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-lausitzring-06-19@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270619T113000Z
+DTEND:20270620T123000Z
+SUMMARY:DTM Lausitzring · DTM
+LOCATION:Lausitzring\, Deutschland
+DESCRIPTION:DTM · Runde 3\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.dtm.com
+URL:https://www.dtm.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-2027-spa-06-26@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270626T143000Z
+DTEND:20270627T143000Z
+SUMMARY:24h Spa · GTWC Endurance · IGTC
+LOCATION:Circuit de Spa-Francorchamps\, Belgien
+DESCRIPTION:GTWC Endurance · IGTC · Runde 3\nStartzeit geschätzt\, die 
+ Veranstalter bestätigen sie später.\nhttps://en.wikipedia.org/wiki/Spa_
+ 24_Hours
+URL:https://en.wikipedia.org/wiki/Spa_24_Hours
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-watkinsglen-06-27@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270627T144000Z
+DTEND:20270627T204000Z
+SUMMARY:6h Watkins Glen · IMSA
+LOCATION:Watkins Glen International\, USA
+DESCRIPTION:IMSA · Runde 6\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/6_Hours_of_Watkins_Gl
+ en
+URL:https://en.wikipedia.org/wiki/6_Hours_of_Watkins_Glen
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-norisring-07-03@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270703T113000Z
+DTEND:20270704T123000Z
+SUMMARY:DTM Norisring · DTM
+LOCATION:Norisring\, Deutschland
+DESCRIPTION:DTM · Runde 4\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.dtm.com
+URL:https://www.dtm.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-imola-07-04@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270704T100000Z
+DTEND:20270704T140000Z
+SUMMARY:4h Imola · ELMS
+LOCATION:Autodromo Enzo e Dino Ferrari\, Italien
+DESCRIPTION:ELMS · Runde 3\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/4_Hours_of_Imola
+URL:https://en.wikipedia.org/wiki/4_Hours_of_Imola
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2027-townsville-07-10@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270710T030000Z
+DTEND:20270711T053000Z
+SUMMARY:Townsville 500 · Supercars
+LOCATION:Reid Park Street Circuit\, Australien
+DESCRIPTION:Supercars · Runde 7\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://en.wikipedia.org/wiki/Townsville_500
+URL:https://en.wikipedia.org/wiki/Townsville_500
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-interlagos-07-11@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270711T143000Z
+DTEND:20270711T203000Z
+SUMMARY:6h São Paulo · FIA WEC
+LOCATION:Autódromo José Carlos Pace\, Brasilien
+DESCRIPTION:FIA WEC · Runde 6\nStartzeit geschätzt\, die Veranstalter be
+ stätigen sie später.\nhttps://en.wikipedia.org/wiki/6_Hours_of_S%C3%A3o
+ _Paulo
+URL:https://en.wikipedia.org/wiki/6_Hours_of_S%C3%A3o_Paulo
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-ctmp-07-11@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270711T180000Z
+DTEND:20270711T204000Z
+SUMMARY:IMSA Mosport · IMSA
+LOCATION:Canadian Tire Motorsport Park\, Kanada
+DESCRIPTION:IMSA · Runde 7\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/Chevrolet_Grand_Prix
+URL:https://en.wikipedia.org/wiki/Chevrolet_Grand_Prix
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:stai-2027-autopolis-07-25@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270725T020000Z
+DTEND:20270725T070000Z
+SUMMARY:Super Taikyu Autopolis · Super Taikyu
+LOCATION:Autopolis\, Japan
+DESCRIPTION:Super Taikyu · Runde 3\nStartzeit geschätzt\, die Veranstalt
+ er bestätigen sie später.\nhttps://supertaikyu.com
+URL:https://supertaikyu.com
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2027-thruxton-07-25@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270725T110000Z
+DTEND:20270725T163000Z
+SUMMARY:BTCC Thruxton · BTCC
+LOCATION:Thruxton Circuit\, Großbritannien
+DESCRIPTION:BTCC · Runde 5\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.btcc.net
+URL:https://www.btcc.net
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2027-wanneroo-08-07@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270807T050000Z
+DTEND:20270808T073000Z
+SUMMARY:Supercars Perth · Supercars
+LOCATION:Wanneroo Raceway\, Australien
+DESCRIPTION:Supercars · Runde 8\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://www.supercars.com
+URL:https://www.supercars.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-zandvoort-08-07@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270807T113000Z
+DTEND:20270808T123000Z
+SUMMARY:DTM Zandvoort · DTM
+LOCATION:Circuit Zandvoort\, Niederlande
+DESCRIPTION:DTM · Runde 5\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.dtm.com
+URL:https://www.dtm.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2027-knockhill-08-08@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270808T110000Z
+DTEND:20270808T163000Z
+SUMMARY:BTCC Knockhill · BTCC
+LOCATION:Knockhill Racing Circuit\, Großbritannien
+DESCRIPTION:BTCC · Runde 6\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.btcc.net
+URL:https://www.btcc.net
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-roadamerica-08-08@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270808T161000Z
+DTEND:20270808T221000Z
+SUMMARY:6h Road America · IMSA
+LOCATION:Road America\, USA
+DESCRIPTION:IMSA · Runde 8\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/SportsCar_Endurance_G
+ rand_Prix
+URL:https://en.wikipedia.org/wiki/SportsCar_Endurance_Grand_Prix
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2027-croft-08-15@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270815T110000Z
+DTEND:20270815T163000Z
+SUMMARY:BTCC Croft · BTCC
+LOCATION:Croft Circuit\, Großbritannien
+DESCRIPTION:BTCC · Runde 7\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.btcc.net
+URL:https://www.btcc.net
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-nurburgring-08-21@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270821T113000Z
+DTEND:20270822T123000Z
+SUMMARY:DTM Nürburgring · DTM
+LOCATION:Nürburgring\, Deutschland
+DESCRIPTION:DTM · Runde 6\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.dtm.com
+URL:https://www.dtm.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-spa-08-22@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270822T100000Z
+DTEND:20270822T140000Z
+SUMMARY:4h Spa · ELMS
+LOCATION:Circuit de Spa-Francorchamps\, Belgien
+DESCRIPTION:ELMS · Runde 4\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/4_Hours_of_Spa-Franco
+ rchamps
+URL:https://en.wikipedia.org/wiki/4_Hours_of_Spa-Francorchamps
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-vir-08-22@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270822T180000Z
+DTEND:20270822T204000Z
+SUMMARY:IMSA VIR · IMSA
+LOCATION:Virginia International Raceway\, USA
+DESCRIPTION:IMSA · Runde 9\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/GT_Challenge_at_VIR
+URL:https://en.wikipedia.org/wiki/GT_Challenge_at_VIR
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:stai-2027-sugo-08-29@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270829T020000Z
+DTEND:20270829T070000Z
+SUMMARY:Super Taikyu Sugo · Super Taikyu
+LOCATION:Sportsland SUGO\, Japan
+DESCRIPTION:Super Taikyu · Runde 4\nStartzeit geschätzt\, die Veranstalt
+ er bestätigen sie später.\nhttps://supertaikyu.com
+URL:https://supertaikyu.com
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2027-sandown-08-29@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270829T020000Z
+DTEND:20270829T050000Z
+SUMMARY:Sandown 500 · Supercars
+LOCATION:Sandown Raceway\, Australien
+DESCRIPTION:Supercars · Runde 9\nStartzeit geschätzt\, die Veranstalter 
+ bestätigen sie später.\nhttps://en.wikipedia.org/wiki/Sandown_500
+URL:https://en.wikipedia.org/wiki/Sandown_500
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-2027-nurburgring-08-29@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270829T130000Z
+DTEND:20270829T160000Z
+SUMMARY:3h Nürburgring · GTWC Endurance
+LOCATION:Nürburgring\, Deutschland
+DESCRIPTION:GTWC Endurance · Runde 4\nStartzeit geschätzt\, die Veransta
+ lter bestätigen sie später.\nhttps://www.gt-world-challenge-europe.com
+URL:https://www.gt-world-challenge-europe.com
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:igtc-2027-suzuka-09-05@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270905T033000Z
+DTEND:20270905T090000Z
+SUMMARY:1000 km Suzuka · IGTC
+LOCATION:Suzuka Circuit\, Japan
+DESCRIPTION:IGTC · Runde 5\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/Suzuka_1000_km
+URL:https://en.wikipedia.org/wiki/Suzuka_1000_km
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-silverstone-09-05@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270905T110000Z
+DTEND:20270905T150000Z
+SUMMARY:4h Silverstone · ELMS
+LOCATION:Silverstone Circuit\, Großbritannien
+DESCRIPTION:ELMS · Runde 5\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/4_Hours_of_Silverston
+ e
+URL:https://en.wikipedia.org/wiki/4_Hours_of_Silverstone
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2027-donington-09-12@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270912T110000Z
+DTEND:20270912T163000Z
+SUMMARY:BTCC Donington · BTCC
+LOCATION:Donington Park (GP)\, Großbritannien
+DESCRIPTION:BTCC · Runde 8\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.btcc.net
+URL:https://www.btcc.net
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-cota-09-12@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270912T170000Z
+DTEND:20270912T230000Z
+SUMMARY:6h Austin · FIA WEC
+LOCATION:Circuit of the Americas\, USA
+DESCRIPTION:FIA WEC · Runde 7\nStartzeit geschätzt\, die Veranstalter be
+ stätigen sie später.\nhttps://en.wikipedia.org/wiki/Lone_Star_Le_Mans
+URL:https://en.wikipedia.org/wiki/Lone_Star_Le_Mans
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2027-thebend-09-19@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270919T023000Z
+DTEND:20270919T053000Z
+SUMMARY:The Bend 500 · Supercars
+LOCATION:The Bend Motorsport Park\, Australien
+DESCRIPTION:Supercars · Runde 10\nStartzeit geschätzt\, die Veranstalter
+  bestätigen sie später.\nhttps://en.wikipedia.org/wiki/The_Bend_500
+URL:https://en.wikipedia.org/wiki/The_Bend_500
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-indianapolis-09-19@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270919T180000Z
+DTEND:20270919T204000Z
+SUMMARY:IMSA Indianapolis · IMSA
+LOCATION:Indianapolis Motor Speedway\, USA
+DESCRIPTION:IMSA · Runde 10\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/IMSA_Battle_on_the_Br
+ icks
+URL:https://en.wikipedia.org/wiki/IMSA_Battle_on_the_Bricks
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-sachsenring-09-25@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270925T113000Z
+DTEND:20270926T123000Z
+SUMMARY:DTM Sachsenring · DTM
+LOCATION:Sachsenring\, Deutschland
+DESCRIPTION:DTM · Runde 7\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.dtm.com
+URL:https://www.dtm.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-fuji-09-26@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270926T020000Z
+DTEND:20270926T080000Z
+SUMMARY:6h Fuji · FIA WEC
+LOCATION:Fuji Speedway\, Japan
+DESCRIPTION:FIA WEC · Runde 8\nStartzeit geschätzt\, die Veranstalter be
+ stätigen sie später.\nhttps://en.wikipedia.org/wiki/6_Hours_of_Fuji
+URL:https://en.wikipedia.org/wiki/6_Hours_of_Fuji
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2027-silverstone-09-26@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20270926T110000Z
+DTEND:20270926T163000Z
+SUMMARY:BTCC Silverstone · BTCC
+LOCATION:Silverstone Circuit\, Großbritannien
+DESCRIPTION:BTCC · Runde 9\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.btcc.net
+URL:https://www.btcc.net
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:stai-2027-suzuka-10-03@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20271003T020000Z
+DTEND:20271003T070000Z
+SUMMARY:Super Taikyu Suzuka · Super Taikyu
+LOCATION:Suzuka Circuit\, Japan
+DESCRIPTION:Super Taikyu · Runde 5\nStartzeit geschätzt\, die Veranstalt
+ er bestätigen sie später.\nhttps://supertaikyu.com
+URL:https://supertaikyu.com
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:dtm-2027-hockenheim-10-09@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20271009T113000Z
+DTEND:20271010T123000Z
+SUMMARY:DTM Hockenheim · DTM
+LOCATION:Hockenheimring\, Deutschland
+DESCRIPTION:DTM · Runde 8\nStartzeit geschätzt\, die Veranstalter bestä
+ tigen sie später.\nhttps://www.dtm.com
+URL:https://www.dtm.com
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:imsa-2027-roadatlanta-10-09@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20271009T161000Z
+DTEND:20271010T021000Z
+SUMMARY:Petit Le Mans · IMSA
+LOCATION:Michelin Raceway Road Atlanta\, USA
+DESCRIPTION:IMSA · Runde 11\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/Petit_Le_Mans
+URL:https://en.wikipedia.org/wiki/Petit_Le_Mans
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2027-bathurst-10-10@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20271010T001500Z
+DTEND:20271010T064500Z
+SUMMARY:Bathurst 1000 · Supercars
+LOCATION:Mount Panorama Circuit\, Australien
+DESCRIPTION:Supercars · Runde 11\nStartzeit geschätzt\, die Veranstalter
+  bestätigen sie später.\nhttps://en.wikipedia.org/wiki/Bathurst_1000
+URL:https://en.wikipedia.org/wiki/Bathurst_1000
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:btcc-2027-brandsgp-10-10@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20271010T110000Z
+DTEND:20271010T163000Z
+SUMMARY:BTCC Brands Hatch · BTCC
+LOCATION:Brands Hatch (GP)\, Großbritannien
+DESCRIPTION:BTCC · Runde 10\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://www.btcc.net
+URL:https://www.btcc.net
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-portimao-10-16@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20271016T110000Z
+DTEND:20271016T150000Z
+SUMMARY:4h Portimão · ELMS
+LOCATION:Algarve International Circuit\, Portugal
+DESCRIPTION:ELMS · Runde 6\nStartzeit geschätzt\, die Veranstalter best
+ ätigen sie später.\nhttps://en.wikipedia.org/wiki/4_Hours_of_Portim%C3%
+ A3o
+URL:https://en.wikipedia.org/wiki/4_Hours_of_Portim%C3%A3o
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2027-goldcoast-10-23@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20271023T030000Z
+DTEND:20271024T053000Z
+SUMMARY:Gold Coast 500 · Supercars
+LOCATION:Surfers Paradise Street Circuit\, Australien
+DESCRIPTION:Supercars · Runde 12\nStartzeit geschätzt\, die Veranstalter
+  bestätigen sie später.\nhttps://en.wikipedia.org/wiki/Gold_Coast_500
+URL:https://en.wikipedia.org/wiki/Gold_Coast_500
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:gtwc-2027-barcelona-10-24@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20271024T130000Z
+DTEND:20271024T160000Z
+SUMMARY:3h Barcelona · GTWC Endurance
+LOCATION:Circuit de Barcelona-Catalunya\, Spanien
+DESCRIPTION:GTWC Endurance · Runde 5\nStartzeit geschätzt\, die Veransta
+ lter bestätigen sie später.\nhttps://www.gt-world-challenge-europe.com
+URL:https://www.gt-world-challenge-europe.com
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:stai-2027-okayama-10-31@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20271031T020000Z
+DTEND:20271031T070000Z
+SUMMARY:Super Taikyu Okayama · Super Taikyu
+LOCATION:Okayama International Circuit\, Japan
+DESCRIPTION:Super Taikyu · Runde 6\nStartzeit geschätzt\, die Veranstalt
+ er bestätigen sie später.\nhttps://supertaikyu.com
+URL:https://supertaikyu.com
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2027-phillipisland-11-06@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20271106T020000Z
+DTEND:20271107T043000Z
+SUMMARY:Phillip Island 500 · Supercars
+LOCATION:Phillip Island Grand Prix Circuit\, Australien
+DESCRIPTION:Supercars · Runde 13\nStartzeit geschätzt\, die Veranstalter
+  bestätigen sie später.\nhttps://en.wikipedia.org/wiki/Phillip_Island_5
+ 00
+URL:https://en.wikipedia.org/wiki/Phillip_Island_500
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-sakhir-11-06@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20271106T110000Z
+DTEND:20271106T190000Z
+SUMMARY:8h Bahrain · FIA WEC
+LOCATION:Bahrain International Circuit\, Bahrain
+DESCRIPTION:FIA WEC · Runde 9\nStartzeit geschätzt\, die Veranstalter be
+ stätigen sie später.\nhttps://en.wikipedia.org/wiki/8_Hours_of_Bahrain
+URL:https://en.wikipedia.org/wiki/8_Hours_of_Bahrain
+CATEGORIES:Langstrecke
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2027-adelaide-11-26@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20271126T023000Z
+DTEND:20271128T050000Z
+SUMMARY:Supercars Adelaide · Supercars
+LOCATION:Adelaide Street Circuit\, Australien
+DESCRIPTION:Supercars · Runde 14\nStartzeit geschätzt\, die Veranstalter
+  bestätigen sie später.\nhttps://en.wikipedia.org/wiki/Adelaide_500
+URL:https://en.wikipedia.org/wiki/Adelaide_500
+CATEGORIES:Tourenwagen
+END:VEVENT
+BEGIN:VEVENT
+UID:stai-2027-fuji-12-05@langstrecken-tracker
+DTSTAMP:20261216T000000Z
+DTSTART:20271205T060000Z
+DTEND:20271205T110000Z
+SUMMARY:Super Taikyu Fuji · Super Taikyu
+LOCATION:Fuji Speedway\, Japan
+DESCRIPTION:Super Taikyu · Runde 7\nStartzeit geschätzt\, die Veranstalt
+ er bestätigen sie später.\nhttps://supertaikyu.com
+URL:https://supertaikyu.com
+CATEGORIES:Langstrecke
+END:VEVENT
+END:VCALENDAR

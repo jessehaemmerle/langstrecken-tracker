@@ -1,0 +1,728 @@
+{{Short description|European racing season}}
+{{Use dmy dates|date=July 2026}}
+{{Motorsport season
+|series = European Le Mans Series
+|year = 2027
+|footer = <small>Support series:</small><br />[[2027 Le Mans Cup|Le Mans Cup]]<br />[[2027 Road to Le Mans|Road to Le Mans]]<br />[[2027 Ligier European Series|Ligier European Series]]
+}}
+
+The '''2027 European Le Mans Series''' will be the twenty-fourth season of the [[Automobile Club de l'Ouest]]'s (ACO) European Le Mans Series. The six-event season will begin at [[Circuit de Barcelona-Catalunya]] on 14 March and is scheduled to finish at [[Algarve International Circuit]] on 16 October.<ref name="Calendar2027">{{Cite web |title=Six-Race Calendar and Early Start for Exciting 2027 ELMS Season|url=https://www.europeanlemansseries.com/en/news/six-race-calendar-and-early-start-for-exciting-2027-elms-season/13656 |website=European Le Mans Series |publisher=[[Automobile Club de l'Ouest]]|last=Carter|first=Jeff|date=3 July 2026 |access-date=3 July 2026}}</ref><ref name="CalendarUpdate"/>
+
+The series is open to [[Le Mans Prototype]]s, divided into the [[Le Mans Prototype#LMP2|LMP2]] and [[Le Mans Prototype#LMP3|LMP3]] classes, and [[grand tourer]]-style racing cars in the [[Group GT3|LMGT3]] class. The LMP2 classes were renamed, with LMP2 becoming LMP2 Pro, and LMP2 Pro-Am becoming LMP2.<ref name="LMP2Classes">{{Cite web |title=New Names for Le Mans, ELMS LMP2 Classes |url=https://sportscar365.com/lemans/elms/new-names-for-le-mans-elms-lmp2-divisions/ |website=Sportscar365 |last=Lickorish |first=Stephen |publisher=John Dagys Media |date=10 November 2026 |access-date=10 November 2026}}</ref>
+
+==Calendar==
+The calendar for the 2027 season was announced on 3 July 2026. The calendar features the same six circuits in the same order as the [[2026 European Le Mans Series|previous season]], with the only notable change being the opening round moving from an April date to March.<ref name="Calendar2027"/> In September 2026, the [[4 Hours of Portimão]] was moved back two weeks, with the race now taking place on 16 October.<ref name="CalendarUpdate">{{Cite web |title=2027 ELMS Season Finale Moves Back Two Weeks|url=https://www.europeanlemansseries.com/en/news/2027-season-finale-moves-back-two-weeks/13803 |website=European Le Mans Series |publisher=[[Automobile Club de l'Ouest]]|last=Carter|first=Jeff|date=22 September 2026 |access-date=22 September 2026}}</ref>
+
+For the second round at [[Circuit Paul Ricard|Le Castellet]], the chicane on the Mistral Straight will be removed, allowing drivers to use the full {{convert|1.8|km|mi|adj=on|abbr=on}} long straight for the first time since [[2024 4 Hours of Le Castellet|2024]], and the race will also finish at night for the first time since [[2020 Le Castellet 240|2020]] which finished at night due to COVID-19 restrictions.<ref name="ELMS2027">{{Cite web |title=Earlier Start for Unchanged 2027 Calendar |url=https://sportscar365.com/lemans/elms/earlier-start-for-unchanged-2027-calendar/ |website=Sportscar365 |last=Lickorish |first=Stephen |publisher=John Dagys Media |date=3 July 2026 |access-date=3 July 2026}}</ref><ref>{{cite web|url=https://www.dailysportscar.com/2026/12/01/4h-le-castellet-to-finish-at-night-in-2027.html|title=4H Le Castellet To Finish At Night In 2027|website=Dailysportscar|last=Wane|first=Ewan|date=1 December 2026|access-date=1 December 2026}}</ref>
+
+{{location map+ |float=right |Europe |width=270
+|alt=Race locations 2025 FIA WEC
+|caption=Locations of the 2027 races
+|places=
+ {{location map~ |Europe |lat=41.57 |long=2.261111 |label='''[[Circuit de Barcelona-Catalunya|Barcelona]]''' |label_size=70 |position=left}}
+ {{location map~ |Europe |lat=43.250556 |long=5.791667 |label='''[[Circuit Paul Ricard|Le<br />Castellet]]''' |label_size=70 |position=top}}
+ {{location map~ |Europe |lat=44.341111 |long=11.713333 |label='''[[Autodromo Enzo e Dino Ferrari|Imola]]''' |label_size=70 |position=bottom}}
+ {{location map~ |Europe |lat=50.437222 |long=5.971389 |label='''[[Circuit de Spa-Francorchamps|Spa]]''' |label_size=70 |position=left}}
+ {{location map~ |Europe |lat=52.071 |long=-1.016 |label='''[[Silverstone Circuit|Silverstone]]''' |label_size=70 |position=right}}
+ {{location map~ |Europe |lat=37.232 |long=-8.632 |label='''[[Algarve International Circuit|Portimão]]''' |label_size=70 |position=right}}
+}}
+
+{| class="wikitable" style="font-size: 85%;"
+|+
+!Rnd
+!Race
+!Circuit
+!Location
+!Date
+|-
+!
+| Prologue
+| rowspan="2" | [[Circuit de Barcelona-Catalunya]]
+| rowspan="2" | {{flagicon|ESP}} [[Montmeló]], [[Spain]]
+| 8/9 March
+|-
+! 1
+| [[4 Hours of Barcelona]]
+| 14 March
+|-
+! 2
+| [[6 Hours of Castellet|4 Hours of Le Castellet]]
+| [[Circuit Paul Ricard]]
+| {{flagicon|FRA}} [[Le Castellet, Var|Le Castellet]], [[France]]
+| 1 May
+|-
+! 3
+| [[4 Hours of Imola]]
+| [[Imola Circuit]]
+| {{flagicon|ITA}} [[Imola]], [[Italy]]
+| 4 July 
+|-
+! 4
+| [[4 Hours of Spa-Francorchamps]]
+| [[Circuit de Spa-Francorchamps]]
+| {{flagicon|BEL}} [[Stavelot]], [[Belgium]]
+| 22 August
+|-
+! 5
+| [[4 Hours of Silverstone|Goodyear 4 Hours of Silverstone]]
+| [[Silverstone Circuit]]
+| {{flagicon|GBR}} [[Silverstone]], [[United Kingdom]]
+| 5 September
+|-
+! 6
+| [[4 Hours of Portimão]]
+| [[Algarve International Circuit]]
+| {{flagicon|PRT}} [[Portimão]], [[Portugal]]
+| 16 October
+|-class="sortbottom"
+|colspan="5" style="background-color:#EAECF0;text-align:center"|'''Sources:<ref>{{Cite web |title=Goodyear Becomes Title Sponsor for ELMS Silverstone Return|url=https://www.europeanlemansseries.com/article/goodyear-becomes-title-sponsor-for-elms-silverstone-return-674f389f20a1f249db7efd95 |website=European Le Mans Series |publisher=[[Automobile Club de l'Ouest]]|date=3 December 2024 |access-date=15 December 2024}}</ref>'''
+|}
+
+== Entries ==
+=== LMP2 ===
+All cars in the [[Le Mans Prototype#LMP2|LMP2]] class use the [[Gibson GK428]] [[V8 engine]] and [[Goodyear Tire and Rubber Company|Goodyear]] tyres. Entries are divided into the LMP2 Pro and LMP2 classes, the latter accommodating teams with a Bronze-rated driver in their line-up.<ref>{{cite web|url=https://www.europeanlemansseries.com/en/news/aco-and-lmem-introduce-a-unified-category-system-across-their-endurance-racing-championships/13935|title=ACO and LMEM introduce a unified category system across their endurance racing championships|website=European Le Mans Series|publisher=[[Automobile Club de l'Ouest]]|date=10 November 2026|access-date=24 November 2026}}</ref>
+{|
+|
+{| class="wikitable" style="font-size: 85%;"
+! Entrant/Team
+! Chassis
+! {{Tooltip|No.|Car number}}
+! MISC
+! Drivers
+! Rounds
+|-
+| rowspan="3" | {{flagicon|LUX}} [[DKR Engineering|Skylux by DKR]]<ref name="48Entries">{{cite web|url=https://www.europeanlemansseries.com/en/news/a-stellar-48-car-grid-for-the-2027-elms-season/13985|title=A Stellar 48-car grid for the 2027 ELMS Season|website=European Le Mans Series|publisher=[[Automobile Club de l'Ouest]]|last=Carter|first=Jeff|date=4 December 2026|access-date=4 December 2026}}</ref>
+| rowspan="3" nowrap| [[Oreca 07]]
+| rowspan="3" align="center" | 3
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:#00B5E2;">P2</span>'''
+| {{flagicon|BEL}} Jean Glorieux<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="6" | {{flagicon|GBR}} [[Vector Sport]]<ref name="VectorLMP2">{{cite web|url=https://www.dailysportscar.com/2026/12/04/vector-sport-confirms-two-car-lmp2-pro-effort-for-2027.html|title=Vector Sport Confirms Two-Car LMP2 Pro Effort For 2027|website=Dailysportscar|last=Wane|first=Ewan|date=4 December 2026|access-date=4 December 2026}}</ref>
+| rowspan="6" | [[Oreca 07]]
+| rowspan="3" align="center" | 7
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:navy;">P</span>'''
+| {{flagicon|MEX}} [[Jesse Carrasquedo Jr.]]<ref name="VectorLMP2"/>
+| TBC
+|-
+| {{flagicon|ARG}} [[Sacha Fenestraz]]<ref name="VectorLMP2"/>
+| TBC
+|-
+| {{flagicon|CHE}} [[Enea Frey]]<ref name="VectorLMP2"/>
+| TBC
+|-
+| rowspan="3" align="center" | 10
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:navy;">P</span>'''
+| {{flagicon|IRL}} [[Ryan Cullen]]<ref name="VectorLMP2"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" nowrap| {{flagicon|FRA}} [[TDS Racing|Shopify Rebellion by TDS]]<ref name="ShopifyTDS">{{cite web|url=https://www.endurance-info.com/auto/article/122262-tds-racing-sous-banniere-shopify-rebellion-tds-en-2027|title=TDS Racing sous bannière Shopify Rebellion by TDS en 2027|website=Endurance-Info|language=fr|date=3 December 2026|access-date=3 December 2026}}</ref><ref name="48Entries"/>
+| rowspan="3" | [[Oreca 07]]
+| rowspan="3" align="center" | 14
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:navy;">P</span>'''
+| {{flagicon|CHE}} [[Mathias Beche]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|POL}} Team Virage<ref name="48Entries"/>
+| rowspan="3" | [[Oreca 07]]
+| rowspan="3" align="center" | 16
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:#00B5E2;">P2</span>'''
+| {{flagicon|AUS}} [[James Allen (racing driver)|James Allen]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon|DEU}} [[Laurin Heinrich]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon|GRC}} [[Kriton Lendoudis]]<ref name="48Entries"/>
+| TBC
+|-
+| rowspan="6" | {{flagicon|FRA}} [[IDEC Sport Racing|IDEC Sport]]<ref name="IDEC2027">{{cite web|url=https://www.endurance-info.com/auto/article/122356-idec-sport-entre-fidelite-et-renouveau-pour-2027|title=IDEC Sport entre fidélité et renouveau pour 2027|website=Endurance-Info|language=fr|date=14 December 2026|access-date=14 December 2026}}</ref>
+| rowspan="6" | [[Oreca 07]]
+| rowspan="3" align="center" | 18
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:navy;">P</span>'''
+| {{flagicon|AUS}} [[Gianmarco Pradel]]<ref name="IDEC2027"/>
+| TBC
+|-
+| {{flagicon|ITA}} [[Matteo Quintarelli]]<ref name="IDEC2027"/>
+| TBC
+|-
+| {{flagicon|ITA}} [[Valerio Rinicella]]<ref name="IDEC2027"/>
+| TBC
+|-
+| rowspan="3" align="center" | 28
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:#00B5E2;">P2</span>'''
+| {{flagicon|FRA}} [[Paul-Loup Chatin]]<ref name="IDEC2027"/>
+| TBC
+|-
+| {{flagicon|FRA}} [[Paul Lafargue (racing driver)|Paul Lafargue]]<ref name="IDEC2027"/>
+| TBC
+|-
+| {{flagicon|RUS}} [[Vladislav Lomko]]<ref name="IDEC2027"/>
+| TBC
+|-
+| rowspan="6" | {{flagicon|PRT}} [[Algarve Pro Racing]]<ref name="APR20">{{cite web|url=https://sportscar365.com/lemans/elms/pro-am-champions-to-defend-title-with-algarve-pro-racing/|title=Pro-Am Champions to Defend Title with Algarve Pro Racing|website=Sportscar365|publisher=John Dagys Media|last=Lickorish|first=Stephen|date=2 December 2026|access-date=2 December 2026}}</ref><ref name="APR25">{{cite web|url=https://www.dailysportscar.com/2026/12/03/barnicoat-gray-join-algarve-pro-racing-for-2027-elms.html|title=Barnicoat & Gray Join Algarve Pro Racing For 2027 ELMS|website=Dailysportscar|last=Wane|first=Ewan|date=3 December 2026|access-date=3 December 2026}}</ref>
+| rowspan="6" | [[Oreca 07]]
+| rowspan="3" align="center" | 20
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:#00B5E2;">P2</span>'''
+| {{flagicon|DNK}} [[Malthe Jakobsen]]<ref name="APR20"/>
+| TBC
+|-
+| {{flagicon|DNK}} [[Michael Jensen (racing driver)|Michael Jensen]]<ref name="APR20"/>
+| TBC
+|-
+| {{flagicon|ITA}} [[Enzo Trulli]]<ref name="APR20"/>
+| TBC
+|-
+| rowspan="3" align="center" | 25
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:navy;">P</span>'''
+| {{flagicon|GBR}} [[Ben Barnicoat]]<ref name="APR25"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Oliver Gray]]<ref name="APR25"/>
+| TBC
+|-
+| {{flagicon|LIE}} [[Matthias Kaiser]]<ref name="APR25"/>
+| TBC
+|-
+| rowspan="6" | {{flagicon|GBR}} [[United Autosports]]<ref name="UnitedELMS">{{cite web|url=https://www.dailysportscar.com/2026/12/04/young-talents-join-united-for-2027-elms-campaign.html|title=Young Talents Join United For 2027 ELMS Campaign|website=Dailysportscar|last=Wane|first=Ewan|date=4 December 2026|access-date=4 December 2026}}</ref>
+| rowspan="6" | [[Oreca 07]]
+| rowspan="3" align="center" | 21
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:navy;">P</span>'''
+| {{flagicon|GBR}} [[Ben Hanley]]<ref name="UnitedELMS"/>
+| TBC
+|-
+| {{flagicon|DNK}} [[Theodor Jensen]]<ref name="UnitedELMS"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Sting Ray Robb]]<ref name="UnitedELMS"/>
+| TBC
+|-
+| rowspan="3" align="center" | 22
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:navy;">P</span>'''
+| {{flagicon|MEX}} [[Ian Aguilera]]<ref name="UnitedELMS"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Tom Fleming (racing driver)|Tom Fleming]]<ref name="UnitedELMS"/>
+| TBC
+|-
+| {{flagicon|AUS}} [[Griffin Peebles]]<ref name="UnitedELMS"/>
+| TBC
+|-
+| rowspan="6" | {{flagicon|USA}} [[Nielsen Racing|Unconventional Racing]]<ref name="UnconventionalNielsen">{{cite web|url=https://www.dailysportscar.com/2026/11/24/unconventional-racing-launches-new-identity-2027-lmp2-programmes.html|title=Unconventional Racing Launches New Identity, 2027 LMP2 Programmes|website=Dailysportscar|last=O'Connell|first=RJ|date=24 November 2026|access-date=24 November 2026}}</ref><ref name="48Entries"/>
+| rowspan="6" | [[Oreca 07]]
+| rowspan="3" align="center" | 24
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:navy;">P</span>'''
+| {{flagicon|NLD}} [[Rik Koen]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon|NLD}} [[Richard Verschoor]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" align="center" | 27
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:#00B5E2;">P2</span>'''
+| {{flagicon|USA}} [[Scott Huffaker]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Steven Thomas (racing driver)|Steven Thomas]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|FRA}} Forestier Racing by [[Panis Racing|Panis]]<ref>{{cite web|url=https://www.endurance-info.com/auto/article/122365-un-nouveau-partenariat-technique-entre-forestier-racing-panis-et-clx-motorsport|title=Un nouveau partenariat technique entre Forestier Racing by Panis et CLX Motorsport|website=Endurance-Info|language=fr|date=16 December 2026|access-date=16 December 2026}}</ref>
+| rowspan="9" | [[Oreca 07]]
+| rowspan="3" align="center" | 29
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:navy;">P</span>'''
+| {{flagicon|FRA}} [[Louis Rousset]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="6" | {{flagicon|CHE}} [[CLX Motorsport]]<ref name="48Entries"/>
+| rowspan="3" align="center" | 37
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:#00B5E2;">P2</span>'''
+| {{flagicon|FRA}} [[Adrien Closmenil]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon|FRA}} Louis Stern<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon|FRA}} [[Matthieu Vaxivière]]<ref name="48Entries"/>
+| TBC
+|-
+| rowspan="3" align="center" | 47
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:navy;">P</span>'''
+| {{flagicon|FRA}} [[Louis Iglesias]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|FRA}} [[Duqueine Team]]<ref name="48Entries"/>
+| rowspan="3" | [[Oreca 07]]
+| rowspan="3" align="center" | 30
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:navy;">P</span>'''
+| {{flagicon|SGP}} [[Danial Frost]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="6" | {{flagicon|POL}} [[Inter Europol Competition]]<ref name="48Entries"/>
+| rowspan="6" | [[Oreca 07]]
+| rowspan="3" align="center" | 34
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:navy;">P</span>'''
+| {{flagicon|PRT}} [[Filipe Albuquerque]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon|PRT}} [[Manuel Espírito Santo]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Bijoy Garg]]<ref name="48Entries"/>
+| TBC
+|-
+| rowspan="3" align="center" | 43
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:navy;">P</span>'''
+| {{flagicon|FRA}} [[Tom Dillmann]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Cian Shields]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Nick Yelloly]]<ref name="48Entries"/>
+| TBC
+|-
+| rowspan="3" | {{flagicon|FRA}} [[Signatech]]<ref name="SignatechLMP2">{{cite web|url=https://www.endurance-info.com/auto/article/122266-signatech-revient-en-lmp2-avec-lhypercar-en-ligne-de-mire|title=Signatech revient en LMP2, avec l'Hypercar en ligne de mire|website=Endurance-Info|language=fr|date=4 December 2026|access-date=4 December 2026}}</ref>
+| rowspan="3" | [[Oreca 07]]
+| rowspan="3" align="center" | 36
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:navy;">P</span>'''
+| {{flagicon|FRA}} [[Reshad de Gerus]]<ref name="SignatechLMP2"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|ITA}} [[AF Corse]]<ref name="48Entries"/>
+| rowspan="3" | [[Oreca 07]]
+| rowspan="3" align="center" | 83
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:#00B5E2;">P2</span>'''
+| {{flagicon|FRA}} [[François Perrodo]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|DEU}} [[Proton Competition]]<ref name="48Entries"/>
+| rowspan="3" | [[Oreca 07]]
+| rowspan="3" align="center" | 88
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:#00B5E2;">P2</span>'''
+| {{flagicon|AUT}} [[Horst Felbermayr Jr.]]<ref name="48Entries"/>
+| TBC
+|-
+|nowrap| {{flagicon|AUT}} [[Horst Felix Felbermayr]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|USA}} [[AO Racing|AO]] by [[TF Sport|TF]]<ref name="AOSpikeELMS27">{{cite web|url=https://www.endurance-info.com/auto/article/122236-ao-tf-sport-reconduit-son-trio-pour-2027|title=AO by TF Sport reconduit son trio pour 2027|website=Endurance-Info|language=fr|date=30 November 2026|access-date=30 November 2026}}</ref>
+| rowspan="3" | [[Oreca 07]]
+| rowspan="3" align="center" | 99
+| rowspan="3" align="center" | '''<span style="padding:1px 4px; color:white; background-color:#00B5E2;">P2</span>'''
+| {{flagicon|USA}} [[Dane Cameron]]<ref name="AOSpikeELMS27"/>
+| TBC
+|-
+| {{flagicon|CHE}} [[Louis Delétraz]]<ref name="AOSpikeELMS27"/>
+| TBC
+|-
+| {{flagicon|USA}} [[P. J. Hyett]]<ref name="AOSpikeELMS27"/>
+| TBC
+|}
+|valign="top"|
+{| class="wikitable" style="font-size: 85%;"
+! Icon
+! MISC
+|-
+|align=center| '''<span style="padding:1px 4px; color:white; background-color:navy;">P</span>'''
+| LMP2 Pro
+|-
+|align=center| '''<span style="padding:1px 4px; color:white; background-color:#00B5E2;">P2</span>'''
+| LMP2
+|}
+|}
+
+===LMP3===
+All cars in the [[Le Mans Prototype#LMP3|LMP3]] class use the [[Toyota V35A-FTS]] 3.5&nbsp;L [[twin-turbo]] [[V6 engine]] and [[Michelin]] tyres.<ref name="NewGenLMP3">{{cite web|url=https://www.24h-lemans.com/en/news/aco-announces-next-gen-lmp3-from-2025-58894|title=ACO announces next-gen LMP3 from 2025|website=[[24 Hours of Le Mans]]|publisher=[[Automobile Club de l'Ouest]]|date=11 July 2024|access-date=3 February 2025}}</ref>
+{| class="wikitable" style="font-size: 85%;"
+! Entrant/Team
+! Chassis
+! No.
+! Drivers
+! Rounds
+|-
+| rowspan="3" | {{flagicon|LUX}} [[DKR Engineering]]<ref name="48Entries"/>
+| rowspan="3" nowrap| [[Ligier JS P325]]
+| rowspan="3" align="center" | 4
+| {{flagicon|CHE}} Ralph Meichtry<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|DEU}} Rinaldi Racing<ref name="48Entries"/>
+| rowspan="3" | [[Ligier JS P325]]
+| rowspan="3" align="center" | 5
+| {{flagicon|GBR}} Isaac Barashi<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon|PRT}} José Cautela<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon|ESP}} [[Lucas Fluxá]]<ref name="48Entries"/>
+| TBC
+|-
+| rowspan="3" | {{flagicon|FRA}} ANS Motorsport<ref name="48Entries"/>
+| rowspan="3" | [[Ligier JS P325]]
+| rowspan="3" align="center" | 6
+| {{flagicon|FRA}} Paul Trojani<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" nowrap| {{flagicon|POL}} [[Inter Europol Competition]]<ref name="48Entries"/>
+| rowspan="3" | [[Ligier JS P325]]
+| rowspan="3" align="center" | 13
+|nowrap| {{flagicon|GBR}} Terrence Woodward<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|CHE}} [[CLX Motorsport]]<ref name="48Entries"/>
+| rowspan="3" | [[Ligier JS P325]]
+| rowspan="3" align="center" | 17
+| {{flagicon|BRA}} [[Alexander Jacoby]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|FRA}} Ultimate<ref name="48Entries"/>
+| rowspan="3" | [[Ligier JS P325]]
+| rowspan="3" align="center" | 19
+| {{flagicon|IND}} [[Ajith Kumar]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon|FRA}} Romain Vozniak<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|FRA}} [[Racing Spirit of Léman]]<ref name="48Entries"/>
+| rowspan="3" | [[Ligier JS P325]]
+| rowspan="3" align="center" | 31
+| {{flagicon|DNK}} Oskar Kristensen<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon|NLD}} Mark van der Snel<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|FRA}} [[Yvan Muller|M Racing]]<ref name="48Entries"/>
+| rowspan="3" | [[Ligier JS P325]]
+| rowspan="3" align="center" | 68
+| {{flagicon|GBR}} Alfie Briggs<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon|DNK}} August Therbo<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|FRA}} [[R-ace GP]]<ref name="48Entries"/>
+| rowspan="3" | [[Duqueine D09]]
+| rowspan="3" align="center" | 85
+| {{flagicon|FRA}} [[Fabien Lavergne]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|FRA}} [[Matthieu Vaxivière|VPS Racing]]<ref name="48Entries"/>
+| rowspan="3" | [[Ligier JS P325]]
+| rowspan="3" align="center" | 94
+| {{flagicon|BRA}} Lucas Fecury<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|BEL}} [[Eric De Doncker|Motorsport98]]<ref name="48Entries"/>
+| rowspan="3" | [[Ligier JS P325]]
+| rowspan="3" align="center" | 98
+| {{flagicon|BEL}} [[Eric De Doncker]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon|FRA}} [[Gillian Henrion]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|}
+
+=== LMGT3 ===
+All cars in the [[Group GT3|LMGT3]] class use [[Goodyear Tire and Rubber Company|Goodyear]] tyres.<ref>{{cite news|url=https://www.tiretechnologyinternational.com/news/motorsport/goodyear-to-become-exclusive-tire-supplier-for-wec-and-elms-lmgt3.html|title=Goodyear to become exclusive tire supplier for WEC and ELMS LMGT3|last=Brook-Jones|first=Callum|date=18 April 2023|work=Tire Technology International|access-date=18 April 2023}}</ref>
+{| class="wikitable" style="font-size: 85%;"
+! Entrant/Team
+! Chassis
+! Engine
+! No.
+! Drivers
+! Rounds
+|-
+| rowspan="3" | {{flagicon|GBR}} [[United Autosports]]<ref name="UnitedELMS"/>
+| rowspan="3" | [[McLaren 720S#720S GT3 Evo|McLaren 720S GT3 Evo]]
+| rowspan="3" | [[McLaren Automotive|McLaren]] [[McLaren M840T engine|M840T]] 4.0 L Turbo V8
+| rowspan="3" align="center" | 23
+| {{flagicon|GBR}} [[Wayne Boyd]]<ref name="UnitedELMS"/>
+| TBC
+|-
+| {{flagicon|ITA}} Giacomo Petrobelli<ref name="UnitedELMS"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="6" | {{flagicon|DEU}} [[Proton Competition]]<ref name="48Entries"/>
+| rowspan="6" | [[Porsche 911 GT3 R (992.2)]]
+| rowspan="6" | [[Porsche]] [[Porsche flat-six engine|M97/80]] 4.2 L Flat-6
+| rowspan="3" align="center" | 44
+| {{flagicon|AUS}} [[Martin Berry]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon|AUS}} Josh Berry<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" align="center" | 77
+| {{flagicon|DEU}} [[Lenny Ried]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|ITA}} [[AF Corse|Richard Mille AF Corse]]<ref name="48Entries"/>
+| rowspan="9" | [[Ferrari 296#296 GT3 Evo|Ferrari 296 GT3 Evo]]
+| rowspan="9" | [[Ferrari]] [[Ferrari F163 engine|F163CE]] 3.0 L Turbo V6
+| rowspan="3" align="center" | 50
+| {{flagicon|FRA}} Clément Mateu<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|ITA}} [[AF Corse]]<ref name="48Entries"/>
+| rowspan="3" align="center" | 51
+| {{flagicon|ITA}} Alessandro Cozzi<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|CHE}} [[AF Corse|Spirit of Race]]<ref name="48Entries"/>
+| rowspan="3" align="center" | 55
+| {{flagicon|BRA}} Custodio Toledo<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|DNK}} [[High Class Racing]]<ref name="48Entries"/>
+| rowspan="3" | [[Porsche 911 GT3 R (992.2)]]
+| rowspan="3" | [[Porsche]] [[Porsche flat-six engine|M97/80]] 4.2 L Flat-6
+| rowspan="3" align="center" | 54
+| {{flagicon|DEU}} Stefan Aust<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon|DEU}} [[Felipe Fernández Laser]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|CHE}} [[CarGuy Racing|Kessel Racing]]<ref name="48Entries"/>
+| rowspan="6" | [[Ferrari 296#296 GT3 Evo|Ferrari 296 GT3 Evo]]
+| rowspan="6" | [[Ferrari]] [[Ferrari F163 engine|F163CE]] 3.0 L Turbo V6
+| rowspan="3" align="center" | 57
+| {{flagicon|JPN}} [[Takeshi Kimura (racing driver)|Takeshi Kimura]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" nowrap| {{flagicon|OMN}} AlManar Racing by [[Kessel Racing|Kessel]]<ref name="48Entries"/>
+| rowspan="3" align="center" | 74
+| {{flagicon|OMN}} [[Al Faisal Al Zubair]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|FRA}} [[Racing Spirit of Léman]]<ref name="48Entries"/>
+| rowspan="3" nowrap| [[Aston Martin Vantage (2018)#GT3|Aston Martin Vantage AMR GT3 Evo]]
+| rowspan="3" nowrap| [[Aston Martin]] [[Mercedes-Benz M176/M177/M178 engine|M177]] 4.0 L Turbo V8
+| rowspan="3" align="center" | 59
+| {{flagicon|FRA}} [[Valentin Hasse-Clot]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|ITA}} [[Iron Lynx]]<ref name="48Entries"/>
+| rowspan="6" | [[Mercedes-AMG GT#AMG GT3 Evo (2020–2029)|Mercedes-AMG GT3 Evo]]
+| rowspan="6" | [[Mercedes-AMG]] [[Mercedes-Benz M156 engine#M159|M159]] 6.2 L V8
+| rowspan="3" align="center" | 62
+| {{flagicon|ITA}} [[Matteo Cressoni]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon|DEU}} [[Maximilian Götz]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon|HKG}} David Pun<ref name="48Entries"/>
+| TBC
+|-
+| rowspan="3" | {{flagicon|ZWE}} [[Iron Lynx|Vimana Iron Lynx]]<ref name="48Entries"/>
+| rowspan="3" align="center" | 63
+| {{flagicon|ZWE}} Ameerh Naran<ref name="48Entries"/>
+| TBC
+|-
+|nowrap| {{flagicon|DNK}} [[Mikkel Gaarde Pedersen]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon|BRA}} [[Sérgio Sette Câmara]]<ref name="48Entries"/>
+| TBC
+|-
+| rowspan="3" | {{flagicon|GBR}} [[TF Sport]]<ref name="TFCorvette">{{cite web|url=https://www.dailysportscar.com/2026/11/25/tf-names-bateman-eastwood-for-elms-lmgt3-title-defence.html|title=TF Names Bateman & Eastwood For ELMS LMGT3 Title Defence|website=Dailysportscar|last=Kilbey|first=Stephen|date=25 November 2026|access-date=25 November 2026}}</ref>
+| rowspan="3" | [[Corvette Z06 GT3.R Evo]]
+| rowspan="3" | [[Chevrolet Corvette|Corvette]] [[Chevrolet Gemini small-block engine#LT6|LT6.R]] 5.5 L V8
+| rowspan="3" align="center" | 64
+| {{flagicon|GBR}} Charles Bateman<ref name="TFCorvette"/>
+| TBC
+|-
+| {{flagicon|IRL}} [[Charlie Eastwood]]<ref name="TFCorvette"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|BEL}} [[W Racing Team|Team WRT]]<ref name="48Entries"/>
+| rowspan="3" | [[BMW M4 GT3 Evo]]
+| rowspan="3" | [[BMW]] [[BMW B58#S58|P58]] 3.0 L Turbo I6
+| rowspan="3" align="center" | 69
+| {{flagicon|USA}} [[Anthony McIntosh]]<ref name="48Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|}
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|http://www.europeanlemansseries.com}}
+
+{{Automobile Club de l'Ouest}}
+{{European Le Mans Series}}
+{{LMP3 championships}}
+
+[[Category:2027 in motorsport|European Le Mans Series]]
+[[Category:Scheduled motorsport seasons|European Le Mans Series]]
+[[Category:2027 in European sport|Le Mans Series]]
+[[Category:European Le Mans Series seasons]]

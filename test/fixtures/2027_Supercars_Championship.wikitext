@@ -1,0 +1,420 @@
+{{Short description|Australian motor racing series}}
+{{Use dmy dates|date=October 2026}}
+{{Motorsport season
+| series       = Supercars Championship
+| year         = 2027
+| previouslink = 2026 Supercars Championship
+| nextlink     = 2029 Supercars Championship
+| footer       = Support series:<br>[[2027 Super2 Series|Super2 Series]]
+| subheader    = 
+}}
+[[File:Broc Feeney at the 2026 Adelaide Grand Final Parade (028A7888).jpg|thumb|[[Broc Feeney]] will enter his final Supercars season as defending Drivers' and Sprint Cup champion.]]
+[[File:Matt Payne at Sydney Motorsport Park, 2026.jpg|thumb|[[Grove Racing]] will enter the championship as the defending Teams' Champions]]
+The '''2027 Supercars Championship''' (known for commercial reasons as the '''2027 [[Repco]] Supercars Championship''') will be a motor racing series for [[Supercars Championship|Supercars]]. It will be the twenty-ninth running of the Supercars Championship and the thirty-first series in which Supercars have contested the [[Australian Touring Car Championship]], the premier title in Australian motorsport. It will be the sixty-eighth season of [[touring car]] racing in Australia.
+
+It is due to be the last season for [[Broc Feeney]], the defending Drivers' and Sprint Cup champion, while [[Grove Racing]] will enter the championship as defending Teams' Champions.<ref>{{Cite news |last=O'Brian |first=Connor |date=11 October 2026 |title=Enduro Cup standings: Brown scoops up bonus points |url=https://www.v8sleuth.com.au/enduro-cup-standings-brown-scoops-up-bonus-points/ |work=v8sleuth}}</ref><ref>{{Cite news |last=Dowdell |first=Zac |date=23 August 2026 |title=Feeney pulls off Sprint Cup miracle, Payne heartbroken |url=https://www.supercars.com/news/supercars-news-2026-ipswich-race-28-report-broc-feeney-win-sprint-cup-results-matt-payne-engine-failure-results |work=[[Supercars Championship|Supercars]]}}</ref><ref>{{Cite news |last=Dowdell |first=Zac |date=29 November 2026 |title=Feeney crowned Supercars champion in chaotic Adelaide finale |url=https://www.supercars.com/news/supercars-news-2026-adelaide-grand-final-sunday-race-report-broc-feeney-win-champion-crash-video |work=[[Supercars Championship|Supercars]]}}</ref>
+
+== Teams and drivers ==
+The following teams and drivers are expected to compete in the 2027 championship.<ref name="2027Grid">{{cite news |last=Pavey |first=James |date=15 October 2026 |title=Where 2027 Supercars grid stands after GM bombshell |url=https://www.supercars.com/news/supercars-news-2026-where-2027-grid-stands-cooper-murray-premiair-erebus-chevrolet-contract-length-details |access-date=26 October 2026 |work=Supercars}}</ref><ref name="2027GridUpdate">{{cite news |last=Pavey |first=James |date=2 November 2026 |title=Supercars grid almost complete for 2027 |url=https://www.supercars.com/news/supercars-news-2026-grid-drivers-teams-2027-update-november-contracts|access-date=6 November 2026 |work=Supercars}}</ref>
+
+{| class="wikitable" style="font-size:85%;"
+! colspan="6" |Championship entries
+! rowspan="26" |
+! colspan="2" |[[Enduro Cup|Endurance]] entries
+|-
+!Manufacturer
+!Model
+!Team
+!{{tooltip|No.|Car Number}}
+!Driver name
+!Rounds
+!Co-driver name 
+!Rounds
+|-
+! rowspan="8" |[[Chevrolet]]
+| rowspan="8" |{{nowrap|[[Chevrolet Camaro (sixth generation)#ZL1|Camaro ZL1]]}}
+| rowspan="2" |[[Matt Stone Racing]]
+| align="center" |4
+|{{flagicon|AUS}} [[Jack Le Brocq]]<ref>{{cite news |last=Dowdell |first=Zac |date=8 November 2026 |title=Le Brocq completes 2027 MSR line-up |url=https://www.supercars.com/news/supercars-news-2026-jack-le-brocq-matt-stone-racing-contract-extension-announcement-driver-market-2027-signing |access-date=8 November 2026 |work=Supercars}}</ref>
+| align="center" |All
+|{{flagicon image|Flag of None.svg}} TBA
+| align="center" |10–11
+|-
+| align="center" |10
+|{{flagicon|AUS}} [[Zach Bates]]<ref>{{cite news |last=Chapman |first=Simon |date=5 November 2026 |title=Zach Bates signs multi-year Matt Stone Racing contract  |url=https://speedcafe.com/supercars-news-2026-zach-bates-signs-matt-stone-racing-contract-extension-bendix-deal-details-comments-reaction/ |access-date=6 November 2026 |work=Speedcafe}}</ref>
+| align="center" |All
+|{{flagicon image|Flag of None.svg}} TBA
+| align="center" |10–11
+|-
+| rowspan="2" |[[Erebus Motorsport]]
+| align="center" |9
+|{{flagicon|AUS}} [[Lochie Dalton]]<ref name="Dalton">{{cite news |last=Dowdell |first=Zac |date= 30 November 2026 |title=Dalton earns full-time Erebus promotion |url=https://www.supercars.com/news/supercars-news-2026-lochie-dalton-erebus-motorsport-2027-contract-announcement-driver-market-super2 |access-date=30 November 2026 |work=Supercars}}</ref>
+| align="center" |All
+|{{flagicon image|Flag of None.svg}} TBA
+| align="center" |10–11
+|-
+| align="center" |99
+|{{flagicon|AUS}} [[Jarrod Hughes]]<ref name="Hughes">{{cite news |last=Dowdell |first=Zac |date=23 November 2026 |title=Hughes confirmed for 2027 Erebus drive |url=https://www.supercars.com/news/supercars-news-2026-jarrod-hughes-erebus-motorsport-contract-announcement-2027-confirmed-driver-market |access-date=23 November 2026 |work=Supercars}}</ref>
+| align="center" |All
+|{{flagicon image|Flag of None.svg}} TBA
+| align="center" |10–11
+|-
+| rowspan="2" |[[Team 18]]
+| align="center" |18
+| nowrap="" |{{flagicon|AUS}} [[Anton De Pasquale]]<ref>{{cite news |last=O'Brien |first=Connor |date=21 November 2026 |title=Where De Pasquale stands on Supercars future |url=https://www.v8sleuth.com.au/where-de-pasquale-stands-on-supercars-future/ |access-date=23 November 2026 |work=V8Sleuth}}</ref>
+| align="center" |All
+|rowspan=2| {{flagicon|AUS}} [[James Courtney]]<ref name="CoDrivers">{{cite news |last=Bartholomaeus |first=Stefan |date=12 November 2026 |title=Supercars co-driver silly season kicks off |url=https://speedcafe.com/supercars-news-2027-enduro-cup-co-driver-market-silly-season-dick-johnson-racing-premair/ |access-date=12 November 2026 |work=SpeedCafe}}</ref><ref name="CoDriverSleuth">{{cite news |last=O'Brien |first=Connor |date=5 October 2026 |title=The Supercars co-drivers already signed for 2027 |url=https://www.v8sleuth.com.au/the-supercars-co-drivers-already-signed-for-2027/ |access-date=12 November 2026 |work=V8Sleuth}}</ref>
+|rowspan=2 align="center" |10–11
+|-
+| align="center" |20
+|{{flagicon|AUS}} [[Harri Jones]]<ref name="Pavey2026-1">{{Cite news |last=Pavey |first=James |date=24 November 2026 |title=Harri Jones announced in new-look Team 18 line-up |url=https://www.supercars.com/news/supercars-news-2026-harri-jones-driver-market-deal-team-18-line-up-contract-matt-payne-david-reynolds-chevrolet |work=[[Supercars Championship|Supercars]]}}</ref>
+| align="center" |All
+|-
+| rowspan="2" |[[PremiAir Racing]]
+| align="center" |31
+|{{flagicon|AUS}} [[Jayden Ojeda]]<ref>{{cite news |last=Bartholomaeus |first=Stefan |date=19 June 2026 |title=Star Supercars rookie locked in at PremiAir for 2027  |url=https://speedcafe.com/supercars-news-2026-darwin-triple-crown-premiair-racing-rookie-jayden-ojeda-contract-roland-dane-silly-season-comments-details/ |access-date=26 October 2026 |work=SpeedCafe}}</ref>
+| align="center" |All
+|{{flagicon image|Flag of None.svg}} TBA
+| align="center" |TBA
+|-
+| align="center" |36
+|{{flagicon|AUS}} [[Cooper Murray]]<ref name="MurrayPremiAir">{{cite news |last=van Leeuwen |first=Andrew |date=13 October 2026 |title=PremiAir drops Fraser, signs Murray for Gold Coast |url=https://speedcafe.com/supercars-news-2026-premiair-racing-drops-declan-fraser-signs-cooper-murray-exclusive/ |access-date=13 October 2026 |work=SpeedCafe}}</ref><ref name="MurrayContract">{{cite news |last=Pavey |first=James |date=14 October 2026 |title=PremiAir Racing confirms Murray move, contract length |url=https://www.supercars.com/news/supercars-news-2026-premiair-racing-cooper-murray-contract-length-details-driver-market-declan-fraser |access-date=26 October 2026 |work=SpeedCafe}}</ref>
+| align="center" |All
+|{{flagicon image|Flag of None.svg}} TBA
+| align="center" |TBA
+|-
+! rowspan="11" |[[Ford Motor Company|Ford]]
+| rowspan="11" |[[Ford Mustang (seventh generation)|Mustang S650]]
+| rowspan="3" |{{nowrap|[[Triple Eight Race Engineering]]}}
+| align="center" |1
+|{{flagicon|AUS}} [[Broc Feeney]]<ref name="BrownFeeney">{{cite news |last=Pavey |first=James |date=30 July 2025 |title=Triple Eight locks in Brown, Feeney to mammoth extensions |url=https://www.supercars.com/news/triple-eight-red-bull-will-brown-broc-feeney-supercars-contract-signing-extension-silly-season-2029 |work=Supercars |access-date=26 October 2026}}</ref>
+| align="center" |All
+|{{flagicon|AUS}} [[Nick Percat]]<ref name="CoDrivers" /><ref name="CoDriverSleuth" />
+| align="center" |10–11
+|-
+| align="center" |11
+|{{flagicon|AUS}} [[Jackson Walls]]<ref name="2027Grid" />
+| align="center" |All
+|{{flagicon image|Flag of None.svg}} TBA
+| align="center" |TBA
+|-
+| align="center" |888
+|{{flagicon|AUS}} [[Will Brown (racing driver)|Will Brown]]<ref name="BrownFeeney" />
+| align="center" |All
+|{{flagicon|AUS}} [[Scott Pye]]<ref name="CoDrivers" /><ref name="CoDriverSleuth" />
+| align="center" |10–11
+|-
+| rowspan="2" |[[Blanchard Racing Team]]
+| align="center" |3
+|{{flagicon|AUS}} [[Aaron Cameron]]<ref>{{cite news |last=Pavey |first=James |date=15 October 2026 |title=Cameron earns Blanchard contract extension |url=https://www.supercars.com/news/supercars-news-2026-aaron-cameron-blanchard-racing-team-contract-deal-extension-details |access-date=26 October 2026 |work=Supercars}}</ref>
+| align="center" |All
+|{{flagicon image|Flag of None.svg}} TBA
+| align="center" |TBA
+|-
+| align="center" |7
+|{{flagicon|AUS}} [[James Golding (racing driver)|James Golding]]<ref>{{Cite news |last=Pavey |first=James |title=Blanchard reveals Golding as Courtney replacement |url=https://www.supercars.com/news/supercars-news-2025-james-golding-courtney-confirmed-silly-season-blanchard-racing-team-announcement |work=Supercars |date=25 September 2025 |access-date=26 October 2026}}</ref>
+| align="center" |All
+|{{flagicon image|Flag of None.svg}} TBA
+| align="center" |TBA
+|-
+| rowspan="2" |[[Tickford Racing]]
+| align="center" |6
+|{{flagicon|AUS}} [[Cameron Waters]]<ref name="WatersRandle">{{cite news |last=Lamonato |first=Michael |date=4 June 2025 |title=Tickford locks down stars in 'formidable' long-term partnership |url=https://www.foxsports.com.au/motorsport/supercars/tickford-locks-down-stars-in-formidable-longterm-partnership/news-story/8b2af25b9a1c4a2a7eedee29a447281e |work=Fox Sports Australia |access-date=26 October 2026}}</ref>
+| align="center" |All
+|{{flagicon|AUS}} [[Mark Winterbottom]]<ref>{{cite news |last=Pavey |first=James |date=13 September 2026 |title=Winterbottom extends Tickford Racing deal |url=https://www.supercars.com/news/supercars-news-2026-mark-winterbottom-extends-tickford-racing-deal-driver-market-enduro-cam-waters |work=Supercars |access-date=12 November 2026}}</ref>
+| align="center" |10–11
+|-
+| align="center" |55
+|{{flagicon|AUS}} [[Thomas Randle]]<ref name="WatersRandle"/>
+| align="center" |All
+|{{flagicon image|Flag of None.svg}} TBA
+| align="center" |TBA
+|-
+| rowspan="2" |[[Dick Johnson Racing]]
+| align="center" |17
+|{{flagicon|AUS}} [[Brodie Kostecki]]<ref>{{cite news |last=Pavey |first=James |date=23 November 2025 |title=Kostecki signs massive Dick Johnson Racing contract extension |url=https://www.supercars.com/news/supercars-news-2025-brodie-kostecki-signs-massive-dick-johnson-racing-extension-contract-djr-announced |work=Supercars |access-date=26 October 2026}}</ref>
+| align="center" |All
+|{{flagicon|AUS}} [[Todd Hazelwood]]<ref>{{cite news |last=Bartholomaeus |first=Stefan |date=15 December 2026 |title=DJR locks in Todd Hazelwood on long-term deal  |url=https://speedcafe.com/supercars-news-2026-dick-johnson-racing-brodie-kostecki-todd-hazelwood-contract-extension-bathurst-1000/ |work=Speedcafe |access-date=15 December 2026}}</ref>
+| align="center" |10–11
+|-
+| align="center" |38
+|{{flagicon|AUS}} [[David Reynolds (racing driver)|David Reynolds]]<ref name="Reynolds DJR">{{cite news |last=Bartholomaeus |first=Stefan |title=DJR rescues Reynolds with full-time Supercars drive |url=https://speedcafe.com/supercars-news-2027-david-reynolds-dick-johnson-racing-shock-signing-rylan-gray/ |access-date=15 December 2026 |work=Speedcafe |date=15 December 2026}}</ref>
+| align="center" |All
+|{{flagicon|AUS}} [[Nash Morris]]<ref name="Morris">{{cite news |last=Bartholomaeus |first=Stefan |title=DJR explains brutal call to dump Rylan Gray  |url=https://speedcafe.com/supercars-news-2027-dick-johnson-racing-rylan-gray-decision-comments-ryan-story-explained-david-reynolds/ |access-date=15 December 2026 |work=Speedcafe |date=15 December 2026 |quote=''DJR has recruited this year’s Super2 Series winner Nash Morris to co-drive its #38 entry next year, as well as run wildcards.''}}</ref>
+| align="center" |10-11
+|-
+| rowspan="2" |[[Grove Racing]]
+| align="center" |19
+|{{flagicon|NZL}} [[Matt Payne]]<ref>{{cite news |last=Pavey |first=James |date=10 April 2026 |title=Grove: No indication Payne won't race for Penrite Racing in 2027 |url=https://www.supercars.com/news/supercars-news-2026-matt-payne-brenton-grove-silly-season-reaction-penrite-racing-contract-2027 |work=Supercars |access-date=26 October 2026}}</ref>
+| align="center" |All
+|{{flagicon|AUS}} [[Will Davison]]<ref name="CoDrivers"/><ref name="CoDriverSleuth"/>
+| align="center" |10–11
+|-
+| align="center" |26
+|{{flagicon|AUS}} [[Kai Allen]]<ref>{{cite news |last=Pavey |first=James |date=19 December 2025 |title=Penrite Racing locks Allen down with contract extension |url=https://www.supercars.com/news/supercars-news-2025-penrite-racing-kai-allen-silly-season-contract-extension-grove-matt-payne-2030 |work=Supercars |access-date=26 October 2026}}</ref>
+| align="center" |All
+|{{flagicon|AUS}} [[Tim Slade]]<ref name="CoDrivers"/><ref name="CoDriverSleuth"/>
+| align="center" |10–11
+|-
+! rowspan="5" |[[Toyota]]
+| rowspan="5" |[[Toyota GR Supra|GR Supra]]
+| rowspan="2" |[[Walkinshaw TWG Racing]]<ref name="WAUTWG">{{cite web |last=Bartholomaeus |first=Stefan |date=12 December 2025 |title=WAU renamed as Zak Brown exits team ownership |url=https://speedcafe.com/supercars-news-2025-walkinshaw-andretti-united-zak-brown-twg-group-name-change-2026-ownership/ |access-date=12 December 2025}}</ref>
+| align="center" |2
+|{{flagicon|NZL}} [[Ryan Wood (racing driver)|Ryan Wood]]<ref name="WoodMostert">{{cite news |last=Pavey |first=James |date=10 April 2027 |title=Mostert, Wood agree to Walkinshaw TWG contract extensions |url=https://www.supercars.com/news/supercars-news-2026-chaz-mostert-ryan-wood-walkinshaw-twg-contract-extensions-silly-season-market |work=Supercars |access-date=26 October 2026}}</ref>
+| align="center" |All
+|{{flagicon|NZL}} [[Jaxon Evans]]<ref name="CoDrivers"/>
+| align="center" |10–11
+|-
+| align="center" |25
+|{{flagicon|AUS}} [[Chaz Mostert]]<ref name="WoodMostert"/>
+| align="center" |All
+|{{flagicon image|Flag of None.svg}} TBA
+| align="center" |10–11
+|-
+| rowspan="3" |[[Brad Jones Racing]]
+| align="center" |8
+| nowrap="" |{{flagicon|NZL}} [[Andre Heimgartner]]<ref name="Heimgartner">{{cite news |last=O'Brien |first=Connor |date=24 July 2026 |title=Heimgartner reveals BJR contract extension |url=https://www.v8sleuth.com.au/heimgartner-reveals-bjr-contract-extension/ |work=V8Sleuth |access-date=26 October 2026}}</ref>
+| align="center" |All
+|{{flagicon image|Flag of None.svg}} TBA
+| align="center" |10–11
+|-
+| align="center" |14
+|{{flagicon|AUS}} [[Cameron Hill]]<ref name="2027Grid"/><ref name="Heimgartner"/>
+| align="center" |All
+|{{flagicon image|Flag of None.svg}} TBA
+| align="center" |10–11
+|-
+| align="center" |96
+|{{flagicon image|Flag of None.svg}} TBA
+| align="center" |All
+|{{flagicon image|Flag of None.svg}} TBA
+| align="center" |TBA
+|-
+! colspan="9" |Wildcard Entries
+|-
+! rowspan="2" | [[Chevrolet]]
+| rowspan="2" | {{nowrap|[[Chevrolet Camaro (sixth generation)#ZL1|Camaro ZL1]]}}
+|[[Team 18]]
+| align="center" |15
+|{{flagicon image|Flag of None.svg}} TBA
+| align="center" |10–11
+! rowspan="3" |
+|{{flagicon|AUS}} [[Craig Lowndes]]<ref name="Team18Lowndes">{{cite news|url=https://speedcafe.com/supercars-news-craig-lowndes-supercheap-auto-wildcard-team-18-two-year-deal/|title=Craig Lowndes signs two-year Team 18 wildcard deal|work=Speedcafe|last=van Leeuwen|first=Andrew|date=13 August 2025|access-date=12 November 2026}}</ref>
+| align="center" |10–11
+|-
+|[[Garry Rogers Motorsport]]
+| align="center" |34
+|{{flagicon|AUS}} [[Oli Wickham]]<ref>{{Cite news |last=Dowdell |first=Zac |date=14 December 2026 |title=Triple Eight prodigy earns shock Supercars debut |url=https://www.supercars.com/news/supercars-news-2026-oli-wickham-debut-announcement-garry-rogers-motorsport-tasmania-wildcard-2027-triple-eight |work=[[Supercars Championship|Supercars]]}}</ref>
+| align="center" |2
+! colspan="2" |
+|-
+! rowspan="3" | [[Ford Motor Company|Ford]]
+| rowspan="3" | [[Ford Mustang (seventh generation)|Mustang S650]]
+|[[Dick Johnson Racing]]
+| align="center" |TBA
+|{{flagicon|AUS}} [[Nash Morris]]<ref name="Morris"/>
+| align="center" |TBA
+|{{flagicon image|Flag of None.svg}} TBA
+| align="center" |TBA
+|}
+
+=== Driver changes ===
+[[David Reynolds (racing driver)|David Reynolds]] departed [[Team 18]] and will be replaced by three-time [[Porsche Carrera Cup Australia Championship|Porsche Carrera Cup Australia]] champion [[Harri Jones]], who will make his full time debut in the category.<ref name="Pavey2026-1" /><ref>{{Cite news |last=Pavey |first=James |date=24 November 2026 |title=No full-time Team 18 drive for Reynolds in 2027 |url=https://www.supercars.com/news/supercars-news-2026-david-reynolds-future-team-18-announcement-full-time-drive-2027-wildcard-exit |work=[[Supercars Championship|Supercars]]}}</ref> Reynolds was later announced to be joining [[Dick Johnson Racing]] replacing rookie [[Rylan Gray]].<ref name="Reynolds DJR"/>
+
+[[Erebus Motorsport]] will field an all new lineup for 2027. [[Jobe Stewart]] departed the team and will be replaced by [[Super2 Series]] graduate [[Lochie Dalton]], who had raced for the team in the Enduro Cup. [[Jarrod Hughes]] will run for the team full time, having substituted for [[Cooper Murray]], who departed the team to join [[PremiAir Racing]], replacing [[Declan Fraser]], in the final three rounds of the 2026 season.<ref name="MurrayPremiAir" /><ref name="Hughes" /><ref name="Dalton" /><ref name="Stewart">{{cite news |last=Pavey |first=James |date= 30 November 2026 |title=Erebus parts ways with rookie Stewart |url=https://www.supercars.com/news/supercars-news-2026-jobe-stewart-erebus-motorsport-driver-decision-announcement |access-date=30 November 2026 |work=Supercars}}</ref>
+
+== Calendar ==
+The following circuits are scheduled to host a round of the 2027 championship.<ref>{{cite web |title=2027 Supercars Calendar|url=https://www.supercars.com/2027-supercars-calendar |access-date=6 November 2026 |work=Supercars}}</ref><ref>{{cite web |date=4 November 2026 |title=Supercars unveils 2027 championship calendar |url=https://www.supercars.com/news/supercars-news-2027-dates-championship-calendar-schedule-rounds-events |access-date=6 November 2026 |work=Supercars}}</ref>
+
+{| class="wikitable" style="font-size:85%;"
+!Round
+!Race
+!Event
+!Circuit
+!Location
+!Dates
+! rowspan="2" |Maps
+|-
+! colspan="6" |Sprint Cup
+|-
+! rowspan="3" |1
+!1
+| rowspan="3" |[[Sydney Motorsport Park Supercars round|Sydney Super 440]]
+| rowspan="3" |{{flagicon|New South Wales}} [[Sydney Motorsport Park]]
+| rowspan="3" |{{nowrap|[[Eastern Creek, New South Wales|Eastern Creek]], [[New South Wales]]}}
+| rowspan="3" |26-28 February
+| rowspan="21" |{{location map+|Australia|float=none|width=350|caption=|places={{location map~ |Australia |lat=-37.84 |long=144.96 |label='''[[Albert Park Circuit|Albert Park]]''' |position=left }}
+{{location map~ |Australia |lat=-35.308333 |long=139.516667 |label='''[[The Bend Motorsport Park|Tailem Bend]]''' |position=top }}
+{{location map~ |Australia |lat=-31.66 |long=115.79 |label='''[[Wanneroo Raceway|Perth]]''' |position=right }}
+{{location map~ |Australia |lat=-41.65 |long=147.25 |label='''[[Symmons Plains Raceway|Launceston]]''' |position=left }}
+{{location map~ |Australia |lat=-12.44 |long=130.90 |label='''[[Hidden Valley Raceway|Darwin]]''' |position=left }}
+{{location map~ |Australia |lat=-19.27 |long=146.80 |label='''[[Reid Park Street Circuit|Townsville]]''' |position=left }}
+{{location map~ |Australia |lat=-38.3011 |long=145.1411 |label='''[[Phillip Island Grand Prix Circuit|Phillip Island]]''' |position=right }}
+{{location map~ |Australia |lat=-33.80 |long=150.87 |label='''[[Sydney Motorsport Park|Sydney]]''' |position=bottom }}
+{{location map~ |Australia |lat=-37.95 |long=145.16 |label='''[[Sandown Raceway|Sandown]]''' |position=top }}
+{{location map~ |Australia |lat=-33.44 |long=149.55 |label='''[[Mount Panorama Circuit|Bathurst]]''' |position=left}}
+{{location map~ |Australia |lat=-27.98 |long=153.42 |label='''[[Surfers Paradise Street Circuit|Gold<br>Coast]]''' |position=bottom }}
+{{location map~ |Australia |lat=-34.92 |long=138.61 |label='''[[Adelaide Street Circuit|Adelaide]]''' |position=left }}}}
+|-
+!2
+|-
+!3
+|-
+! rowspan="3" |2
+!4
+| rowspan="3" |[[Tasmania Supercars round|Tasmania Super 440]]
+| rowspan="3" |{{flagicon|Tasmania}} [[Symmons Plains Raceway]]
+| rowspan="3" |[[Launceston, Tasmania]]
+| rowspan="3" |12-14 March
+|-
+!5
+|-
+!6
+|-
+! rowspan="4" |3
+!7
+| rowspan="4" |{{nowrap|[[Melbourne SuperSprint]]}}
+| rowspan="4" |{{flagicon|VIC}} [[Albert Park Circuit]]
+| rowspan="4" |[[Albert Park, Victoria]]
+| rowspan="4" |1-4 April
+|-
+!8
+|-
+!9
+|-
+!10
+|-
+! rowspan="3" |4
+!11
+| rowspan="3" |[[Christchurch Supercars round|Christchurch Super 440]]
+| rowspan="3" |{{nowrap|{{flagicon|NZL}} [[Euromarque Motorsport Park]]}}
+| rowspan="3" |[[Christchurch]], [[Canterbury Region]]
+| rowspan="3" |7-9 May
+|-
+!12
+|-
+!13
+|-
+! rowspan="3" |6
+!14
+| rowspan="3" |[[Taupō Supercars round|Taupō Super 440]]
+| rowspan="3" |{{nowrap|{{flagicon|NZL}} [[Taupo International Motorsport Park|Taupō International Motorsport Park]]}}
+| rowspan="3" |[[Taupō]], [[Waikato Region]]
+| rowspan="3" |14-16 May
+|-
+!15
+|-
+!16
+|-
+! rowspan="3" |6
+!17
+| rowspan="3" |[[Darwin Triple Crown]]
+| rowspan="3" |{{flagicon|Northern Territory}} [[Hidden Valley Raceway]]
+| rowspan="3" |[[Darwin, Northern Territory]]
+| rowspan="3" |18-20 June
+|-
+!18
+|-
+!19
+|-
+! rowspan="3" |7
+!20
+| rowspan="3" |[[Townsville 500]]
+| rowspan="3" |{{flagicon|QLD}} [[Reid Park Street Circuit]]
+| rowspan="3" |[[Townsville]], [[Queensland]]
+| rowspan="3" |9-11 July
+|-
+!21
+|-
+!22
+| rowspan="16" |{{location map+|New Zealand|float=center|width=350|caption=|places={{location map~ |New Zealand |lat= -38.665556|long= 176.144167 |label='''[[Taupo International Motorsport Park|Taupō]]''' |position=center }}  {{location map~ |New Zealand |lat= -43.3150|long= 172.2847 |label='''[[Euromarque Motorsport Park|Christchurch]]''' |position=center }}}}
+|-
+! rowspan="3" |8
+!23
+| rowspan="3" |[[Wanneroo Supercars round|Perth Super 440]]
+| rowspan="3" |{{flagicon|Western Australia}} [[Wanneroo Raceway]]
+| rowspan="3" |[[Neerabup, Western Australia]]
+| rowspan="3" |6-8 August
+|-
+!24
+|-
+!25
+|-
+! colspan="6" |Enduro Cup
+|-
+!9
+!26
+|[[Sandown 500]]
+|{{flagicon|Victoria}} [[Sandown Raceway]]
+|[[Springvale, Victoria]]
+|27-29 August
+|-
+!10
+!27
+|[[The Bend 500]]
+|{{flagicon|South Australia}} [[The Bend Motorsport Park]]
+|[[Tailem Bend]], [[South Australia]]
+|17-19 September
+|-
+!11
+!28
+|[[Bathurst 1000]]
+|{{flagicon|New South Wales}} [[Mount Panorama Circuit]]
+|[[Bathurst, New South Wales]]
+|7-10 October
+|-
+! colspan="6" |Finals Series
+|-
+! rowspan="2" |12
+!29
+| rowspan="2" |[[Gold Coast 500]]
+| rowspan="2" |{{flagicon|QLD}} [[Surfers Paradise Street Circuit]]
+| rowspan="2" |[[Surfers Paradise]], [[Queensland]]
+| rowspan="2" |22-24 October
+|-
+!30
+|-
+! rowspan="2" |13
+!31
+| rowspan="2" |[[Phillip Island 500]]
+| rowspan="2" |{{flagicon|Victoria}} [[Phillip Island Grand Prix Circuit]]
+| rowspan="2" |[[Phillip Island|Phillip Island, Victoria]]
+| rowspan="2" |5-7 November
+|-
+!32
+|-
+! rowspan="3" |14
+!33
+| rowspan="3" |[[Adelaide 500|Adelaide Grand Final]]
+| rowspan="3" |{{flagicon|South Australia}} [[Adelaide Street Circuit]]
+| rowspan="3" |[[Adelaide]], [[South Australia]]
+| rowspan="3" |25-28 November
+|-
+!34
+|-
+!35
+|-
+! colspan="7" |[https://www.supercars.com/news/supercars-news-2027-dates-championship-calendar-schedule-rounds-events Source]
+|}
+
+=== Calendar changes ===
+The [[Adelaide Grand Final]] will utilise a new layout, similar to the track that [[MotoGP]] will use when they make their debut in [[2027 MotoGP World Championship|2027]].<ref name="motogp adelaide">{{Cite web |date=19 February 2026 |title=MotoGP to roar into the city streets of Adelaide from 2027 |url=https://www.motogp.com/en/news/2026/02/19/motogp-to-roar-into-the-city-streets-of-adelaide-from-2027/874866 |access-date=19 February 2026 |website=MotoGP.com |publisher=Dorna Sports}}</ref><ref>{{Cite news |last=Pavey |first=James |date=26 September 2026 |title=Date set for first new-look Adelaide event |url=https://www.supercars.com/news/supercars-news-2026-motogp-adelaide-date-set-2027-calendar-update-announced |work=[[Supercars Championship|Supercars]]}}</ref>
+
+[[Phillip Island Grand Prix Circuit|Phillip Island]] will return to the calendar for the first time since [[2019 Supercars Championship|2019]], taking the spot that was formerly occupied by [[Sandown Raceway|Sandown]] in the Finals Series. To make room for Phillip Island, [[Queensland Raceway]] lost its spot on the schedule after its return in 2025.<ref>{{Cite web |last=supercars |first=supercars |title=Century Batteries Ipswich Super 440: Everything you need to know {{!}} Supercars |url=https://www.supercars.com/news/century-batteries-ipswich-super-440-everything-you-need-to-know |access-date=2026-12-12 |website=www.supercars.com |language=en}}</ref>
+
+The [[Darwin Triple Crown]] will host a night race for the first time.<ref>{{Cite web |last=Leeuwen |first=Andrew van |date=2026-11-05 |title=Supercars officially unveils 14-round 2027 calendar |url=https://speedcafe.com/supercars-news-2027-calendar-revealed-dates-schedule-circuits-barclay-nettlefold-comments-details-confirmed/ |access-date=2026-11-05 |website=Speedcafe.com |language=en-AU|quote=Taupo is the following weekend before another five-week gap before the first ever Darwin night race event in the traditional mid-June slot.}}</ref>
+
+The [[Sandown 500]] was originally going to be the final round of the Sprint Cup, before it was announced that it will become a single 161 lap endurance race to kick off the Enduro round. In doing so, the Sandown 500 will be the longest single driver race in Supercars history, laps wise.<ref>{{Cite web |last=Bartholomaeus |first=Stefan |last2= |first2= |last3= |first3= |last4= |first4= |last5= |first5= |title=Sandown 500 set for surprise return as single-driver enduro |url=https://speedcafe.com/supercars-news-2026-sandown-500-single-driver-endurance-race-plan-details-enduro-cup-revealed-exclusive/ |access-date=2026-11-26 |website=Speedcafe.com |language=en-AU}}</ref><ref>{{Cite web |last=Bartholomaeus |first=Stefan |date=2026-11-27 |title=Supercars locks in Sandown 500 as longest-ever single-driver race |url=https://speedcafe.com/supercars-news-2026-sandown-500-enduro-cup-single-driver-endurance-race-format/ |access-date=2026-11-26 |website=Speedcafe.com |language=en-AU}}</ref>
+
+== References ==
+<references />
+
+== External links ==
+
+* [https://www.supercars.com/ Official website]
+{{Australian Touring Car Racing}}{{Supercars Championship Teams}}
+
+[[Category:Supercars Championship seasons]]
+[[Category:2027 in Australian motorsport|Supercars]]
+[[Category:2027 in Supercars| Supercars]]
+[[Category:Scheduled motorsport seasons|Supercars]]

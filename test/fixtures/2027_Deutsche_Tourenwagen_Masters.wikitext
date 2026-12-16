@@ -1,0 +1,97 @@
+{{Short description|Car racing championship}}
+{{Use dmy dates|date=August 2026}}
+
+{{Motorsport season
+| series    = Deutsche Tourenwagen Masters
+| year      = 2027
+| nextlink  = 2028 Deutsche Tourenwagen Masters
+| footer    = <small>Support series:</small><br />[[2027 ADAC GT Masters|ADAC GT Masters]]<br />[[2027 ADAC GT4 Germany|ADAC GT4 Germany]]<br />[[2027 F4 German Championship|F4 German Championship]]<br />[[2027 Porsche Carrera Cup Germany|Porsche Carrera Cup Germany]]
+}}
+
+The '''2027 Deutsche Tourenwagen Masters''' is the forty-first season of the premier German touring car championship, as well as the twenty-eighth season under the moniker of [[Deutsche Tourenwagen Masters]] since the series' resumption in 2000. It is the seventh season of the DTM to be run under [[Group GT3]] regulations, and the fifth under [[ADAC]]'s promotion.
+
+== Calendar ==
+{| class="wikitable" style="font-size:85%;"
+! Round
+! Circuit
+! Location
+! Race 1
+! Race 2
+! colspan=2 | Map of circuit locations
+|-
+! 1
+| {{flagicon|AUT}} [[Red Bull Ring]]
+| [[Spielberg, Styria|Spielberg]], [[Styria]]
+| 24 April
+| 25 April
+| rowspan="8" | {{location map+ |float=none |Germany |width=250 |caption= |places=
+{{location map~ |Germany|lat=51.533333 |long=13.919444 |label={{nowrap|'''[[Lausitzring|Klettwitz]]'''}} |position=top }}
+{{location map~ |Germany|lat=52.02 |long=11.27 |label={{nowrap|'''[[Motorsport Arena Oschersleben|Oschersleben]]'''}} |position=top }}
+{{location map~ |Germany|lat=50.48 |long=12.43 |label='''[[Sachsenring|Hohenstein-Ernstthal]]''' |position=left }}
+{{location map~ |Germany|lat=49.43 |long=11.12 |label='''[[Norisring|Nuremberg]]''' |position=bottom }}
+{{location map~ |Germany|lat=50.33 |long=6.94 |label='''[[Nürburgring|Nürburg]]''' |position=top }}
+{{location map~ |Germany|lat=49.32 |long=8.56 |label={{nowrap|'''[[Hockenheimring|Hockenheim]]'''}} |position=top }}}}<br>{{location map+ |Austria |float=none |width=250 |caption= |places=
+{{location map~ |Austria|lat=47.21 |long=14.76 |label='''[[Red Bull Ring|Spielberg]]''' |position=top }}}}
+| rowspan="8" | {{location map+ |Netherlands |float=none |width=250 |caption= |places=
+{{location map~ |Netherlands|lat=52.388889 |long=4.540833 |label='''[[Circuit Zandvoort|Zandvoort]]''' |position=top }}}}
+|-
+! 2
+| {{flagicon|DEU}} [[Motorsport Arena Oschersleben]]
+| [[Oschersleben]], [[Saxony-Anhalt]]
+| 8 May
+| 9 May
+|-
+! 3
+| {{flagicon|DEU}} [[Lausitzring]]
+| [[Klettwitz]], [[Brandenburg]]
+| 19 June
+| 20 June
+|-
+! 4
+| {{flagicon|DEU}} [[Norisring]]
+| [[Nuremberg]], [[Bavaria]]
+| 3 July
+| 4 July
+|-
+! 5
+| {{flagicon|NLD}} [[Circuit Zandvoort]]
+| [[Zandvoort]], [[North Holland]]
+| 7 August
+| 8 August
+|-
+! 6
+| {{flagicon|DEU}} [[Nürburgring]]
+| [[Nürburg]], [[Rhineland-Palatinate]]
+| 21 August
+| 22 August
+|-
+! 7
+| {{flagicon|DEU}} [[Sachsenring]]
+| [[Hohenstein-Ernstthal]], [[Sachsen]]
+| 25 September
+| 26 September
+|-
+! 8
+| {{flagicon|DEU}} [[Hockenheimring]]
+| [[Hockenheim]], [[Baden-Württemberg]]
+| 9 October
+| 10 October
+|-
+! colspan=7 |Source:<ref>{{Cite web |date=2026-08-14 |title=2027 DTM: Alpine opener, city spectacle, and North Sea action |url=https://dtm.com/en/news/2027-DTM-Alpine-opener-city-spectacle-and-North-Sea-action |access-date=2026-08-13 |website=www.dtm.com |language=en}}</ref>
+|}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|http://www.dtm.com|The official website of the Deutsche Tourenwagen Masters}} {{in lang|de|en}}
+
+{{Deutsche Tourenwagen Masters years}}
+
+[[Category:Deutsche Tourenwagen Masters seasons]]
+[[Category:2027 in motorsport|Deutsche Tourenwagen Masters]]
+[[Category:2027 in German motorsport|Deutsche Tourenwagen Masters]]
+[[Category:Scheduled motorsport seasons|Deutsche Tourenwagen Masters]]

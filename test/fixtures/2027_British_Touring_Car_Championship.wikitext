@@ -1,0 +1,317 @@
+{{Short description|70th season of the British Touring Car Championship}}
+{{Motorsport season
+| series = British Touring Car Championship
+| year = 2027
+| footer = Support series:<br/>[[2027 F4 British Championship|F4 British Championship]]<br/>[[2027 Porsche Carrera Cup Great Britain|Porsche Carrera Cup GB]]<br/>[[2027 Porsche Sprint Challenge Great Britain|Porsche Sprint Challenge GB]]<br/>[[2027 Mini Challenge UK|Mini Challenge UK]]<br />[[2027 PM Junior Championship|PM Junior Championship]]
+}}
+
+{{refimprove|date=September 2026}}
+
+The '''2027 Kwik Fit British Touring Car Championship''' (commonly abbreviated as '''BTCC''') is a planned [[motor racing]] championship for production-based [[Touring car racing|touring cars]] held across England and Scotland. The championship will feature a mix of professional motor racing teams and privately funded amateur drivers competing in highly modified versions of [[family car]]s which are sold to the general public and conform to the technical regulations for the championship. It will be the 70th [[British Touring Car Championship]] season.<ref>{{Cite web |date=18 April 2026 |title=2027 BTCC schedule announced |url=https://btcc.net/2027-btcc-schedule-announced/ |access-date=30 October 2026}}</ref>
+
+== Rule changes ==
+2027 was the first year in the updated NGTC ruleset. From 2027, "as long as the vehicle brand is sold within the UK" and "the car is originally equipped with an internal combustion engine as its primary means of motive power" it can be used<ref name="BTCC-1">{{Cite web |title=2027 Technical Regulations |url=https://btcc.net/about/2027-technical-regulations/ |url-status=live |access-date=30 Oct 2026 |website=BTCC}}</ref>. Further to this the requirement the vehicle and the engine must be of the same manufacture (unless using the TOCA engine) has been removed.<ref name="BTCC-1" />
+
+== Teams and drivers ==
+
+{|
+|
+{| class="wikitable sortable" style="font-size: 85%; white-space: nowrap;"
+|-
+! Team
+! Car
+! Engine
+! {{Tooltip|No.|Car number}}
+! Drivers
+! Rounds
+|-
+!colspan=6| Constructor Entries
+|-
+|-
+| rowspan="4" |[[EXCELR8 Motorsport|Team VERTU]]
+| rowspan="4" |[[Hyundai i30#Third generation (PD; 2016)|Hyundai i30 Fastback N Performance]]
+| rowspan="4" |[[TOCA]]/[[M-Sport]]
+| align="center" | 24
+| style="background:#ccffcc;" |  {{Flagicon|GBR}} [[Tom Ovenden]]<ref>{{Cite web |last=Ashby-Brown |first=Chris |date=2026-11-11 |title=Tom Ovenden to make BTCC debut with EXCELR8 in 2027 |url=https://www.touringcartimes.com/2026/11/11/tom-ovenden-to-make-btcc-debut-with-excelr8-in-2027/ |access-date=2026-11-11 |website=TouringCarTimes |language=en-US}}</ref>
+| TBC
+|-
+| align="center" | 80
+| {{Flag icon|GBR}} [[Tom Ingram]]<ref name="Website-1" />
+| TBC
+|-
+| align="center" | 95
+| style="background:#ccffcc;" | {{Flag icon|GBR}} Noah Young<ref name="Website-1">{{Cite web |last=Abbott |first=Andrew |date=2026-10-16 |title=Team VERTU signs teenager Noah Young for 2027 BTCC season » TouringCars.Net |url=https://www.touringcars.net/2026/10/team-vertu-signs-teenager-noah-young-for-2027-btcc-season |access-date=2026-10-16 |website=TouringCars.Net |language=en-US}}</ref>
+| TBC
+|-
+| align="center" | TBA
+| {{Flagicon image|Flag of none.svg}} TBC
+| TBC
+|-
+| rowspan="4" | [[Alliance Racing|NAPA Racing UK]]
+| rowspan="4" | [[Ford Focus (fourth generation)#2022 refresh|Ford Focus Titanium Saloon]]
+| rowspan="4" | [[Ford EcoBoost engine|Ford]]/[[Mountune Racing|Mountune]]
+| align="center" | 27
+| {{Flag icon|GBR}} [[Dan Cammish]]<ref>{{Cite web|url=https://www.touringcartimes.com/2024/07/26/dan-cammish-signs-new-multi-year-deal-at-alliance-racing/|title=Dan Cammish signs new multi-year deal at Alliance Racing|date=2024-07-26|access-date=2024-07-26|website=TouringCarTimes|language=en-US}}</ref><ref>{{Cite web |date=2026-11-27 |title=Cammish commits to NAPA Ford for two more years |url=https://www.autosport.com/btcc/news/cammish-commits-to-napa-ford-for-two-more-years/10878141/ |access-date=2026-11-27 |website=www.autosport.com |language=en}}</ref>
+| TBC
+|-
+| align="center" | 116
+| {{Flag icon|GBR}} [[Ashley Sutton]]<ref>{{Cite web |last=Abbott |first=Andrew |date=2026-10-11 |title=Ash Sutton signs five-year contract extension to remain in the BTCC » TouringCars.Net |url=https://www.touringcars.net/2026/10/ash-sutton-signs-five-year-contract-extension-to-remain-in-the-btcc |access-date=2026-10-11 |website=TouringCars.Net |language=en-US}}</ref>
+| TBC
+|-
+| align="center" | TBA
+| {{Flagicon image|Flag of none.svg}} TBC
+| TBC
+|-
+| align="center" | TBA
+| {{Flagicon image|Flag of none.svg}} TBC
+| TBC
+|-
+| rowspan="2" | [[Cataclean Racing]]
+| rowspan="2" | [[Mercedes-Benz A-Class (W177)#2023 facelift|Mercedes-AMG A35 Saloon]]
+| rowspan="2" | [[TOCA]]/[[M-Sport]]
+| align="center" | TBA
+| {{Flagicon image|Flag of none.svg}} TBC
+| TBC
+|-
+| align="center" | TBA
+| {{Flagicon image|Flag of none.svg}} TBC
+| TBC
+|-
+| rowspan="4" | [[Speedworks Motorsport]]
+| rowspan="4" | [[Toyota Corolla (E210)|Toyota Corolla GR Sport]]
+| rowspan="4" | [[TOCA]]/[[M-Sport]]
+| align="center" | TBA
+| {{Flagicon image|Flag of none.svg}} TBC
+| TBC
+|-
+| align="center" | TBA
+| {{Flagicon image|Flag of none.svg}} TBC
+| TBC
+|-
+| align="center" |TBA
+|{{Flagicon image|Flag of none.svg}} TBC
+|TBC
+|-
+| align="center" |TBA
+|{{Flagicon image|Flag of none.svg}} TBC
+|TBC
+|-
+!colspan=6| Independent Entries
+|-
+| rowspan="4" | [[West Surrey Racing|WSR]]
+| rowspan="4" | [[BMW 3 Series (G20)|BMW 330i M Sport LCI]]
+| rowspan="4" | [[BMW B48|BMW]]/Neil Brown
+| align="center" | TBA
+| {{Flagicon image|Flag of none.svg}} TBC
+| TBC
+|-
+| align="center" | TBA
+| {{Flagicon image|Flag of none.svg}} TBC
+| TBC
+|-
+| align="center" | TBA
+| {{Flagicon image|Flag of none.svg}} TBC
+| TBC
+|-
+| align="center" |TBA
+|{{Flagicon image|Flag of none.svg}} TBC
+|TBC
+|-
+| rowspan="4" | [[Power Maxed Racing]]
+| rowspan="4" | [[Audi S3#Fourth generation (Typ 8Y, 2020-)|Audi S3 Saloon]]{{Efn|Badged as an ''Audi S3 Saloon'' but entered as an ''Audi A3 Saloon''.}}
+| rowspan="4" | [[TOCA]]/[[M-Sport]]
+| align="center" | TBA
+| {{Flagicon image|Flag of none.svg}} TBC
+| TBC
+|-
+| align="center" | TBA
+| {{Flagicon image|Flag of none.svg}} TBC
+| TBC
+|-
+| align="center" | TBA
+| {{Flagicon image|Flag of none.svg}} TBC
+| TBC
+|-
+| align="center" | TBA
+| {{Flagicon image|Flag of none.svg}} TBC
+| TBC
+|-
+| rowspan="2" | [[Restart Racing]]
+| rowspan="2" | [[Hyundai i30#Third generation (PD; 2016)|Hyundai i30 Fastback N Performance]]
+| rowspan="2" | [[TOCA]]/[[M-Sport]]
+| align="center" | TBA
+| {{Flagicon image|Flag of none.svg}} TBC
+| TBC
+|-
+| align="center" | TBA
+| {{Flagicon image|Flag of none.svg}} TBC
+| TBC
+|}
+|valign="top"|
+{| class="wikitable" style="font-size: 85%;"
+! Key
+|- style="background:#ccffcc;"
+| align="center" | Eligible for the Jack Sears Trophy{{efn|Drivers are eligible for the Jack Sears Trophy if they have not scored more than one outright podium and the podium has not been awarded as a result of penalties, or not previously won the Trophy.<ref>{{cite web|url=https://btcc.net/wp-content/uploads/2026/03/2026-BTCC-Regulations_V.4_Website.pdf|format=[[PDF]]|title=2026 British Touring Car Championship Sporting Regulations & Commercial Undertakings|work=[[British Touring Car Championship]]|publisher=[[TOCA]]|date=13 March 2026|accessdate=6 April 2026|page=8}}</ref>}}
+|}
+|}
+'''Entering/re-entering BTCC'''
+
+[[Ginetta Junior Championship]] driver Noah Young joined [[EXCELR8 Motorsport|Team VERTU]], becoming the youngest driver to debut in [[BTCC]] history and first at 16 years old since [[Aiden Moffat]] in 2013.<ref name="Website-1" />
+
+2025 and 2026 [[Mini Challenge UK]] champion [[Tom Ovenden]] graduated with [[EXCELR8 Motorsport|Team VERTU]], replacing [[Tom Chilton]] alongside [[Tom Ingram]].
+
+'''Changed teams'''
+
+'''Leaving BTCC'''
+
+After competing in 20 seasons spanning 25 years, [[Tom Chilton]] retired from professional racing, leaving [[EXCELR8 Motorsport|Team VERTU]].<ref>{{Cite web |last=Bell |first=Oliver |date=2026-10-09 |title=Tom Chilton to end 20-season BTCC career after Brands Hatch |url=https://www.motorsportweek.com/2026/10/09/tom-chilton-to-end-20-season-btcc-career-after-brands-hatch/ |access-date=2026-10-09 |website=Motorsport Week |language=en-GB}}</ref>
+
+[[Alliance Racing|NAPA Racing UK]] driver [[Sam Osborne (racing driver)|Sam Osborne]] announced his retirement from the [[BTCC]] after 8 years.<ref>{{Cite web |last=Bell |first=Oliver |date=2026-10-10 |title=Sam Osborne announces his retirement from the BTCC |url=https://www.motorsportweek.com/2026/10/10/sam-osborne-announces-his-retirement-from-the-btcc/ |access-date=2026-10-10 |website=Motorsport Week |language=en-GB}}</ref>
+
+'''Team changes'''
+
+Swindon Powertrains withdrew from supplying engines to [[EXCELR8 Motorsport]] and [[Restart Racing]] at the end of the 2026 season, ending a 17-year long streak of supplying BTCC engines.<ref>{{Cite web |date=2026-10-09 |title=Hyundai engine builder off the grid for BTCC 2027 |url=https://www.autosport.com/btcc/news/hyundai-engine-builder-off-the-grid-for-btcc-2027/10863329/ |access-date=2026-10-09 |website=www.autosport.com |language=en}}</ref> Both teams switched to the [[TOCA]]/[[M-Sport]] engine, which had been run by Chilton in the final 2 rounds of 2026.<ref>{{Cite web |last=salisbury |first=matt |date=2026-11-26 |title=TEAM VERTU SWITCHES TO M-SPORT POWER FOR 2027 BTCC PROGRAMME |url=https://www.excelr8motorsport.com/team-vertu-switches-to-m-sport-power-for-2027-btcc-programme/ |access-date=2026-11-26 |website=EXCELR8 Motorsport |language=en-GB}}</ref>
+
+Cataclean Global took full control of the former [[Plato Racing]] team, after previously running the cars whilst a buyer was being sought after.<ref>{{Cite web |last=TouringCarTimes |date=2026-11-23 |title=Cataclean acquires CPRL assets following Plato Racing administration |url=https://www.touringcartimes.com/2026/11/23/cataclean-acquires-cprl-assets-following-plato-racing-administration/ |access-date=2026-11-23 |website=TouringCarTimes |language=en-US}}</ref>
+
+[[West Surrey Racing|WSR]] will expand to 4 cars, having previously decreased to a 3-car line-up in 2026.<ref>{{Cite web |date=2026-12-01 |title=WSR makes expansion for 2027 BTCC season |url=https://www.autosport.com/btcc/news/wsr-makes-expansion-for-2027-btcc-season/10879659/ |access-date=2026-12-01 |website=www.autosport.com |language=en}}</ref> Power Maxed Racing will also run 4 cars full-time, after taking a TBL from [[One Motorsport]] in [[2026 British Touring Car Championship|2026]].
+
+== Race calendar ==
+
+{{Location map+|United Kingdom|caption=2027 BTCC Race Locations|width=350|float=right|places=
+{{location map~ |United Kingdom|lat=52.830|long=-1.378|label='''[[Donington Park]]'''|position=right}}
+{{location map~ |United Kingdom|lat=51.357|long=0.263|label='''[[Brands Hatch]]'''|position=bottom}}
+{{location map~ |United Kingdom|lat=52.466|long=0.948|label='''[[Snetterton Circuit|Snetterton]]'''|position=bottom}}
+{{location map~ |United Kingdom|lat=53.178|long=-2.614|label='''[[Oulton Park]]'''|position=top}}
+{{location map~ |United Kingdom|lat=51.210|long=-1.601|label='''[[Thruxton Circuit|Thruxton]]'''|position=left}}
+{{location map~ |United Kingdom|lat=56.129|long=-3.503|label='''[[Knockhill]]'''|position=bottom}}
+{{location map~ |United Kingdom|lat=54.456|long=-1.563|label='''[[Croft Circuit|Croft]]'''|position=bottom}}
+{{location map~ |United Kingdom|lat=52.071|long=-1.016|label='''[[Silverstone Circuit|Silverstone]]'''|position=left}}
+}}
+
+The 2027 calendar was announced on the 18 April 2026, with a mostly identical calendar order, with only the [[Croft Circuit|Croft]] and [[Donington Park]] GP weekends swapping places.<ref>{{Cite news |title=2027 BTCC Schedule Announced • BTCC |url=https://btcc.net/2027-btcc-schedule-announced/ |archive-url=https://web.archive.org/web/20260518064438/https://btcc.net/2027-btcc-schedule-announced/ |work=[[British Touring Car Championship]] |language=en-GB |date=18 April 2026 |archive-date=18 May 2026 |access-date=29 June 2026 |url-status=live}}</ref>
+
+{| class="wikitable"
+|+
+! colspan="2" |Round
+!Circuit
+!Date
+|-
+! rowspan="3" align="center" |1
+!R1
+| rowspan="3" |[[Donington Park]]
+<small>(National Circuit, [[Leicestershire]])</small>
+| rowspan="3" |10–11 April
+|-
+!R2
+|-
+!R3
+|-
+! rowspan="3" align="center" |2
+!R4
+| rowspan="3" |[[Brands Hatch]]
+<small>(Indy Circuit, [[Kent]])</small>
+| rowspan="3" |8–9 May
+|-
+!R5
+|-
+!R6
+|-
+! rowspan="3" align="center" |3
+!R7
+| rowspan="3" |[[Snetterton Motor Racing Circuit]]
+<small>(300 Circuit, [[Norfolk]])</small>
+| rowspan="3" |29–30 May
+|-
+!R8
+|-
+!R9
+|-
+! rowspan="3" align="center" |4
+!R10
+| rowspan="3" |[[Oulton Park]]
+<small>(Island Circuit, [[Cheshire]])</small>
+| rowspan="3" |12–13 June
+|-
+!R11
+|-
+!R12
+|-
+! rowspan="3" align="center" | 5
+!R13
+| rowspan="3" |[[Thruxton Circuit]]
+<small>([[Hampshire]])</small>
+| rowspan="3" |24–25 July
+|-
+!R14
+|-
+!R15
+|-
+! rowspan="3" align="center" |6
+!R16
+| rowspan="3" |[[Knockhill Racing Circuit]]
+<small>([[Fife]])</small>
+| rowspan="3" |7–8 August
+|-
+!R17
+|-
+!R18
+|-
+! rowspan="3" align="center" |7
+!R19
+| rowspan="3" |[[Croft Circuit]]
+<small>([[North Yorkshire]])</small>
+| rowspan="3" |14–15 August
+|-
+!R20
+|-
+!R21
+|-
+! rowspan="3" align="center" |8
+!R22
+| rowspan="3" |[[Donington Park]]
+<small>(Grand Prix Circuit, [[Leicestershire]])</small>
+| rowspan="3" |11–12 September
+|-
+!R23
+|-
+!R24
+|-
+! rowspan="3" align="center" |9
+!R25
+| rowspan="3" |[[Silverstone Circuit]]
+<small>(National Circuit, [[Northamptonshire]])</small>
+| rowspan="3" |25–26 September
+|-
+!R26
+|-
+!R27
+|-
+! rowspan="3" align="center" |10
+!R28
+| rowspan="3" |[[Brands Hatch]]
+<small>(Grand Prix Circuit, [[Kent]])</small>
+| rowspan="3" |9–10 October
+|-
+!R29
+|-
+!R30
+|}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+==External links==
+* {{official website|http://www.btcc.net}}
+
+{{BTCC seasons}}
+
+[[Category:British Touring Car Championship seasons]]
+[[Category:2027 in British motorsport|Touring Car Championship]]
+[[Category:Scheduled motorsport seasons|British Touring Car Championship]]
+
+{{UK-sport-stub}}
+{{touringcar-stub}}

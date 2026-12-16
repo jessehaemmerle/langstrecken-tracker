@@ -1,0 +1,194 @@
+{{Short description|Japanese sports car racing season}}
+{{Motorsport season
+|series=Super Taikyu Series
+|link = Super Taikyu Series
+|year=2027
+}}
+
+The '''2027 Eneos Super Taikyu Series Empowered by Bridgestone''' will be the thirty-seventh season of the [[Super Taikyu Series|Super Taikyu]] endurance racing championship. It will begin on 27-28 March at [[Mobility Resort Motegi]] and will finish on 4-5 December at [[Fuji Speedway]].
+
+== Calendar ==
+The Super Taikyu Series announced its provisional 2027 calendar on 6 October 2026, with seven rounds to be held at Japan's six major motor racing circuits.<ref>{{Cite web |title=スーパー耐久シリーズ2027 開催スケジュール
+|url=https://supertaikyu.com/news/schedule2027.html|access-date=6 October 2026|date=6 October 2026|website=[[Super Taikyu Series]]|language=ja}}</ref>
+{| class="wikitable" style="font-size: 85%"
+!Round
+!Event
+!Race Length
+!Race Format
+!Classes
+!Circuit
+!Date
+!Support Bill
+!Circuit Map
+|-
+!1
+|Motegi Super Taikyu Race
+|TBC
+|TBC
+|TBC
+|{{flagicon|Tochigi}} [[Mobility Resort Motegi]]
+|27–28 March
+|''TBA''
+|rowspan="7" |{{location map+|Japan|float=right|width=225|caption=|places={{location map~ |Japan |lat=36.53 |long=140.22 |label='''[[Mobility Resort Motegi|Motegi]]''' |position=right }}
+{{location map~ |Japan |lat=35.37 |long=138.92 |label='''[[Fuji Speedway|Fuji]]''' |position=right }}
+{{location map~ |Japan |lat=33.03 |long=130.97 |label='''[[Autopolis]]''' |position=bottom }}
+{{location map~ |Japan |lat=38.13 |long=140.77 |label='''[[Sportsland Sugo|Sugo]]''' |position=right }}
+{{location map~ |Japan |lat=34.84 |long=136.54 |label='''[[Suzuka Circuit|Suzuka]]''' |position=bottom }}
+{{location map~ |Japan |lat=34.91 |long=134.22 |label='''[[Okayama International Circuit|Okayama]]''' |position=left }}}}
+|-
+!2
+|[[Fuji 24 Hours|NAPAC Fuji 24 Hours Race]]
+|24 hours
+|1 race
+|TBC
+|{{flagicon|Shizuoka}} [[Fuji Speedway]]
+|4–6 June
+|''TBA''
+|-
+!3
+|Super Taikyu Race in Autopolis
+|TBC
+|TBC
+|TBC
+|{{flagicon|Oita}} [[Autopolis]]
+|24–25 July
+|''TBA''
+|-
+!4
+|SUGO Super Taikyu Race
+|TBC
+|TBC
+|TBC
+|{{flagicon|Miyagi}} [[Sportsland SUGO]]
+|28–29 August
+|''TBA''
+|-
+!5
+|SUZUKA Race
+|TBC
+|TBC
+|TBC
+|{{flagicon|Mie}} [[Suzuka International Racing Course|Suzuka Circuit]]
+|2–3 October
+|''TBA''
+|-
+!6
+|Super Taikyu Race in Okayama
+|TBC
+|TBC
+|TBC
+|{{flagicon|Okayama}} [[Okayama International Circuit]]
+|30–31 October
+|''TBA''
+|-
+!7
+|S-Tai FINAL Big Thanksgiving
+|TBC
+|TBC
+|TBC
+|{{flagicon|Shizuoka}} [[Fuji Speedway]]
+|4–5 December
+|''TBA''
+|}
+
+== Teams and drivers ==
+===ST-Z ([[SRO GT4]])===
+{| class="wikitable" style="font-size: 85%"
+!Team
+!Car
+!Engine
+!No.
+!Drivers
+!Rounds
+|-
+|rowspan="4" |{{Flagicon|JPN}} [[Team Impul]]<ref name="Impul">{{cite news|title=TEAM IMPUL、ナニワ電装とのスポンサー継続を発表。2027年も強力タッグでさらなる高みへ|url=https://www.as-web.jp/domestic/1364963?all|access-date=22 October 2026|work=autosport web|date=22 October 2026|language=ja}}</ref>
+|rowspan="4" |[[Nissan Z (RZ34)#Z GT4|Nissan Z Nismo GT4]]
+|rowspan="4" |[[Nissan]] [[Nissan VR engine#VR30DDTT|VR30DDTT]] 3.0 L [[Twin-turbo|Twin Turbo]] [[V6]]
+|align="center" rowspan="4" |20
+|rowspan="4" |TBA
+|rowspan="4" |TBC
+|-
+|}
+
+===ST-[[TCR Touring Car|TCR]]===
+{| class="wikitable" style="font-size: 85%"
+!Team
+!Car
+!Engine
+!No.
+!Drivers
+!Rounds
+|-
+|rowspan="2" | {{flagicon|JPN}} The Team Standard{{efn|name=TheTeamStandard|Car No. 100 will be entered as Hitonowa The Team Standard, second entry will be entered as Sugawara-kun Racing The Team Standard.}}<ref name="TheTeamStandard">{{cite web|url=https://theteamstandard.com/en/261216press/index.html|title=THE TEAM STANDARD | 2027 Season Team Structure Announcement — Two Teams for Super Taikyu|website=The Team Standard|date=16 December 2026|access-date=16 December 2026}}</ref>
+|rowspan="2" | [[Honda Civic Type R TCR#FL5 (2023)|Honda Civic Type R TCR (FL5)]]
+|rowspan="2" | [[Honda K engine|Honda K20C1]] 2.0 L [[Turbocharger|Turbo]] [[Straight-four engine|I4]]
+|align="center" | 100
+|TBA
+|TBC
+|-
+|align="center" | TBA
+|TBA
+|TBC
+|-
+|}
+
+===ST-Q===
+The ST-Q class uses development vehicles approved by the STMO, similar to the ADAC NLS in Germany.
+{| class="wikitable" style="font-size: 85%"
+!Team
+!Car
+!Engine
+!No.
+!Drivers
+!Rounds
+|-
+|rowspan="3" | {{Flagicon|JPN}} [[Subaru Tecnica International]]
+|rowspan="3" | [[Subaru Crosstrek#Third generation (GU; 2022)|Subaru High Performance X]] Version II
+|rowspan="3" | [[Subaru FA engine|Subaru FA24]] 2.4 L [[turbocharger|Turbo]] [[Flat-four engine|F4]]
+|align="center" rowspan="3" | 61
+|{{Flagicon|JPN}} [[Takuto Iguchi]]<ref name="SubaruST">{{Cite news|url=https://www.subaru.co.jp/news-en/2026_12_06_195055//|title=2027 SUBARU Motorsport Activities|date=6 December 2026|work=[[Subaru]]|access-date=6 December 2026}}</ref>
+|rowspan="3" |TBC
+|-
+|{{Flagicon|JPN}} [[Hideki Yamauchi]]<ref name="SubaruST"/>
+|-
+|{{Flagicon|JPN}} Kazuhiro Ito<ref name="SubaruST"/>
+|-
+|}
+
+===ST-2===
+2,400–3,500cc displacement - front-wheel (FWD) and all-wheel drive (AWD) vehicles.
+{| class="wikitable" style="font-size: 85%"
+!Team
+!Car
+!Engine
+!No.
+!Drivers
+!Rounds
+|-
+|rowspan="3" | {{Flagicon|JPN}} Nihon Automobile College
+|rowspan="3" | [[Honda Civic Type R|Honda Civic Type R (FL5)]]
+|rowspan="3" | [[Honda K engine|Honda K20C1]] 2.0 L [[turbocharger|Turbo]] [[Straight-four engine|I4]]
+|align="center" rowspan="3" | 72
+|{{Flagicon|JPN}} Tetsuya Yamano<ref name="NAC">{{Cite web |title=DRIVING MAGIC × 日本自動車大学校が2027年スーパー耐久参戦体制を発表。シビック・タイプR続投で王座奪還狙う|url=https://www.as-web.jp/domestic/1374397?all|date=14 November 2026|access-date=14 November 2026|website=autosport web|language=ja}}</ref>
+|rowspan="3" | TBC
+|-
+|{{Flagicon|JPN}} Makoto Kanai<ref name="NAC"/>
+|-
+|{{Flagicon|JPN}} Toshiya Nojima<ref name="NAC"/>
+|-
+|}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://supertaikyu.com Super Taikyu Series official website (in Japanese)]
+
+{{TCR Series championships}}
+
+{{DEFAULTSORT:Super Taikyu Series}}
+
+[[Category:Super Taikyu seasons]]
+[[Category:2027 in Japanese motorsport|Super Taikyu]]
+[[Category:2027 in TCR Series|Super Taikyu]]
+[[Category:Scheduled motorsport seasons|Super Taikyu Series]]

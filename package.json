@@ -1,0 +1,14 @@
+{
+  "name": "langstrecken-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Langstrecken- und Tourenwagen-Rennen 2027: Countdown, Strecken in Landesfarben, aktualisiert sich selbst",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "update": "node scripts/update.mjs",
+    "tracks": "node scripts/tracks.mjs",
+    "serve": "python3 -m http.server 8080"
+  }
+}

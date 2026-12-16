@@ -1,0 +1,293 @@
+{{Short description|14th season of the GT World Challenge Europe}}
+{{Use dmy dates|date=June 2026}}
+
+{{Motorsport season
+| series = GT World Challenge Europe
+| year = 2027
+| footer = <small>Support series:</small><br>[[2027 GT2 European Series|GT2 European Series]]<br>[[2027 GT4 European Series|GT4 European Series]]<br>[[2027 GT3 Revival Series|GT3 Revival Series]]
+| subheader = 
+}}
+
+The '''2027 GT World Challenge Powered by [[Amazon Web Services|AWS]]''' is a planned motor racing championship for [[Group GT3|GT3]] cars, marking the 14th edition of the [[GT World Challenge Europe]]. Organised by the [[SRO Motorsports Group]], it will form the European part of the broader [[SRO Motorsports Group|GT World Challenge]], which will also include [[2027 GT World Challenge America|GT World Challenge America]], [[2027 GT World Challenge Australia|GT World Challenge Australia]] and [[2027 GT World Challenge Asia|GT World Challenge Asia]].
+
+The championship will be split into the [[2027 GT World Challenge Europe Endurance Cup|Endurance Cup]] and the [[2027 GT World Challenge Europe Sprint Cup|Sprint Cup]], each with its respective titles, alongside the overall GT World Challenge Europe championship. The season is set to take place over ten rounds at various European circuits. The annual season prologue, which serves as the championship's pre-season testing, is set to take place in the lead-up to the opening round at [[Circuit Paul Ricard]], on 13–14 April, with testing for the [[24 Hours of Spa]] scheduled for 15–16 June. Racing is set to commence in April and conclude in October.
+
+== Calendar ==
+All Sprint Cup rounds consist of two one-hour races, totalling 15 races throughout the season, alongside the single 3-hour ([[Imola Circuit|Imola]], [[Nürburgring]] and [[Circuit de Barcelona-Catalunya|Barcelona]]), 6-hour (Paul Ricard), or 24-hour ([[Circuit de Spa-Francorchamps|Spa]]) races in Endurance Cup rounds.<ref>{{Cite web |title=GT World Challenge {{!}} dailysportscar.com |url=https://www.dailysportscar.com/category/gt-world-challenge |access-date=2026-06-26 |website=www.dailysportscar.com}}</ref><ref>{{Cite web |date=2026-06-26 |title=Imola Replaces Monza on Next Year’s GTWC Europe Calendar – Sportscar365 |url=https://sportscar365.com/sro/world-challenge-europe/imola-hungaroring-join-gtwc-europe-calendar-for-2027/ |access-date=2026-06-26 |website=sportscar365.com |language=en-US}}</ref>
+{| class="wikitable" style="font-size:85%;"
+!Round
+!Circuit
+!Date
+!Series
+!Map
+|-
+!1
+|{{flagicon|FRA}} [[Circuit Paul Ricard]]
+|15–18 April
+|[[2027 GT World Challenge Europe Endurance Cup|Endurance]]
+| rowspan="10" |{{location map+|Europe|float=none|width=450|caption=|places={{location map~ |Europe |lat=43.251644 |long=5.793284 |label='''[[Circuit Paul Ricard|Paul Ricard]]''' |position=left}} {{location map~ |Europe |lat=51.360617 |long=0.259496 |label='''[[Brands Hatch]]''' |position=left}} {{location map~ |Europe |lat=44.344518 |long=11.717881 |label='''[[Imola Circuit|Imola]]''' |position=left}} {{location map~ |Europe |lat=50.443829 |long=5.966188 |label='''[[Circuit de Spa-Francorchamps|Spa]]''' |position=left}} {{location map~ |Europe |lat=43.963774 |long=12.685658 |label='''[[Misano World Circuit Marco Simoncelli|Misano]]''' |position=}} {{location map~ |Europe |lat=46.863967 |long=3.162562 |label='''[[Circuit de Nevers Magny-Cours|Magny-Cours]]''' |position=left}} {{location map~ |Europe |lat=50.332910 |long=6.945018 |label='''[[Nürburgring]]''' |position=right}} {{location map~ |Europe |lat=52.390017 |long=4.541953 |label='''[[Circuit Zandvoort|Zandvoort]]''' |position=right}} {{location map~ |Europe |lat=41.569924 |long=2.257877 |label='''[[Circuit de Barcelona-Catalunya|Barcelona]]''' |position=left}} {{location map~ |Europe |lat=47.579915 |long=19.247389 |label='''[[Hungaroring]]''' |position=left}}}}
+|-
+!2
+|{{flagicon|GBR}} [[Brands Hatch]]
+|1–2 May
+|[[2027 GT World Challenge Europe Sprint Cup|Sprint]]
+|-
+!3
+|{{flagicon|ITA}} [[Imola Circuit]]
+|21–23 May
+|[[2027 GT World Challenge Europe Endurance Cup|Endurance]]
+|-
+!4
+|{{flagicon|BEL}} [[Circuit de Spa-Francorchamps]]
+|24–27 June
+|[[2027 GT World Challenge Europe Endurance Cup|Endurance]]
+|-
+!5
+|{{flagicon|ITA}} [[Misano World Circuit]]
+|16–18 July
+|[[2027 GT World Challenge Europe Sprint Cup|Sprint]]
+|-
+!6
+|{{flagicon|FRA}} [[Circuit de Nevers Magny-Cours]]
+|30 July – 1 August
+|[[2027 GT World Challenge Europe Sprint Cup|Sprint]]
+|-
+!7
+|{{flagicon|GER}} [[Nürburgring]]
+|27–29 August
+|[[2027 GT World Challenge Europe Endurance Cup|Endurance]]
+|-
+!8
+|{{flagicon|NLD}} [[Circuit Zandvoort]]
+|17–19 September
+|[[2027 GT World Challenge Europe Sprint Cup|Sprint]]
+|-
+!9
+|{{Flagicon|HUN}} [[Hungaroring]]
+|1–3 October
+|[[2027 GT World Challenge Europe Sprint Cup|Sprint]]
+|-
+!10
+|{{flagicon|ESP}} [[Circuit de Barcelona-Catalunya]]
+|22–24 October
+|[[2027 GT World Challenge Europe Endurance Cup|Endurance]]
+|-
+! colspan="5" |Source:<ref>{{Cite web |title=Calendar 2027 |url=https://www.gt-world-challenge-europe.com/calendar?filter_season_id=27 |access-date=2026-09-03 |website=GT World Challenge Europe Powered by AWS |language=en-GB}}</ref>
+|}
+
+=== Calendar changes ===
+The 2027 calendar for the GT World Challenge features two significant venue changes compared to [[2026 GT World Challenge Europe|2026]]. Firstly, Imola will return in place of [[Monza Circuit|Monza]], which is undergoing renovation.<ref>{{Cite web |last=Carter |first=David |date=2026-06-25 |title=Monza unveils major redevelopment plans while preserving the Temple of Speed |url=https://scuderiafans.com/monza-unveils-major-redevelopment-plans-while-preserving-the-temple-of-speed/ |access-date=2026-11-22 |website=Scuderia Fans |language=en-US}}</ref> Later in the year, round nine will be hosted by the [[Hungaroring]], meaning that [[Algarve International Circuit|Portimão]] will be dropped after its return the previous year. Beyond these changes, the calendar remains largely unchanged, except that Barcelona hosts an Endurance Cup rather than a Sprint Cup round, as was the case in 2026.<ref>{{Cite web |last=Kilbey |first=Stephen |date=2026-06-26 |title=GTWC Europe Schedule For 2027, Imola & Hungaroring Return |url=https://www.dailysportscar.com/2026/06/26/imola-hungaroring-return-to-gtwc-europe-schedule-for-2027.html |access-date=2026-07-01 |website=www.dailysportscar.com |language=en-GB}}</ref>
+
+== Entries ==
+
+=== Sprint Cup ===
+{|
+|
+{| class="wikitable" style="font-size: 85%;"
+! Team
+! Car
+! Engine
+! {{Tooltip|No.|Car number}}
+! Class
+! Drivers
+!Rounds
+|-
+| rowspan="2" |{{Flag icon|ITA}} [[AF Corse]]<ref name="SPEEDWEEK.com2026-1">{{Cite web |date=2026-11-25 |title=AF Corse confirms first driver line-up for the 2027 GT World Challenge Europe - Sportscars |url=https://www.speedweek.com/en/a/sportscars/af-corse-driver-line-up-gt-world-challenge-europe-2027 |access-date=2026-12-01 |website=SPEEDWEEK.com |language=en}}</ref>
+| rowspan="2" |[[Ferrari 296#296 GT3 Evo|Ferrari 296 GT3 Evo]]
+| rowspan="2" |[[Ferrari]] [[Ferrari F163 engine|F163CE]] 3.0 L Turbo [[V6 engine|V6]]
+| rowspan="2" align="center" |TBC
+| rowspan="2" align="center" |'''<span style="padding:1px 4px; color:black; background-color:#DFDFDF;">S</span>'''
+|{{Flag icon|ESP}} [[Rafael Durán (racing driver)|Rafael Durán]]<ref name="SPEEDWEEK.com2026-1" />
+| rowspan="2" |TBC
+|-
+|{{flagicon image|flag of none.svg}} TBA
+|-
+| rowspan="4" |{{Flag icon|DEU}} [[Rutronik Racing]]<ref name="Persad2026-1">{{Cite web |last=Persad |first=Karishma |date=2026-10-16 |title=Rutronik Racing confirms two-car Lamborghini Temerario GT3 entry for 2027 GTWC Europe |url=https://www.pitdebrief.com/post/rutronik-racing-confirms-two-car-lamborghini-temerario-gt3-entry-for-2027-gtwc-europe/ |access-date=2026-12-01 |website=Pit Debrief |language=en-GB}}</ref>
+| rowspan="4" |[[Lamborghini Temerario#GT3|Lamborghini Temerario GT3]]
+| rowspan="4" |[[Lamborghini L411 engine|Lamborghini L411]] 4.0 L Turbo [[V8 engine|V8]]
+| rowspan="2" align="center" |TBC
+| rowspan="2" align="center" |'''<span style="padding:1px 4px; color:white; background-color:red;">P</span>'''
+|{{flagicon image|flag of none.svg}} TBA
+| rowspan="2" |TBC
+|-
+|{{flagicon image|flag of none.svg}} TBA
+|-
+| rowspan="2" align="center" |TBC
+| rowspan="2" align="center" |TBC
+|{{flagicon image|flag of none.svg}} TBA
+| rowspan="2" |TBC
+|-
+|{{flagicon image|flag of none.svg}} TBA
+|-
+| rowspan="4" |{{Flag icon|DEU}} Walkenhorst Motorsport<ref name="Wane2026-1">{{Cite web |last=Wane |first=Ewan |date=2026-11-12 |title=Walkenhorst Set To Return To GTWC Europe & N24 In 2027 |url=https://www.dailysportscar.com/2026/11/12/walkenhorst-set-to-return-to-gtwc-europe-n24-in-2027.html |access-date=2026-11-12 |language=en-GB}}</ref>
+| rowspan="4" |[[Aston Martin Vantage (2018)#GT3|Aston Martin Vantage AMR GT3 Evo]]
+| rowspan="4" |[[Aston Martin]] [[Mercedes-Benz M176/M177/M178 engine|M177]] 4.0 L Turbo [[V8 engine|V8]]
+| rowspan="2" align="center" |TBC
+| rowspan="2" align="center" |TBC
+|{{flagicon image|flag of none.svg}} TBA
+| rowspan="2" |TBC
+|-
+|{{flagicon image|flag of none.svg}} TBA
+|-
+| rowspan="2" align="center" |TBC
+| rowspan="2" align="center" |TBC
+|{{flagicon image|flag of none.svg}} TBA
+| rowspan="2" |TBC
+|-
+|{{flagicon image|flag of none.svg}} TBA
+|-
+|}
+| valign="top" |
+{| class="wikitable" style="font-size: 85%;"
+! Icon
+! Class
+|-
+| align="center" | '''<span style="padding:1px 4px; color:white; background-color:red;">P</span>'''
+| Pro (Overall)
+|-
+| align="center" | '''<span style="padding:1px 4px; color:black; background-color:gold;">G</span>'''
+| Gold Cup
+|-
+| align="center" | '''<span style="padding:1px 4px; color:black; background-color:#DFDFDF;">S</span>'''
+| Silver Cup
+|-
+| align="center" | '''<span style="padding:1px 4px; color:white; background-color:#CD7F32;">B</span>'''
+| Bronze Cup
+|}
+|}
+=== Endurance Cup ===
+{|
+|
+{| class="wikitable" style="font-size: 85%;"
+! Team
+! Car
+! Engine
+! {{Tooltip|No.|Car number}}
+! Class
+! Drivers
+!Rounds
+|-
+| rowspan="3" |{{Flag icon|ITA}} [[AF Corse]]<ref name="SPEEDWEEK.com2026-1" />
+| rowspan="3" |[[Ferrari 296#296 GT3 Evo|Ferrari 296 GT3 Evo]]
+| rowspan="3" |[[Ferrari]] [[Ferrari F163 engine|F163CE]] 3.0 L Turbo [[V6 engine|V6]]
+| rowspan="3" align="center" |TBC
+| rowspan="3" align="center" |'''<span style="padding:1px 4px; color:black; background-color:#DFDFDF;">S</span>'''
+|{{Flag icon|ITA}} Leonardo Colavita<ref name="SPEEDWEEK.com2026-1" />
+| rowspan="3" |TBC
+|-
+|{{Flag icon|ESP}} [[Rafael Durán (racing driver)|Rafael Durán]]<ref name="SPEEDWEEK.com2026-1" />
+|-
+|{{Flag icon|BEL}} Gilles Renmans<ref name="SPEEDWEEK.com2026-1" />
+|-
+| rowspan="3" |{{Flag icon|DEU}} [[GetSpeed Performance|GetSpeed]]<ref name="Website-1">{{Cite web |date=2026-10-20 |title=GetSpeed to field a Mercedes-AMG GT3 for SRO GT Academy winner Härtling in 2027 |url=https://www.gt-world-challenge-europe.com/news/3347/getspeed-to-field-a-mercedes-amg-gt3-for-sro-gt-academy-winner-hartling-in-2027 |access-date=2026-10-25 |website=GT World Challenge Europe Powered by AWS |language=en-GB}}</ref>
+| rowspan="3" |[[Mercedes-AMG GT3 Evo]]
+| rowspan="3" |[[Mercedes-Benz M156 engine|Mercedes-AMG M159]] 6.2 L [[V8 engine|V8]]
+| rowspan="3" align="center" |TBC
+| rowspan="3" align="center" |'''<span style="padding:1px 4px; color:black; background-color:#DFDFDF;">S</span>'''
+|{{Flag icon|DEU}} [[Jay Mo Härtling]]<ref name="Website-1" />
+| rowspan="3" |TBC
+|-
+|{{flagicon image|flag of none.svg}} TBA
+|-
+|{{flagicon image|flag of none.svg}} TBA
+|-
+| rowspan="6" |{{Flag icon|DEU}} [[Rutronik Racing]]<ref name="Persad2026-1" />
+| rowspan="6" |[[Lamborghini Temerario#GT3|Lamborghini Temerario GT3]]
+| rowspan="6" |[[Lamborghini L411 engine|Lamborghini L411]] 4.0 L Turbo [[V8 engine|V8]]
+| rowspan="3" align="center" |TBC
+| rowspan="3" align="center" |'''<span style="padding:1px 4px; color:white; background-color:red;">P</span>'''
+|{{flagicon image|flag of none.svg}} TBA
+| rowspan="3" |TBC
+|-
+|{{flagicon image|flag of none.svg}} TBA
+|-
+|{{flagicon image|flag of none.svg}} TBA
+|-
+| rowspan="3" align="center" |TBC
+| rowspan="3" align="center" |TBC
+|{{flagicon image|flag of none.svg}} TBA
+| rowspan="3" |TBC
+|-
+|{{flagicon image|flag of none.svg}} TBA
+|-
+|{{flagicon image|flag of none.svg}} TBA
+|-
+| rowspan="4" |{{Flag icon|DEU}} [[Team Motopark]]<ref>{{Cite web |last=Lickorish |first=Stephen |date=2026-09-24 |title=Motopark to Run SRO Academy 24H Spa Mercedes-AMG – Sportscar365 |url=https://sportscar365.com/sro/world-challenge-europe/motopark-to-run-sro-academy-24h-spa-mercedes-amg/ |access-date=2026-11-01 |language=en-US}}</ref>
+| rowspan="4" |[[Mercedes-AMG GT3 Evo]]
+| rowspan="4" |[[Mercedes-Benz M156 engine|Mercedes-AMG M159]] 6.2 L [[V8 engine|V8]]
+| rowspan="4" align="center" |TBC
+| rowspan="4" align="center" |'''<span style="padding:1px 4px; color:black; background-color:#DFDFDF;">S</span>'''
+|{{Flag icon|CHN}} [[Yu Kuai]]<ref>{{Cite web |date=2026-11-01 |title=Shanghai Race 2: Victory seals Lu’s long-awaited title |url=https://www.gt-world-challenge-asia.com/news/1031/shanghai-race-2-victory-seals-lus-long-awaited-title |access-date=2026-11-02 |website=GT World Challenge Asia Powered by AWS |language=en-GB}}</ref>
+| rowspan="4" |TBC
+|-
+|{{Flag icon|AUS}} Oscar Targett<ref>{{Cite web |date=2026-11-29 |title=Schumacher crowned as champion in epic season finale |url=https://www.gt-world-challenge-australia.com/news/558/schumacher-crowned-as-champion-in-epic-season-finale |access-date=2026-11-29 |website=GT World Challenge Australia Powered by AWS |language=en-GB}}</ref>
+|-
+|{{Flag icon|ZAF}} [[Jarrod Waberski]]<ref>{{Cite web |date=2026-09-28 |title=British GT’s SRO GT Academy winner Waberski first to seal 24 Hours of Spa seat |url=https://www.britishgt.com/news/1290/british-gts-sro-gt-academy-winner-waberski-first-to-seal-24-hours-of-spa-seat |access-date=2026-11-22 |website=British GT Championship |language=en-GB}}</ref>
+|-
+|{{Flag icon|NZL}} [[Ryan Yardley]]<ref>{{Cite web |date=2026-10-17 |title=Ryan Yardley Secures 2027 24 Hours of Spa Seat with SRO GT Academy Victory |url=https://www.porschesport.com/news/ryan-yardley-secures-2027-24-hours-of-spa-seat-with-sro-gt-academy-victory |access-date=2026-11-01 |website=PorscheSport {{!}} Latest Motorsport News & Interviews |language=en-US}}</ref>
+|-
+| rowspan="6" |{{Flag icon|DEU}} Walkenhorst Motorsport<ref name="Wane2026-1" />
+| rowspan="6" |[[Aston Martin Vantage (2018)#GT3|Aston Martin Vantage AMR GT3 Evo]]
+| rowspan="6" |[[Aston Martin]] [[Mercedes-Benz M176/M177/M178 engine|M177]] 4.0 L Turbo [[V8 engine|V8]]
+| rowspan="3" align="center" |TBC
+| rowspan="3" align="center" |TBC
+|{{flagicon image|flag of none.svg}} TBA
+| rowspan="3" |TBC
+|-
+|{{flagicon image|flag of none.svg}} TBA
+|-
+|{{flagicon image|flag of none.svg}} TBA
+|-
+| rowspan="3" align="center" |TBC
+| rowspan="3" align="center" |TBC
+|{{flagicon image|flag of none.svg}} TBA
+| rowspan="3" |TBC
+|-
+|{{flagicon image|flag of none.svg}} TBA
+|-
+|{{flagicon image|flag of none.svg}} TBA
+|-
+|}
+| valign="top" |
+{| class="wikitable" style="font-size: 85%;"
+! Icon
+! Class
+|-
+| align="center" | '''<span style="padding:1px 4px; color:white; background-color:red;">P</span>'''
+| Pro (Overall)
+|-
+| align="center" | '''<span style="padding:1px 4px; color:black; background-color:gold;">G</span>'''
+| Gold Cup
+|-
+| align="center" | '''<span style="padding:1px 4px; color:black; background-color:#DFDFDF;">S</span>'''
+| Silver Cup
+|-
+| align="center" | '''<span style="padding:1px 4px; color:white; background-color:#CD7F32;">B</span>'''
+| Bronze Cup
+|}
+|}
+== See also ==
+
+* [[2027 Intercontinental GT Challenge]]
+* [[2027 GT World Challenge Europe Endurance Cup]]
+* [[2027 GT World Challenge Europe Sprint Cup]]
+* [[2027 GT World Challenge Asia]]
+* [[2027 GT World Challenge America]]
+* [[2027 GT World Challenge Australia]]
+* [[2027 British GT Championship]]
+* [[2027 SRO Japan Cup]]
+* [[2027 GT America Series]]
+* [[2027 GT3 Revival Series]]
+
+== References ==
+
+<references />
+
+== External links ==
+* [https://www.gt-world-challenge-europe.com/ Official website]
+
+{{FIA GT Championship Seasons}}
+
+[[Category:GT World Challenge Europe]]
+[[Category:2027 in motorsport|GT World Challenge Europe]]
+[[Category:Scheduled motorsport seasons|GT World Challenge Europe]]

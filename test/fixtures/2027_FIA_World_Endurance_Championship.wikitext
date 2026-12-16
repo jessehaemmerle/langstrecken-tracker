@@ -1,0 +1,633 @@
+{{Short description|Auto racing series}}
+{{Use dmy dates|date=June 2026}}
+{{Infobox motorsport season
+| name = 2027 [[FIA World Endurance Championship]]
+| organizer = [[Automobile Club de l'Ouest]]
+| discipline = [[Endurance racing (motorsport)|Sports car endurance racing]]
+| no_of_races = 9
+| no_of_mfrs = 
+| no_of_teams = 
+| no_of_drivers =
+| award1_title = Hypercar Manufacturer
+| award1_champ = {{0}}
+| award2_title = LMGT3 Team
+| award2_champ = {{0}}
+| seasons_header = FIA World Endurance Championship
+| previous = [[2026 FIA World Endurance Championship|2026]]
+| next = [[2028 FIA World Endurance Championship|2028]]
+}}
+The '''2027 FIA World Endurance Championship''' will be the fifteenth season of the [[FIA World Endurance Championship]], a [[sports car racing]] series organised by the [[Fédération Internationale de l'Automobile]] (FIA) and the [[Automobile Club de l'Ouest]] (ACO). The series will be open to Hypercars (built under [[Le Mans Hypercar]] (LMH) or [[Le Mans Daytona h]] (LMDh) regulations) and [[Group GT3|LMGT3]] racing cars.
+
+For this season, the LMGT3 teams' championship featured a revised points structure, combining the points from both entries of a team. Previously, each car scored independently.<ref name="LMGT3Format">{{cite web|url=https://sportscar365.com/lemans/wec/lmgt3-teams-title-to-combine-points-from-both-entries/|title=LMGT3 Teams' Title to Combine Points from Both Entries in 2027|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=19 October 2026|access-date=2 December 2026}}</ref>
+
+== Calendar ==
+The calendar was announced on 12 June 2026, during the [[2026 24 Hours of Le Mans]] weekend.<ref>{{Cite web |last=Dagys |first=John |date=2026-06-12 |title=Silverstone Confirmed on Expanded 2027 WEC Schedule |url=https://sportscar365.com/lemans/wec/silverstone-confirmed-on-expanded-2027-wec-schedule/ |access-date=2026-06-12 |website=Sportscar365 |language=en-US}}</ref> This Season will feature the [[6 Hours of Silverstone]] for the first time since the [[2019–20 FIA World Endurance Championship|2019–20 season]], and will see the return of both [[8 Hours of Bahrain]] and [[Qatar 1812 km|1812km of Qatar]], after their 1 season absence due to the ongoing [[2026 Iran war|conflict in Iran]], making the championship a 9-round calendar for the season.<ref>{{Cite web |last=Kilbey |first=Stephen |date=2026-06-12 |title=Silverstone Return Confirmed In Nine-Round 2027 WEC Calendar |url=https://www.dailysportscar.com/2026/06/12/silverstone-return-confirmed-in-nine-round-2027-wec-calendar.html |access-date=2026-06-12 |website=Dailysportscar |language=en-GB}}</ref>
+
+{{location map+ |float=right |World |width=400
+|alt=Race locations 2027 FIA WEC
+|caption=Locations of the 2027 races
+|places=
+ {{location map~ |World |lat=25.49 |long=51.454167 |label='''[[Lusail International Circuit|Lusail]]''' |label_size=80 |position=left}}
+ {{location map~ |World |lat=44.341111 |long=11.713333 |label='''[[Imola Circuit|Imola]]''' |label_size=80 |position=bottom}}
+ {{location map~ |World |lat=52.071 |long=-1.016 |label=''' [[Silverstone Circuit|Silverstone]]''' |label_size=80 |position=top}}
+ {{location map~ |World |lat=50.437222 |long=5.971389 |label='''[[Circuit de Spa-Francorchamps|Spa]]''' |label_size=80 |position=right}}
+ {{location map~ |World |lat=47.937694 |long=0.225611 |label='''[[Circuit de la Sarthe|Le Mans]]''' |label_size=80 |position=left}}
+ {{location map~ |World |lat=-23.701111 |long=-46.697222 |label='''[[Interlagos Circuit|São Paulo]]''' |label_size=80 |position=right}}
+ {{location map~ |World |lat=30.132778 |long=-97.641111 |label='''[[Circuit of the Americas|Austin]]''' |label_size=80 |position=top}}
+ {{location map~ |World |lat=35.371667 |long=138.926667 |label='''[[Fuji Speedway|Fuji]]''' |label_size=80 |position=right}}
+ {{location map~ |World |lat=26.0325 |long=50.510556 |label='''[[Bahrain International Circuit|Sakhir]]''' |label_size=80 |position=right}}
+}}
+
+{| class="wikitable" style="font-size: 90%;"
+! Rnd
+! Race
+! Circuit
+! Location
+! Date
+|-
+!
+| Prologue
+| rowspan="2" | [[Losail International Circuit]]
+| rowspan="2" | {{flagicon|QAT}} [[Lusail]]
+| 21–22 March
+|-
+! 1
+| [[Qatar 1812 km]]
+| 27 March
+|-
+! 2 
+| [[6 Hours of Imola]]
+| [[Imola Circuit]]
+| {{flagicon|ITA}} [[Imola]]
+| 11 April
+|-
+! 3
+| [[6 Hours of Silverstone]]
+| [[Silverstone Circuit]]
+| {{flagicon|GBR}} [[Silverstone]]
+| 25 April 
+|-
+! 4
+| [[6 Hours of Spa-Francorchamps]]
+| [[Circuit de Spa-Francorchamps]]
+| {{flagicon|BEL}} [[Stavelot]]
+| 15 May
+|-
+! 5
+| [[24 Hours of Le Mans]]
+| [[Circuit de la Sarthe]]
+| {{flagicon|FRA}} [[Le Mans]]
+| 12–13 June
+|-
+! 6
+| [[6 Hours of São Paulo]]
+| [[Interlagos Circuit]]
+| {{flagicon|BRA}} [[São Paulo]]
+| 11 July
+|-
+! 7
+| [[Lone Star Le Mans]]
+| [[Circuit of the Americas]]
+| {{flagicon|USA}} [[Austin, Texas]]
+| 12 September
+|-
+! 8
+| [[6 Hours of Fuji]]
+| [[Fuji Speedway]]
+| {{flagicon|JPN}} [[Oyama, Shizuoka]]
+| 26 September
+|-
+! 9
+| [[8 Hours of Bahrain]]
+| [[Bahrain International Circuit]]
+| {{flagicon|BHR}} [[Sakhir]]
+| 6 November
+|}
+
+== Entries ==
+=== Hypercar ===
+
+{|class="wikitable" style="font-size:90%;"
+! Entrant
+! Car
+! Engine
+! Hybrid
+! Tyre
+! {{Tooltip|No.|Car number}}
+! Drivers
+! Rounds
+|-
+| rowspan="6" nowrap| {{flagicon|USA}} [[The Heart of Racing|Aston Martin THOR Team]]<ref>{{cite web|url=https://racer.com/2026/08/20/significant-upgrades-tested-for-aston-martin-valkyrie|title=Significant upgrades tested for Aston Martin Valkyrie|website=[[Racer (magazine)|RACER.com]]|last=Kilbey|first=Stephen|date=20 August 2026|access-date=15 October 2026}}</ref>
+| rowspan="6" | [[Aston Martin Valkyrie AMR-LMH|Aston Martin Valkyrie]]
+| rowspan="6" | [[Aston Martin]] [[Cosworth RA|RA]] 6.5 L V12
+| rowspan="6" align="center" | 
+| rowspan="6" align="center" | {{tire|Michelin}}
+| rowspan="3" align="center" | {{tooltip|007|Specific driver pairings are not confirmed yet}}
+| {{flagicon|FRA}} [[Victor Martins]]<ref name="MartinsAMR">{{cite web|url=https://www.autohebdo.fr/actualites/endurance/victor-martins-rejoint-aston-martin-et-pilotera-la-valkyrie-en-2027.html|title=Victor Martins rejoint Aston Martin et pilotera la Valkyrie en 2027|website=AutoHebdo|language=fr|last=Glo|first=Valentin|date=7 December 2026|access-date=7 December 2026}}</ref>
+| TBC
+|-
+| {{flagicon|GBR}} [[Harry Tincknell]]<ref name="2027Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" align="center" | {{tooltip|009|Specific driver pairings are not confirmed yet}}
+| {{flagicon|DNK}} [[Marco Sørensen]]<ref name="2027Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="6" | {{flagicon|JPN}} [[Toyota Racing GmbH|Toyota Racing]]<ref name="2027Entries">{{cite web|url=https://www.dailysportscar.com/2026/12/08/new-look-35-car-field-for-2027-fia-world-endurance-championship.html|title=New Look 35 Car Field For 2027 FIA World Endurance Championship|website=Dailysportscar|last=Goodwin|first=Graham|date=8 December 2026|access-date=8 December 2026}}</ref>
+| rowspan="6" nowrap| [[Toyota GR010 Hybrid|Toyota TR010 Hybrid]]
+| rowspan="6" | [[Toyota]] [[Toyota H8909 engine|H8909]] 3.5 L Turbo V6
+| rowspan="6" align="center" | Hybrid
+| rowspan="6" align="center" | {{tire|Michelin}}
+| rowspan="3" align="center" | 7
+| {{flagicon|FRA}} [[Kévin Estre]]<ref name="EstreToyota">{{cite web|url=https://www.dailysportscar.com/2026/11/20/estre-confirmed-at-toyota-for-2027.html|title=Estre Confirmed At Toyota For 2027|website=Dailysportscar|last=Kilbey|first=Stephen|date=20 November 2026|access-date=20 November 2026}}</ref>
+| TBC
+|-
+| {{flagicon|JPN}} [[Kamui Kobayashi]]<ref name="EstreToyota"/>
+| TBC
+|-
+| {{flagicon|NLD}} [[Nyck de Vries]]<ref name="EstreToyota"/>
+| TBC
+|-
+| rowspan="3" align="center" | 8
+| {{flagicon|CHE}} [[Sébastien Buemi]]<ref name="EstreToyota"/>
+| TBC
+|-
+| {{flagicon|NZL}} [[Brendon Hartley]]<ref name="EstreToyota"/>
+| TBC
+|-
+| {{flagicon|JPN}} [[Ryo Hirakawa]]<ref name="HirakawaToyota">{{cite web|url=https://sportscar365.com/lemans/wec/hirakawa-misses-out-on-f1-drive-will-stay-at-toyota/|title=Hirakawa Misses Out on F1 Drive, Will Stay at Toyota|website=Sportscar365|publisher=John Dagys Media|last=Lickorish|first=Stephen|date=15 October 2026|access-date=15 October 2026}}</ref>
+| TBC
+|-
+| rowspan="6" | {{flagicon|USA}} [[Jota Sport|Cadillac Hertz Team Jota]]<ref name="2027Entries"/>
+| rowspan="6" | [[Cadillac V-Series.R]]
+| rowspan="6" | [[Cadillac]] [[Cadillac LMC55R engine|LMC55R]] 5.5 L V8
+| rowspan="6" align="center" | Hybrid
+| rowspan="6" align="center" | {{tire|Michelin}}
+| rowspan="3" align="center" | 12
+|nowrap| {{flagicon|PRT}} [[António Félix da Costa]]<ref name="TaylorDaCostaCadillac"/>
+| TBC
+|-
+| {{flagicon|FRA}} [[Norman Nato]]<ref name="TaylorDaCostaCadillac">{{cite web|url=https://sportscar365.com/lemans/wec/da-costa-taylor-confirmed-at-cadillac-hertz-team-jota/|title=Taylor, Da Costa Confirmed at Cadillac Hertz Team JOTA|website=Sportscar365|publisher=John Dagys Media|last=Lickorish|first=Stephen|date=15 October 2026|access-date=15 October 2026}}</ref>
+| TBC
+|-
+| {{flagicon|GBR}} [[Will Stevens]]<ref name="TaylorDaCostaCadillac"/>
+| TBC
+|-
+| rowspan="3" align="center" | 38
+| {{flagicon|GBR}} [[Jack Aitken]]<ref name="TaylorDaCostaCadillac"/>
+| TBC
+|-
+| {{flagicon|NZL}} [[Earl Bamber]]<ref name="TaylorDaCostaCadillac"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Ricky Taylor]]<ref name="TaylorDaCostaCadillac"/>
+| TBC
+|-
+| rowspan="6" | {{flagicon|DEU}} [[W Racing Team|BMW M Team WRT]]<ref name="BMW2027">{{cite web|url=https://www.fiawec.com/en/news/bmw-commits-to-fia-wec-hypercar-programme-for-the-long-haul/8425|title=BMW commits to FIA WEC Hypercar programme for the long haul|website=FIA WEC|publisher=[[Automobile Club de l'Ouest]]|last=Atkins|first=Russell|date=31 July 2025|access-date=15 October 2026}}</ref>
+| rowspan="6" | [[BMW M Hybrid V8]]
+| rowspan="6" | [[BMW]] [[BMW P66|P66/3]] 4.0 L Turbo V8
+| rowspan="6" align="center" | Hybrid
+| rowspan="6" align="center" | {{tire|Michelin}}
+| rowspan="3" align="center" | 15
+| {{flagicon|DNK}} [[Kevin Magnussen]]<ref name="BMWWRTLineupsHYP">{{cite web|url=https://www.dailysportscar.com/2026/12/04/harper-moves-up-to-gtp-with-bmw-hypercar-line-ups-unchanged.html|title=Harper Moves Up To GTP With BMW; Hypercar Line-ups Unchanged|website=Dailysportscar|last=O'Connell|first=RJ|date=4 December 2026|access-date=4 December 2026}}</ref>
+| TBC
+|-
+| {{flagicon|CHE}} [[Raffaele Marciello]]<ref name="BMWWRTLineupsHYP"/>
+| TBC
+|-
+| {{flagicon|BEL}} [[Dries Vanthoor]]<ref name="BMWWRTLineupsHYP"/>
+| TBC
+|-
+| rowspan="3" align="center" | 20
+| {{flagicon|NLD}} [[Robin Frijns]]<ref name="BMWWRTLineupsHYP"/>
+| TBC
+|-
+| {{flagicon|DEU}} [[René Rast]]<ref name="BMWWRTLineupsHYP"/>
+| TBC
+|-
+|nowrap| {{flagicon|ZAF}} [[Sheldon van der Linde]]<ref name="BMWWRTLineupsHYP"/>
+| TBC
+|-
+| rowspan="6" | {{flagicon|KOR}} [[Genesis Magma Racing]]<ref name="GenesisUnchanged">{{cite web|url=https://www.motorsportweek.com/2026/10/21/genesis-magma-racing-confirm-unchanged-lineups-for-2027/|title=Genesis Magma Racing confirm unchanged lineups for 2027|website=Motorsport Week|last=Černá|first=Tereza|date=21 October 2026|access-date=21 October 2026}}</ref>
+| rowspan="6" | [[Genesis GMR-001]]
+| rowspan="6" | [[Genesis Motor|Genesis]] [[Genesis G8MR engine|G8MR]] 3.2 L Turbo V8
+| rowspan="6" align="center" | Hybrid
+| rowspan="6" align="center" | {{tire|Michelin}}
+| rowspan="3" align="center" | 17
+| {{flagicon|BRA}} [[Pipo Derani]]<ref name="GenesisUnchanged"/>
+| TBC
+|-
+| {{flagicon|FRA}} [[Mathys Jaubert]]<ref name="GenesisUnchanged"/>
+| TBC
+|-
+| {{flagicon|DEU}} [[André Lotterer]]<ref name="GenesisUnchanged"/>
+| TBC
+|-
+| rowspan="3" align="center" | 19
+| {{flagicon|FRA}} [[Paul-Loup Chatin]]<ref name="GenesisUnchanged"/>
+| TBC
+|-
+| {{flagicon|FRA}} [[Mathieu Jaminet]]<ref name="GenesisUnchanged"/>
+| TBC
+|-
+| {{flagicon|ESP}} [[Daniel Juncadella]]<ref name="JuncadellaGenesis">{{cite web|url=https://www.marca.com/motor/mundial-resistencia/2026/10/17/juncadella-pone-limites-imposible-optimista-sonar-podio.html|title=Juncadella renueva con Genesis y sueña en grande: "Es imposible no ser optimista y no pensar en el podio"|website=[[Marca (newspaper)|Marca]]|language=es|last=Naranjo|first=Enrique|date=17 October 2026|access-date=19 October 2026}}</ref>
+| TBC
+|-
+| rowspan="6" | {{flagicon|ITA}} [[AF Corse|Ferrari AF Corse]]<ref name="FerrariHypercar2029">{{cite web|url=https://www.motorsport.com/wec/news/ferrari-extends-wec-contract-to-move-in-line-with-hypercar-cycle/10775930/|title=Ferrari commits to WEC Hypercar class until end of 2029 season|website=[[Motorsport.com]]|publisher=[[Motorsport Network]]|last=Watkins|first=Gary|date=13 November 2025|access-date=15 October 2026}}</ref>
+| rowspan="9" | [[Ferrari 499P|Ferrari 499 P2]]<ref name="499P2">{{cite web|url=https://sportscar365.com/lemans/wec/ferrari-reveals-499-p2-name-for-updated-hypercar/|title=Ferrari Reveals 499 P2 Name for Updated Hypercar|website=Sportscar365|publisher=John Dagys Media|last=Lickorish|first=Stephen|date=4 December 2026|access-date=4 December 2026}}</ref>
+| rowspan="9" nowrap| [[Ferrari]] [[Ferrari F163 engine|F163CG]] 3.0 L Turbo V6
+| rowspan="9" align="center" | Hybrid
+| rowspan="9" align="center" | {{tire|Michelin}}
+| rowspan="3" align="center" | 50
+| {{flagicon|DNK}} [[Nicklas Nielsen]]<ref name="NielsenYeFerrari">{{cite web|url=https://www.dailysportscar.com/2026/09/17/nielsen-signs-multi-year-ferrari-extension.html|title=Nielsen & Ye Sign Multi-Year Ferrari Extensions|website=Dailysportscar|last=Wane|first=Ewan|date=17 September 2026|access-date=15 October 2026}}</ref>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" align="center" | 51
+| {{flagicon|ITA}} [[Antonio Giovinazzi]]<ref name="2027Entries"/>
+| TBC
+|-
+|nowrap| {{flagicon|ITA}} [[Alessandro Pier Guidi]]<ref name="PierGuidiFerrari">{{cite web|url=https://www.ferrari.com/en-EN/hypercar/articles/pier-guidi-renewal-2027|title=Ferrari and Alessandro Pier Guidi to continue together|website=Ferrari|date=19 November 2026|access-date=19 November 2026}}</ref>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|ITA}} [[AF Corse]]<ref name="2027Entries"/>
+| rowspan="3" align="center" | 83
+| {{flagicon|GBR}} [[Phil Hanson (racing driver)|Phil Hanson]]<ref name="HansonFerrari">{{cite web|url=https://www.autohebdo.fr/actualites/endurance/ferrari-annonce-la-prolongation-de-phil-hanson.html|title=Ferrari annonce la prolongation de Phil Hanson|website=AutoHebdo|language=fr|last=Glo|first=Valentin|date=4 September 2026|access-date=15 October 2026}}</ref>
+| TBC
+|-
+| {{flagicon|CHN}} [[Yifei Ye]]<ref name="NielsenYeFerrari"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="6" | {{flagicon|GBR}} [[United Autosports|McLaren United AS]]<ref name="McLarenHypercar">{{cite web|url=https://www.fiawec.com/en/news/mclaren-confirms-fia-wec-hypercar-entry-in-2027/8250|title=McLaren confirms FIA WEC Hypercar entry in 2027|website=FIA WEC|publisher=[[Automobile Club de l'Ouest]]|last=Atkins|first=Russell|date=10 April 2025|access-date=15 October 2026}}</ref><ref name="2027Entries"/>
+| rowspan="6" | [[McLaren MCL-HY]]<ref name="McLarenUnveiled">{{cite web|url=https://www.autosport.com/wec/news/mclarens-wec-lmdh-prototype-breaks-cover-ahead-of-first-test/10818161/|title=McLaren's WEC LMDh prototype breaks cover ahead of first test|website=[[Autosport]]|publisher=[[Motorsport Network]]|date=4 May 2026|access-date=15 October 2026}}</ref>
+| rowspan="6" | [[McLaren Automotive|McLaren]] 2.9 L Turbo V6
+| rowspan="6" align="center" | Hybrid
+| rowspan="6" align="center" | {{tire|Michelin}}
+| rowspan="3" align="center" | 59
+| {{flagicon|DNK}} [[Malthe Jakobsen]]<ref name="JakobsenMcLaren">{{cite web|url=https://www.dailysportscar.com/2026/11/09/jakobsen-completes-mclaren-hypercar-roster.html|title=Jakobsen Completes McLaren Hypercar Roster|website=Dailysportscar|last=Kilbey|first=Stephen|date=9 November 2026|access-date=9 November 2026}}</ref>
+| TBC
+|-
+| {{flagicon|DNK}} [[Mikkel Jensen (racing driver)|Mikkel Jensen]]<ref name="JensenMcLaren">{{cite web|url=https://www.mclaren.com/racing/endurance/2026/mikkel-jensen-as-first-wec-driver/|title=McLaren Racing announces Mikkel Jensen as first WEC driver|website=[[McLaren]]|date=13 January 2026|access-date=15 October 2026}}</ref>
+| TBC
+|-
+| {{flagicon|CHE}} [[Grégoire Saucy]]<ref name="SaucyMcLaren">{{cite web|url=https://sportscar365.com/lemans/wec/elms-champion-saucy-secures-mclaren-hypercar-seat/|title=ELMS Champion Saucy Secures McLaren Hypercar Seat|website=Sportscar365|publisher=John Dagys Media|last=Lickorish|first=Stephen|date=4 November 2026|access-date=4 November 2026}}</ref>
+| TBC
+|-
+| rowspan="3" align="center" | 95
+| {{flagicon|ITA}} [[Leonardo Fornaroli]]<ref name="FornaroliMcLaren">{{cite web|url=https://www.dailysportscar.com/2026/10/19/fornaroli-joins-mclaren-hypercar-line-up.html|title=Fornaroli Joins McLaren Hypercar Line-Up|website=Dailysportscar|last=Wane|first=Ewan|date=19 October 2026|access-date=19 October 2026}}</ref>
+| TBC
+|-
+| {{flagicon|GBR}} [[Alex Lynn]]<ref name="LynnMcLaren">{{cite web|url=https://www.endurance-info.com/auto/article/121726-alex-lynn-confirme-chez-mclaren|title=Alex Lynn confirmé chez McLaren|website=Endurance-Info|language=fr|date=15 October 2026|access-date=15 October 2026}}</ref>
+| TBC
+|-
+| {{flagicon|BEL}} [[Laurens Vanthoor]]<ref name="VanthoorMcLaren">{{cite web|url=https://www.dailysportscar.com/2026/05/08/mclaren-signs-vanthoor-for-hypercar-programme.html|title=McLaren Signs Vanthoor For Hypercar Programme|website=Dailysportscar|last=Kilbey|first=Stephen|date=8 May 2026|access-date=15 October 2026}}</ref>
+| TBC
+|-
+| rowspan="6" | {{flagicon|USA}} [[Ford Racing]]<ref name="FordHypercar">{{cite web|url=https://www.dailysportscar.com/2025/01/31/ford-confirms-hypercar-programme-for-2027.html|title=Ford Confirms Hypercar Programme For 2027|website=Dailysportscar|last=Kilbey|first=Stephen|date=31 January 2025|access-date=15 October 2026}}</ref>
+| rowspan="6" | [[Ford GT41]]<ref name="FordGT41">{{cite web|url=https://www.dailysportscar.com/2026/11/26/fords-new-hypercar-officially-christened-gt41.html|title=Ford's New Hypercar Officially Christened GT41|website=Dailysportscar|last=O'Connell|first=RJ|date=26 November 2026|access-date=26 November 2026}}</ref>
+| rowspan="6" | [[Ford Motor Company|Ford]] [[Ford Modular engine#Coyote|Coyote]] 5.4 L V8
+| rowspan="6" align="center" | Hybrid
+| rowspan="6" align="center" | {{tire|Michelin}}
+| rowspan="3" align="center" | {{tooltip|66|Specific driver pairings are not confirmed yet}}
+| {{flagicon|GBR}} [[Tom Blomqvist]]<ref name="FordLineupComplete">{{cite web|url=https://racer.com/2026/06/11/campbell-blomqvist-yelloly-round-out-ford-s-hypercar-line-up|title=Campbell, Blomqvist, Yelloly round out Ford's Hypercar line-up|website=[[Racer (magazine)|RACER.com]]|last=Kilbey|first=Stephen|date=11 June 2026|access-date=15 October 2026}}</ref>
+| TBC
+|-
+| {{flagicon|AUS}} [[Matt Campbell (racing driver)|Matt Campbell]]<ref name="FordLineupComplete"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Logan Sargeant]]<ref name="FirstFordDrivers">{{cite web|url=https://sportscar365.com/lemans/wec/ford-confirms-sargeant-rockenfeller-priaulx-for-hypercar/|title=Sargeant, Rockenfeller, Priaulx Confirmed in Ford Hypercar|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=15 January 2026|access-date=15 October 2026}}</ref>
+| TBC
+|-
+| rowspan="3" align="center" | {{tooltip|67|Specific driver pairings are not confirmed yet}}
+| {{flagicon|GBR}} [[Sebastian Priaulx]]<ref name="FirstFordDrivers"/>
+| TBC
+|-
+| {{flagicon|DEU}} [[Mike Rockenfeller]]<ref name="FirstFordDrivers"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Nick Yelloly]]<ref name="FordLineupComplete"/>
+| TBC
+|}
+
+{{Collapsible list
+| expand = 
+| title = Hypercar team changes
+| bullets = on
+| The [[Signatech|Alpine Endurance Team]] exited WEC following a change in the [[Renault Group]]'s motorsport strategy, which also claimed [[Automobile Dacia|Dacia]]'s [[World Rally-Raid Championship|W2RC]] programme.<ref>{{cite web|url=https://www.dailysportscar.com/2026/02/12/alpine-confirms-hypercar-withdrawal.html|title=Alpine Confirms Hypercar Withdrawal After 2026 Season|website=Dailysportscar|last=Kilbey|first=Stephen|date=12 February 2026|access-date=30 November 2026}}</ref> [[Automobiles Alpine|Alpine]] and Signatech first entered WEC in 2015, and had spent five of the last six seasons in the Hypercar class.<ref>{{cite web|url=https://lesalpinistes.com/en/alpine-endurance-team-history-signatech-2013-2026/|title=Alpine Endurance Team: the complete story, 2013-2026|website=Les Alpinistes|last=de Gébert|first=François-Xavier|date=10 November 2026|access-date=30 November 2026}}</ref> Signatech's attempts to rebadge the [[Alpine A424]] under Chinese giant [[Geely]], and later to field a privateer [[Genesis GMR-001]], were unsuccessful for 2027.<ref>{{cite web|url=https://endurance24.fr/alpine-geely-le-projet-de-reprise-du-programme-hypercar-au-point-mort/|title=Alpine-Geely : Le projet de reprise du programme Hypercar au point mort ?|website=Endurance24|language=fr|last=Defet|first=Florian|date=8 September 2026|access-date=30 November 2026}}</ref><ref>{{cite web|url=https://www.thestint.com/geely-will-not-take-over-alpines-hypercar-programme/|title=Geely will not take over Alpine's Hypercar programme|website=The Stint|last=Villemant|first=Thibaut|date=12 October 2026|access-date=30 November 2026}}</ref><ref>{{cite web|url=https://racer.com/2026/12/04/signatech-chasing-deal-to-field-third-genesis-hypercar|title=UPDATE: Signatech Genesis Hypercar hopes shift to 2028|website=[[Racer (magazine)|RACER.com]]|last=Kilbey|first=Stephen|date=4 December 2026|access-date=5 December 2026}}</ref> The team then returned to LMP2.<ref name="SignatechLMP2">{{cite web|url=https://www.endurance-info.com/auto/article/122266-signatech-revient-en-lmp2-avec-lhypercar-en-ligne-de-mire|title=Signatech revient en LMP2, avec l'Hypercar en ligne de mire|website=Endurance-Info|language=fr|date=4 December 2026|access-date=4 December 2026}}</ref>
+
+| [[Peugeot Sport|Peugeot TotalEnergies]] abruptly withdrew from the series in November 2026 amid financial difficulties for parent company [[Stellantis]], which paused all factory motorsport efforts.<ref>{{cite web|last=Kilbey|first=Stephen|last2=Wilde|first2=Dominik|date=23 November 2026|title=Stellantis confirms closure of WEC, Formula E programs|url=https://racer.com/2026/11/23/stellantis-confirms-closure-of-wec-formula-e-programs|access-date=23 November 2026|website=[[Racer (magazine)|RACER]]}}</ref> The closure also affected the [[Citroën Racing|Citroën]] and [[Opel GSE Formula E Team|Opel]] Formula E teams.<ref>{{cite web|url=https://www.speedweek.com/en/a/formula-e/opel-and-citroen-to-leave-formula-e-in-2027|title=Opel and Citroën are leaving Formula E after the 2026/2027 season|website=Speedweek|last=Plümer|first=Jonas|date=23 November 2026|access-date=30 November 2026}}</ref> Peugeot had initially developed and tested a new version of the [[Peugeot 9X8]] for the season.<ref>{{cite web|url=https://www.motorsport.com/wec/news/peugeot-to-upgrade-9x8-hypercar-for-2027-wec/10831246/|title=Peugeot to upgrade 9X8 Hypercar for 2027 WEC|website=[[Motorsport.com]]|publisher=[[Motorsport Network]]|last=Watkins|first=Gary|date=18 June 2026|access-date=15 October 2026}}</ref><ref>{{cite web|url=https://www.endurance-info.com/auto/article/120932-peugeot-fait-rouler-sa-9x8-2027-au-paul-ricard-photos|title=Peugeot fait rouler sa 9X8 2027 au Paul Ricard (photos)|website=Endurance-Info|language=fr|date=28 July 2026|access-date=19 November 2026}}</ref>
+
+| [[Ferrari]] upgraded its [[Ferrari 499P]] and renamed it ''Ferrari 499 P2''.<ref>{{cite web|url=https://www.speedweek.com/en/a/wec/ferrari-wec-hypercar-2027-499p-update|title=Ferrari's 2027 WEC Hypercar: Many small improvements|website=Speedweek|last=Müller|first=Oliver|date=30 November 2026|access-date=30 November 2026}}</ref><ref name="499P2"/>
+
+| [[McLaren]] joined Hypercar with a pair of [[McLaren MCL-HY]] LMDh cars, built by [[Dallara]] and run by [[United Autosports]].<ref name="McLarenHypercar"/><ref name="McLarenUnveiled"/> It was McLaren's first sports prototype since the [[McLaren F1 GTR]] that won the [[1995 24 Hours of Le Mans]].<ref>{{cite web|url=https://www.autoweek.com/racing/more-racing/g71204917/mclaren-will-return-to-le-mans/|title=McLaren Will Return to Le Mans with the Mighty MCL-HY|website=[[Autoweek]]|last=Vaughn|first=Mark|date=5 May 2026|access-date=30 November 2026}}</ref>
+
+| [[Ford Racing]] returned to top-class endurance racing with the [[Ford GT41]], an [[Oreca]]-based LMDh ran in-house with help from Venture Engineering.<ref name="FordHypercar"/><ref name="FordGT41"/> The car, standing at {{convert|41|in|m|2|abbr=on}} tall, mirrored the nomenclature of the [[Ford GT40]] that took four consecutive overall wins at Le Mans from {{24hLM|1966}} to {{24hLM|1969}}.<ref>{{cite web|url=https://www.thestint.com/ford-gt41-what-you-need-to-know-about-the-new-american-hypercar/|title=Ford GT41: What you need to know about the new American Hypercar|website=The Stint|last=Villemant|first=Thibaut|date=26 November 2026|access-date=30 November 2026}}</ref>
+}}
+
+{{Collapsible list
+| expand = 
+| title = Hypercar driver changes
+| bullets = on
+| [[Nick Cassidy]], [[Paul di Resta]], [[Loïc Duval]] and [[Alex Quinn]] all had ongoing contracts with [[Peugeot Sport|Peugeot]] at the time of its withdrawal, as did [[Robert Shwartzman]] and [[Jean-Éric Vergne]].<ref name="PeugeotChanges">{{cite web|url=https://sportscar365.com/lemans/wec/peugeot-set-for-further-driver-lineup-changes-in-2027/|title=Peugeot Set for Further Driver Lineup Changes in 2027|website=Sportscar365|publisher=John Dagys Media|last=Klein|first=Jamie|date=10 July 2026|access-date=19 November 2026}}</ref><ref name="DuvalPeugeot">{{cite web|url=https://www.endurance-info.com/auto/article/121991-loic-duval-prolonge-son-bail-avec-peugeot-totalenergies-en-2027|title=Loïc Duval extends his contract with Peugeot TotalEnergies until 2027|website=Endurance-Info|language=fr|date=12 November 2026|access-date=12 November 2026}}</ref><ref name="QuinnPeugeot">{{cite web|url=https://www.dailysportscar.com/2026/10/08/quinn-confirmed-as-peugeot-factory-hypercar-driver.html|title=Quinn Confirmed As Peugeot Factory Hypercar Driver|website=Dailysportscar|last=Goodwin|first=Graham|date=8 October 2026|access-date=15 October 2026}}</ref><ref name="ShwartzmanPeugeot">{{cite web|url=https://www.thestint.com/peugeot-robert-shwartzman-a-marriage-of-convenience/|title=Peugeot – Robert Shwartzman: A Marriage of Convenience?|website=The Stint|last=Villemant|first=Thibaut|date=8 September 2026|access-date=15 October 2026}}</ref>
+
+{{multiple image
+| total_width = 300
+| image1      = Kevin Estre (portrait, 2024).jpg
+| image2      = Laurens Vanthoor (portrait, 2024).jpg
+| footer      = 2024 champions [[Kévin Estre]] and [[Laurens Vanthoor]] returned to the series with [[Toyota Racing GmbH|Toyota]] and [[McLaren]], respectively.
+}}
+
+| [[Aston Martin]] signed [[Victor Martins]], the {{WEC|2026}} rookie of the year, from [[Signatech|Alpine]].<ref name="MartinsAMR"/>
+
+| Two-time world champion [[Mike Conway]], who won the 24 Hours of Le Mans in {{24hLM|2026}}, retired from motorsport after 13 years with [[Toyota Racing GmbH|Toyota]].<ref>{{cite web|url=https://www.dailysportscar.com/2026/10/06/mike-conway-announces-retirement.html|title=Mike Conway Announces Retirement|website=Dailysportscar|last=Kilbey|first=Stephen|date=6 October 2026|access-date=1 December 2026}}</ref> He was replaced by [[Porsche in motorsport|Porsche]] star [[Kévin Estre]], a world champion in {{WEC|2024}}, with LMP2 and LMGT3 junior [[Esteban Masson]] confirmed as reserve driver.<ref name="EstreToyota"/>
+
+| [[Cadillac]] lost [[Alex Lynn]] to McLaren, and elected not to renew [[Sébastien Bourdais]]' contract.<ref name="LynnMcLaren"/><ref>{{cite web|url=https://www.autohebdo.fr/actualites/endurance/sebastien-bourdais-confirme-son-depart-de-cadillac-mais-ne-prefere-pas-entendre-parler-de-la-retraite.html|title=Sébastien Bourdais confirme son départ de Cadillac mais ne veut pas entendre parler de la retraite|website=AutoHebdo|language=fr|last=Glo|first=Valentin|url-access=subscription|date=4 September 2026|access-date=1 December 2026}}</ref> [[Ricky Taylor]] joined from [[Wayne Taylor Racing]]'s IMSA roster, while Alpine's [[António Félix da Costa]] reunited with [[Jota Sport|Jota]] after three seasons away.<ref name="TaylorDaCostaCadillac"/>
+
+| [[Robert Kubica]], who won the [[2025 24 Hours of Le Mans]] in the No.&nbsp;83 Ferrari, departed [[AF Corse]] after three seasons.<ref>{{cite web|url=https://www.motorsport.com/wec/news/robert-kubica-announces-exit-from-af-corses-privateer-hypercar-in-wec/10873173/|title=Robert Kubica announces exit from AF Corse's privateer Hypercar in WEC|website=[[Motorsport.com]]|publisher=[[Motorsport Network]]|last=Thukral|first=Rachit|date=8 November 2026|access-date=1 December 2026}}</ref>
+
+| [[McLaren]] recruited [[Malthe Jakobsen]] and [[Mikkel Jensen (racing driver)|Mikkel Jensen]] from Peugeot, [[Alex Lynn]] from Cadillac, and 2024 World Drivers' Champion [[Laurens Vanthoor]] from Porsche for its debut campaign.<ref name="JakobsenMcLaren"/><ref name="JensenMcLaren"/><ref name="LynnMcLaren"/><ref name="VanthoorMcLaren"/> Formula 2 champion [[Leonardo Fornaroli]] and ELMS champion [[Grégoire Saucy]] graduated from McLaren's [[McLaren Driver Development Programme|driver development programme]] to complete the lineup.<ref name="FornaroliMcLaren"/><ref name="SaucyMcLaren"/>
+
+| [[Ford Racing|Ford]] promoted [[Sebastian Priaulx]], 2010 Le Mans winner [[Mike Rockenfeller]] and former Formula One driver [[Logan Sargeant]] from its GT3 ranks to Hypercar.<ref name="FirstFordDrivers"/> It later hired IMSA GTP drivers [[Tom Blomqvist]] and [[Nick Yelloly]] from [[Acura]], and [[Matt Campbell (racing driver)|Matt Campbell]] from Porsche.<ref name="FordLineupComplete"/> Former [[ByKolles Racing|ByKolles]] racer [[Tom Dillmann]] was named reserve driver.<ref name="DillmannFord">{{cite web|url=https://sportscar365.com/lemans/wec/dillmann-named-ford-hypercar-reserve-driver/|title=Dillmann Named Ford Hypercar Reserve Driver|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=16 November 2026|access-date=1 December 2026}}</ref>
+}}
+
+=== LMGT3 ===
+
+{|class="wikitable" style="font-size:90%;"
+! Entrant
+! Car
+! Engine
+! Tyre
+! {{Tooltip|No.|Number}}
+! Drivers
+! Rounds
+|-
+| rowspan="3" nowrap| {{flagicon|GBR}} [[TF Sport|TF Sport DK Engineering]]<ref name="TFSportCorvette">{{cite web|url=https://sportscar365.com/lemans/wec/mcdonald-cottingham-join-eastwood-edgar-at-tf/|title=McDonald, Cottingham Join Eastwood, Edgar at TF Sport|website=Sportscar365|publisher=John Dagys Media|last=Lickorish|first=Stephen|date=30 November 2026|access-date=2 December 2026}}</ref>
+| rowspan="6" | [[Corvette Z06 GT3.R Evo]]<ref name="EvoCorvette">{{cite web|url=https://sportscar365.com/lemans/wec/tf-expects-to-test-corvette-z06-gt3-r-evo-in-december/|title=TF Expects to Test Corvette Z06 GT3.R Evo in December|website=Sportscar365|publisher=John Dagys Media|last=Lickorish|first=Stephen|date=27 October 2026|access-date=5 December 2026}}</ref>
+| rowspan="6" | [[Chevrolet Corvette|Corvette]] [[Chevrolet Gemini small-block engine#LT6|LT6.R]] 5.5 L V8
+| rowspan="6" align="center" | {{tire|Goodyear}}
+| rowspan="3" align="center" | 4
+| {{flagicon|GBR}} [[James Cottingham]]<ref name="TFSportCorvette"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Jonny Edgar]]<ref name="TFSportCorvette"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|GBR}} [[TF Sport]]<ref name="TFSportCorvette"/>
+| rowspan="3" align="center" | 11
+| {{flagicon|IRL}} [[Charlie Eastwood]]<ref name="TFSportCorvette"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Blake McDonald]]<ref name="TFSportCorvette"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="6" | {{flagicon|ITA}} [[AF Corse|Vista AF Corse]]<ref name="2027Entries"/>
+| rowspan="6" | [[Ferrari 296#296 GT3 Evo|Ferrari 296 GT3 Evo]]
+| rowspan="6" | [[Ferrari]] [[Ferrari F163 engine|F163CE]] 3.0 L Turbo V6
+| rowspan="6" align="center" | {{tire|Goodyear}}
+| rowspan="3" align="center" | 21
+| {{flagicon|FRA}} [[François Hériau]]<ref name="2027Entries"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Simon Mann (racing driver)|Simon Mann]]<ref name="2027Entries"/>
+| TBC
+|-
+| {{flagicon|ITA}} [[Alessio Rovera]]<ref name="2027Entries"/>
+| TBC
+|-
+| rowspan="3" align="center" | 54
+|nowrap| {{flagicon|MCO}} [[Francesco Castellacci]]<ref name="2027Entries"/>
+| TBC
+|-
+| {{flagicon|CHE}} [[Thomas Flohr]]<ref name="2027Entries"/>
+| TBC
+|-
+| {{flagicon|ITA}} [[Davide Rigon]]<ref name="2027Entries"/>
+| TBC
+|-
+| rowspan="6" | {{flagicon|USA}} [[The Heart of Racing|Heart of Racing Team]]<ref name="2027Entries"/>
+| rowspan="6" nowrap| [[Aston Martin Vantage (2018)#GT3|Aston Martin Vantage AMR GT3 Evo]]
+| rowspan="6" nowrap| [[Aston Martin]] [[Mercedes-Benz M176/M177/M178 engine|M177]] 4.0 L Turbo V8
+| rowspan="6" align="center" | {{tire|Goodyear}}
+| rowspan="3" align="center" | 23
+| {{flagicon|USA}} [[Gray Newell]]<ref name="2027Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" align="center" | 27
+| {{flagicon|GBR}} [[Ian James (racing driver)|Ian James]]<ref name="2027Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="6" | {{flagicon|GBR}} [[Garage 59]]<ref name="2027Entries"/>
+| rowspan="6" | [[McLaren 720S#720S GT3 Evo|McLaren 720S GT3 Evo]]
+| rowspan="6" | [[McLaren Automotive|McLaren]] [[McLaren M840T engine|M840T]] 4.0 L Turbo V8
+| rowspan="6" align="center" | {{tire|Goodyear}}
+| rowspan="3" align="center" | 58
+| {{flagicon|GBR}} [[Tom Fleming (racing driver)|Tom Fleming]]<ref name="2027Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" align="center" | 74
+| {{flagicon|DEU}} [[Dennis Marschall]]<ref name="2027Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" nowrap| {{flagicon|QAT}} [[Qatar Motor and Motorcycle Federation|Team Qatar]] by [[Iron Lynx]]<ref name="IronLynxMercs">{{cite web|url=https://sportscar365.com/lemans/wec/al-khelaifi-boguslavskiy-join-iron-lynx-mercedes-amg-ranks/|title=Al-Khelaifi, Boguslavskiy Join Iron Lynx Mercedes-AMG Ranks|website=Sportscar365|publisher=John Dagys Media|last=Lickorish|first=Stephen|date=6 December 2026|access-date=6 December 2026}}</ref>
+| rowspan="6" | [[Mercedes-AMG GT3 Evo]]
+| rowspan="6" | [[Mercedes-AMG]] [[Mercedes-Benz M156 engine#M159|M159]] 6.2 L V8
+| rowspan="6" align="center" | {{tire|Goodyear}}
+| rowspan="3" align="center" | 62
+| {{flagicon|QAT}} [[Abdulla Al-Khelaifi]]<ref name="IronLynxMercs"/>
+| TBC
+|-
+| {{flagicon|RUS}} [[Timur Boguslavskiy]]<ref name="IronLynxMercs"/>
+| TBC
+|-
+| {{flagicon|BEL}} [[Maxime Martin]]<ref name="IronLynxMercs"/>
+| TBC
+|-
+| rowspan="3" | {{flagicon|ITA}} [[Iron Lynx]]<ref name="IronLynxMercs"/>
+| rowspan="3" align="center" | 79
+| {{flagicon|ITA}} [[Matteo Cressoni]]<ref name="IronLynxMercs"/>
+| TBC
+|-
+| {{flagicon|NLD}} [[Lin Hodenius]]<ref name="IronLynxMercs"/>
+| TBC
+|-
+| {{flagicon|ITA}} Johannes Zelger<ref name="IronLynxMercs"/>
+| TBC
+|-
+| rowspan="6" | {{flagicon|BEL}} [[W Racing Team|Team WRT]]<ref name="BMWLMGT3Pros">{{cite web|url=https://sportscar365.com/lemans/wec/bmw-drivers-hesse-klingmann-to-make-lmgt3-debuts/|title=BMW Drivers Hesse, Klingmann to Make LMGT3 Debuts|website=Sportscar365|publisher=John Dagys Media|last=Lickorish|first=Stephen|date=4 December 2026|access-date=4 December 2026}}</ref>
+| rowspan="6" | [[BMW M4 GT3 Evo]]
+| rowspan="6" | [[BMW]] [[BMW B58#S58|P58]] 3.0 L Turbo I6
+| rowspan="6" align="center" | {{tire|Goodyear}}
+| rowspan="3" align="center" | 69
+| {{flagicon|DEU}} [[Max Hesse]]<ref name="BMWLMGT3Pros"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Anthony McIntosh]]<ref name="BMWWRT#69">{{cite web|url=https://www.endurance-info.com/auto/article/122291-team-wrt-confirme-lequipage-de-sa-bmw-m4-lmgt3-evo-ndeg69-pour-2027|title=Team WRT confirme l'équipage de sa BMW M4 LMGT3 EVO n°69 pour 2027|website=Endurance-Info|language=fr|date=5 December 2026|access-date=5 December 2026}}</ref>
+| TBC
+|-
+| {{flagicon|CAN}} [[Parker Thompson]]<ref name="BMWWRT#69"/>
+| TBC
+|-
+| rowspan="3" align="center" | 84
+| {{flagicon|DEU}} [[Jens Klingmann]]<ref name="BMWLMGT3Pros"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="6" | {{flagicon|DEU}} [[Proton Competition]]<ref name="2027Entries"/>
+| rowspan="6" | [[Ford Mustang GT3 Evo]]
+| rowspan="6" | [[Ford Motor Company|Ford]] [[Ford Modular engine#5.0 L Coyote|Coyote]] 5.4 L V8
+| rowspan="6" align="center" | {{tire|Goodyear}}
+| rowspan="3" align="center" | 77
+| {{flagicon|GBR}} [[Ben Tuck]]<ref name="2027Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" align="center" | 88
+| {{flagicon|ITA}} [[Giammarco Levorato]]<ref name="2027Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="6" | {{flagicon|FRA}} [[Auto Sport Promotion|Akkodis ASP Team]]<ref name="AkkodisASPToyota">{{cite web|url=https://sportscar365.com/lemans/wec/akkodis-asp-still-working-to-continue-with-new-gr-gt3/|title=Akkodis ASP Still "Working" to Continue With New GR GT3|website=Sportscar365|publisher=John Dagys Media|last=Lickorish|first=Stephen|date=12 November 2026|access-date=2 December 2026}}</ref><ref name="ToyotaGRFactory">{{cite web|url=https://sportscar365.com/lemans/wec/gr-gt3-wont-race-outside-factory-backed-teams-until-2028/|title=GR GT3 Limited to Factory-Backed Teams For 2027|website=Sportscar365|publisher=John Dagys Media|last=Klein|first=Jamie|date=August 26, 2026|access-date=August 26, 2026}}</ref>
+| rowspan="6" | [[Toyota GR GT#Motorsport|GR GT3]]<ref name="ToyotaGRGT3">{{cite web|url=https://www.imsa.com/news/2025/december/04/toyota-gazoo-racing-reveals-new-gr-gt-and-gr-gt3|title=Toyota Gazoo Racing Reveals New GR GT and GR GT3|website=IMSA|publisher=[[International Motor Sports Association]]|date=4 December 2025|access-date=2 December 2026}}</ref>
+| rowspan="6" | [[Toyota Gazoo Racing|GR]] [[Toyota G40E engine|G40E]] 4.0 L Turbo V8
+| rowspan="6" align="center" | {{tire|Goodyear}}
+| rowspan="3" align="center" | 78
+| {{flagicon|BEL}} [[Tom Van Rompuy]]<ref name="2027Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" align="center" | 87
+| {{flagicon|CHN}} [[Yuan Bo]]<ref name="2027Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|DEU}} [[Manthey Racing|Manthey]]<ref name="2027Entries"/>
+| rowspan="6" | [[Porsche 911 GT3 R (992.2)]]
+| rowspan="6" | [[Porsche]] [[Porsche flat-six engine|M97/80]] 4.2 L Flat-6
+| rowspan="6" align="center" | {{tire|Goodyear}}
+| rowspan="3" align="center" | 91
+| {{flagicon|AUT}} [[Klaus Bachler]]<ref name="2027Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|DEU}} [[Manthey Racing|Manthey The Bend]]<ref name="2027Entries"/>
+| rowspan="3" align="center" | 92
+| {{flagicon|AUT}} [[Richard Lietz]]<ref name="2027Entries"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|}
+
+{{Collapsible list
+| expand = 
+| title = LMGT3 team changes
+| bullets = on
+| The [[Qatar Motor and Motorcycle Federation]] (QMMF), which co-organises the [[Qatar 1812 km]], entered a car for the first time, rebranding one of [[Iron Lynx]]'s Mercedes.<ref name="IronLynxMercs"/>
+
+| [[Toyota]] retired the [[Lexus RC#GT3|Lexus RC F GT3]] after ten seasons — three in WEC —, and entered the new [[Toyota GR GT#Motorsport|GR GT3]].<ref name="ToyotaGRGT3"/><ref name="AkkodisASPToyota"/>
+}}
+
+== See also ==
+
+* [[2027 IMSA SportsCar Championship]]
+* [[2027 European Le Mans Series]]
+* [[2027 Legends of Le Mans Series]]
+* [[2026–27 Asian Le Mans Series]]
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|http://www.fiawec.com}}
+
+{{Automobile Club de l'Ouest}}
+{{FIA World Endurance Championship}}
+{{World championships in 2027}}
+
+[[Category:FIA World Endurance Championship seasons]]
+[[Category:2027 FIA World Endurance Championship season]]
+[[Category:2027 in motorsport|FIA World Endurance Championship]]
+[[Category:Scheduled motorsport seasons|FIA World Endurance Championship]]

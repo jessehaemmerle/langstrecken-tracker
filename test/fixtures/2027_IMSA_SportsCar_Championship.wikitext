@@ -1,0 +1,1088 @@
+{{Short description|Motor racing championship}}
+{{Use mdy dates|date=May 2026}}
+{{Use American English|date=November 2026}}
+{{Motorsport season
+| series = IMSA SportsCar Championship
+| year = 2027
+|footer = <small>Support series:</small><br>[[2027 Michelin Pilot Challenge|Michelin Pilot Challenge]]<br>[[2027 IMSA VP Racing SportsCar Challenge|VP Racing SportsCar Challenge]]<br>[[2027 IMSA Ford Mustang Challenge|Ford Mustang Challenge]]<br>[[2027 Porsche Carrera Cup North America|Porsche Carrera Cup NA]]<br>[[2027 Mazda MX-5 Cup|Mazda MX-5 Cup]]
+}}
+
+The '''2027 IMSA SportsCar Championship''' (known for sponsorship reasons as the '''2027 IMSA WeatherTech SportsCar Championship''') will be a motor racing championship, which is the 57th racing season sanctioned by the [[International Motor Sports Association]] and traces its lineage back to the [[1971 IMSA GT Championship]]. It is also the fourteenth season of the IMSA SportsCar Championship since the merger between the [[American Le Mans Series]] and the [[Rolex Sports Car Series]] in 2014, and the twelfth under the sponsorship of [[WeatherTech]].
+
+==Classes==
+* Grand Touring Prototype (GTP) ([[LMDh]] and [[Le Mans Hypercar|LMH]])
+* [[Le Mans Prototype#LMP2|Le Mans Prototype 2]] (LMP2)
+* [[Group GT3|GT Daytona Pro]] (GTD Pro)
+* [[Group GT3|GT Daytona]] (GTD)
+
+==Schedule==
+
+The provisional schedule was released on March 19, 2026, and features 11 rounds.<ref name="Calendar27">{{Cite web|title=IMSA Announces 2027 Calendar|url=https://www.imsa.com/news/2026/03/19/2027-schedules-revealed-for-imsa-weathertech-sportscar-championship-imsa-michelin-pilot-challenge/|date=March 19, 2026|website=[[IMSA]]|access-date=March 19, 2026}}</ref><ref>{{Cite web |last=Lawrence |first=David A. |date=2026-03-19 |title=IMSA Announces 2027 WeatherTech Sportscar Championship Schedule |url=https://www.gt-report.com/2026/03/19/imsa-announces-2027-schedule/ |access-date=2026-05-14 |website=GT REPORT |language=en-GB}}</ref> The only notable change to the calendar is that the Rolex 24 at Daytona will be held one week later compared to [[2026 IMSA SportsCar Championship|last year]].<ref>{{Cite web |last=Kilbey |first=Stephen |date=2026-03-19 |title=2027 IMSA Calendar Released, Daytona Dates Pushed Back |url=https://www.dailysportscar.com/2026/03/19/embargo-1630-uk-2027-imsa-calendar-released-daytona-dates-pushed-back.html |access-date=2026-05-14 |website=Dailysportscar |language=en-GB}}</ref> On August 25, 2026, the event organizers of the [[SportsCar Endurance Grand Prix|Motul SportsCar Endurance Grand Prix]] confirmed the race would be held a week later on August 8.<ref>{{cite web |url=https://www.imsa.com/news/2026/08/25/imsa-road-america-announce-new-date-for-2027-motul-endurance-sportscar-grand-prix/ |title=IMSA, Road America Announce New Date for 2027 Motul SportsCar Endurance Grand Prix |website=[[IMSA]] |date=August 25, 2026 |access-date=August 25, 2026 |location=[[Daytona Beach, Florida]] }}</ref>
+
+{{legend|#ccffcc| Race is part of the [[Michelin Endurance Cup]]}}
+
+{| class="wikitable" style="font-size: 90%;"
+|-
+! {{Tooltip|Rnd.|Round}}
+! Race
+! Length
+! Classes
+! Circuit
+! Location
+! Date
+|- style="background:#ccffcc;"
+! 1
+| [[24 Hours of Daytona|Rolex 24 at Daytona]]
+|align=center| 24 hours
+|align=center| All
+| [[Daytona International Speedway]]
+| [[Daytona Beach, Florida]]
+| January 30/31
+|- style="background:#ccffcc;"
+! 2
+| [[12 Hours of Sebring|Mobil 1 Twelve Hours of Sebring]]
+|align=center| 12 hours
+|align=center| All
+| [[Sebring International Raceway]]
+| [[Sebring, Florida]]
+| March 20
+|- 
+! 3
+| [[Grand Prix of Long Beach (IMSA)|Acura Grand Prix of Long Beach]]
+|align=center| 1 hour, 40 minutes
+|align=center| GTP, GTD
+| [[Long Beach Street Circuit]]
+| [[Long Beach, California]]
+| April 17
+|- 
+! 4
+| [[Monterey SportsCar Championship|StubHub Monterey SportsCar Championship]]
+|align=center| 2 hours, 40 minutes
+|align=center| GTP, GTD Pro, GTD
+| [[Laguna Seca|WeatherTech Raceway Laguna Seca]]
+| [[Monterey, California]]
+| May 2
+|- 
+! 5
+| [[Detroit Grand Prix (IndyCar)#IMSA WeatherTech SportsCar Championship|Chevrolet Detroit Sports Car Classic]]
+|align=center| 1 hour, 40 minutes
+|align=center| GTP, GTD Pro
+| [[Detroit Street Circuit]]
+| [[Detroit, Michigan]]
+| June 5
+|- style="background:#ccffcc;"
+! 6
+| [[6 Hours of Watkins Glen|Sahlen's Six Hours of The Glen]]
+|align=center| 6 hours
+|align=center| All
+| [[Watkins Glen International]]
+| [[Watkins Glen, New York]]
+| June 27
+|- 
+! 7
+| [[Chevrolet Grand Prix]]
+|align=center| 2 hours, 40 minutes
+|align=center| LMP2, GTD Pro, GTD
+| [[Canadian Tire Motorsport Park]]
+| [[Bowmanville, Ontario]]
+| July 11
+|- style="background:#ccffcc;"
+! 8
+| [[SportsCar Endurance Grand Prix|Motul SportsCar Endurance Grand Prix]]
+|align=center| 6 hours
+|align=center| All
+| [[Road America]]
+| [[Elkhart Lake, Wisconsin]]
+| August 8
+|- 
+! 9
+| [[GT Challenge at VIR|Michelin GT Challenge at VIR]]
+|align=center| 2 hours, 40 minutes
+|align=center| GTD Pro, GTD
+| [[Virginia International Raceway]]
+| [[Alton, Virginia]]
+| August 22
+|-
+! 10
+| [[IMSA Battle on the Bricks|Tirerack.com Battle on the Bricks]]
+|align=center| 2 hours, 40 minutes
+|align=center| All
+| [[Indianapolis Motor Speedway]]
+| [[Speedway, Indiana]]
+| September 19
+|- style="background:#ccffcc;"
+! 11
+| [[Petit Le Mans|Motul Petit Le Mans]]
+|align=center| 10 hours
+|align=center| All
+| [[Road Atlanta|Michelin Raceway Road Atlanta]]
+| [[Braselton, Georgia]]
+| October 9
+|}
+
+== Entries ==
+
+===Grand Touring Prototype (GTP)===
+<!-- Please order drivers within cars by:
+1) Number of races entered
+2) Earliest race entered
+3) Alphabetical by last name -->
+
+{| class="wikitable" style="font-size: 85%"
+|-
+! Team
+! Chassis
+! Engine
+! {{Tooltip|No.|Car Number}}
+! Drivers
+! Rounds
+|-
+| rowspan="4" | {{flagicon|USA}} [[JDC–Miller MotorSports]]<ref name="OldSpecJDC">{{cite web|url=https://sportscar365.com/imsa/iwsc/jdc-miller-porsche-963-to-remain-in-2025-spec/|title=JDC-Miller Porsche 963 to Remain in 2025 Spec|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=December 4, 2026|access-date=December 4, 2026}}</ref>
+| rowspan="4" | [[Porsche 963]]<ref name="OldSpecJDC"/>
+| rowspan="4" | [[Porsche V8 engines#Type 9RD|Porsche 9RD]] 4.6&nbsp;L Turbo V8
+| rowspan="4" align="center" | 5
+| {{flagicon|USA}} [[Bryce Aron]]<ref name="61EntriesDAY">{{cite web|url=https://www.dailysportscar.com/2026/12/09/imsa-publishes-61-car-daytona-24-hours-entry-list.html|title=IMSA Publishes 61-Car Daytona 24 Hours Entry List|website=Dailysportscar|last=O'Connell|first=RJ|date=December 9, 2026|access-date=December 9, 2026}}</ref>
+| TBC
+|-
+| {{flagicon|FRA}} [[Sébastien Bourdais]]<ref name="BourdaisFittipaldiJDC">{{cite web|url=https://www.motorsport.com/imsa/news/jdc-miller-motorsports-confirms-sebastien-bourdais-pietro-fittipaldi-for-2027-imsa-gtp-campaign/10881602/|title=JDC-Miller MotorSports confirms Sebastien Bourdais, Pietro Fittipaldi for 2027 IMSA GTP campaign|website=[[Motorsport.com]]|publisher=[[Motorsport Network]]|last=Barnes|first=Joey|date=December 8, 2026|access-date=December 8, 2026}}</ref>
+| TBC
+|-
+| {{flagicon|BRA}} [[Pietro Fittipaldi]]<ref name="BourdaisFittipaldiJDC"/>
+| TBC
+|-
+| {{flagicon|ITA}} [[Enzo Trulli]]<ref name="61EntriesDAY"/>
+| TBC
+|-
+| rowspan="6" | {{flagicon|DEU}} [[Team Penske|Porsche Penske Motorsport]]<ref name="PorschePenskeLineups">{{Cite web|url=https://www.dailysportscar.com/2026/12/05/2027-porsche-factory-drivers-confirmed.html|title=2027 Porsche Factory Drivers Confirmed|website=Dailysportscar|last=Goodwin|first=Graham|date=December 5, 2026|access-date=December 5, 2026}}</ref>
+| rowspan="6" | [[Porsche 963]]
+| rowspan="6" | [[Porsche V8 engines#Type 9RD|Porsche 9RD]] 4.6&nbsp;L Turbo V8
+| rowspan="3" align="center" | 6
+| {{flagicon|FRA}} [[Kévin Estre]]<ref name="PorschePenskeLineups"/>
+| TBC
+|-
+| {{flagicon|DEU}} [[Laurin Heinrich]]<ref name="PorschePenskeLineups"/>
+| TBC
+|-
+| {{flagicon|BEL}} [[Laurens Vanthoor]]<ref name="PorschePenskeLineups"/>
+| TBC
+|-
+| rowspan="3" align="center" | 7
+| {{flagicon|FRA}} [[Julien Andlauer]]<ref name="PorschePenskeLineups"/>
+| TBC
+|-
+| {{flagicon|BRA}} [[Felipe Nasr]]<ref name="PorschePenskeLineups"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="6" | {{flagicon|USA}} [[Wayne Taylor Racing|Cadillac Wayne Taylor Racing]]<ref name="Cadillac3CarAssault">{{cite news|url=https://www.imsa.com/news/2026/10/15/trio-of-cadillac-racing-gtp-cars-confirmed-for-2027-imsa-season/|title=Trio of Cadillac Racing GTP Cars Confirmed for 2027 IMSA Season|website=IMSA.com|date=October 15, 2026|access-date= October 15, 2026}}</ref>
+| rowspan="6" | [[Cadillac V-Series.R]]
+| rowspan="6" | [[Cadillac]] [[Cadillac LMC55R engine|LMC55R]] 5.5 L V8
+| rowspan="3" align="center" | 10
+| {{flagicon|PRT}} [[Filipe Albuquerque]]<ref name="Cadillac3CarAssault"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Will Stevens]]<ref name="Cadillac3CarAssault"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Ricky Taylor]]<ref name="Cadillac3CarAssault"/>
+| TBC
+|-
+| rowspan="3" align="center" | 40
+| {{flagicon|CHE}} [[Louis Delétraz]]<ref name="Cadillac3CarAssault"/>
+| TBC
+|-
+| {{flagicon|FRA}} [[Norman Nato]]<ref name="Cadillac3CarAssault"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Jordan Taylor (racing driver)|Jordan Taylor]]<ref name="Cadillac3CarAssault"/>
+| TBC
+|-
+| rowspan="3" | {{flagicon|USA}} [[The Heart of Racing|Aston Martin THOR Team]]<ref name="THORLineups">{{cite web|url=https://sportscar365.com/imsa/impc/drudi-pauwels-in-all-new-lineup-for-no-27-heart-of-racing-vantage/|title=Drudi, Pauwels in All-New No. 27 Heart of Racing Vantage Lineup|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=November 30, 2026|access-date=November 30, 2026}}</ref>
+| rowspan="3" | [[Aston Martin Valkyrie AMR-LMH|Aston Martin Valkyrie]]
+| rowspan="3" | [[Aston Martin]] [[Cosworth RA|RA]] 6.5 L V12
+| rowspan="3" align="center" | 23
+| {{flagicon|CAN}} [[Roman De Angelis]]<ref name="THORLineups"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Ross Gunn (racing driver)|Ross Gunn]]<ref name="THORLineups"/>
+| TBC
+|-
+| {{flagicon|ESP}} [[Alex Riberas]]<ref name="THORLineups"/>
+| TBC
+|-
+| rowspan="8" | {{flagicon|BEL}} [[W Racing Team|BMW M Team WRT]]<ref name="HarperBMWGTP">{{cite web|url=https://sportscar365.com/imsa/iwsc/harper-confirmed-in-wrts-reshuffled-bmw-gtp-lineup/|title=Harper Confirmed in WRT's Reshuffled BMW GTP Lineup|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=December 4, 2025|access-date=December 4, 2025}}</ref>
+| rowspan="8" | [[BMW M Hybrid V8]]
+| rowspan="8" | [[BMW P66|BMW P66/3]] 4.0&nbsp;L Turbo V8
+| rowspan="4" align="center" | 24
+| {{flagicon|GBR}} [[Dan Harper]]<ref name="HarperBMWGTP"/>
+| TBC
+|-
+| {{flagicon|DNK}} [[Kevin Magnussen]]<ref name="HarperBMWGTP"/>
+| TBC
+|-
+| {{flagicon|CHE}} [[Raffaele Marciello]]<ref name="HarperBMWGTP"/>
+| TBC
+|-
+| {{flagicon|BEL}} [[Dries Vanthoor]]<ref name="HarperBMWGTP"/>
+| TBC
+|-
+| rowspan="4" align="center" | 25
+| {{flagicon|NLD}} [[Robin Frijns]]<ref name="HarperBMWGTP"/>
+| TBC
+|-
+| {{flagicon|DEU}} [[René Rast]]<ref name="HarperBMWGTP"/>
+| TBC
+|-
+|nowrap| {{flagicon|ZAF}} [[Sheldon van der Linde]]<ref name="HarperBMWGTP"/>
+| TBC
+|-
+| {{flagicon|DEU}} [[Marco Wittmann]]<ref name="HarperBMWGTP"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} [[Action Express Racing|Cadillac Whelen]]<ref name="WhelenVesti">{{cite web|url=https://sportscar365.com/imsa/iwsc/vesti-steps-up-to-full-season-effort-with-action-express/|title=Vesti Steps Up to Full Season Drive With Action Express|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=October 15, 2026|access-date=October 15, 2026}}</ref>
+| rowspan="4" | [[Cadillac V-Series.R]]
+| rowspan="4" | [[Cadillac]] [[Cadillac LMC55R engine|LMC55R]] 5.5 L V8
+| rowspan="4" align="center" | 31
+| {{flagicon|GBR}} [[Jack Aitken]]<ref name="WhelenVesti"/>
+| TBC
+|-
+| {{flagicon|NZL}} [[Earl Bamber]]<ref name="WhelenVesti"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Luke Browning]]<ref name="61EntriesDAY"/>
+| TBC
+|-
+| {{flagicon|DNK}} [[Frederik Vesti]]<ref name="WhelenVesti"/>
+| TBC
+|}
+
+===Le Mans Prototype 2 (LMP2)===
+<!-- Please order drivers within cars by:
+1) Number of races entered
+2) Earliest race entered
+3) Alphabetical by last name -->
+
+In accordance with the 2017 LMP2 regulations, all cars in the LMP2 class use the [[Gibson GK428]] [[V8 engine]].<ref name="LMP2regs">{{cite news|url=http://www.europeanlemansseries.com/en/news/new-year-new-regulations-for-lmp2/4614|title=New Year, New Regulations for LMP2|date=January 13, 2017|access-date=August 18, 2025|website=europeanlemansseries.com|publisher=[[European Le Mans Series]]}}</ref>
+
+{| class="wikitable" style="font-size: 85%"
+! Team
+! Chassis
+! {{Tooltip|No.|Car Number}}
+! Drivers
+! Rounds
+|-
+| rowspan="4" | {{flagicon|PRT}} [[CrowdStrike]] Racing by [[Algarve Pro Racing|APR]]<ref name="CrowdStrikeAPR">{{cite web|url=https://www.endurance-info.com/auto/article/122045-crowdstrike-racing-apr-dans-la-continuite-en-2027|title=Crowdstrike Racing by APR dans la continuité en 2027|website=Endurance-Info|language=fr|date=November 17, 2026|access-date=November 17, 2026}}</ref>
+| rowspan="4" | [[Oreca 07]]
+| rowspan="4" align="center" | 04
+| {{flagicon|DNK}} [[Malthe Jakobsen]]<ref name="CrowdStrikeAPR"/>
+| TBC
+|-
+| {{flagicon|USA}} [[George Kurtz]]<ref name="CrowdStrikeAPR"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Alex Quinn]]<ref name="CrowdStrikeAPR"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Toby Sowery]]<ref name="CrowdStrikeAPR"/>
+| TBC
+|-
+| rowspan="8" | {{flagicon|USA}} [[United Autosports|United Autosports USA]]<ref name="United22">{{cite web|url=https://www.dailysportscar.com/2026/11/16/boulle-aguilera-join-di-resta-at-united-autosports.html|title=Boulle, Aguilera Join Di Resta At United Autosports|website=Dailysportscar|last=O'Connell|first=RJ|date=November 16, 2026|access-date=November 16, 2026}}</ref>
+| rowspan="8" | [[Oreca 07]]
+| rowspan="4" align="center" | 2
+| {{flagicon|CAN}} Phil Fayer<ref name="FayerUnited">{{cite web|url=https://sportscar365.com/imsa/iwsc/fayer-to-continue-with-united-autosports-in-2027/|title=Fayer to Continue With United Autosports in 2027|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=June 26, 2026|access-date=November 17, 2026}}</ref>
+| TBC
+|-
+| {{flagicon|GBR}} [[Ben Hanley]]<ref name="HanleyUnited">{{cite web|url=https://www.dailysportscar.com/2026/12/09/hanley-returns-to-2-united-crew-for-rolex-24.html|title=Hanley Returns To #2 United Crew For Rolex 24|website=Dailysportscar|last=Wane|first=Ewan|date=December 9, 2026|access-date=December 9, 2026}}</ref>
+| TBC
+|-
+| {{flagicon|DNK}} [[Mikkel Jensen (racing driver)|Mikkel Jensen]]<ref name="United2">{{cite web|url=https://www.dailysportscar.com/2026/11/18/fayer-jensen-and-mcelrea-continue-at-united-autosports-for-2027.html|title=Fayer, Jensen, and McElrea Continue At United Autosports For 2027|website=Dailysportscar|last=O'Connell|first=RJ|date=November 18, 2026|access-date=November 18, 2026}}</ref>
+| TBC
+|-
+| {{flagicon|NZL}} [[Hunter McElrea]]<ref name="United2"/>
+| TBC
+|-
+| rowspan="4" align="center" | 22
+| {{flagicon|MEX}} [[Ian Aguilera]]<ref name="United22"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Nick Boulle]]<ref name="United22"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Paul di Resta]]<ref name="United22"/>
+| TBC
+|-
+| {{flagicon|FRA}} [[Doriane Pin]]<ref name="61EntriesDAY"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|CAN}} [[Tower Motorsports]]<ref name="TowerLMP2">{{cite web|url=https://imsa.com/news/2026/november/12/tower-motorsports-adds-van-der-zande-to-full-season-lineup-alongside-farano|title=Tower Motorsports Adds van der Zande to Full-Season Lineup Alongside Farano|website=IMSA.com|date=November 12, 2026|access-date=November 12, 2026}}</ref>
+| rowspan="4" | [[Oreca 07]]
+| rowspan="4" align="center" | 8
+| {{flagicon|CAN}} [[John Farano]]<ref name="TowerLMP2"/>
+| TBC
+|-
+| {{flagicon|AUS}} [[Griffin Peebles]]<ref name="TowerLMP2"/>
+| TBC
+|-
+| {{flagicon|FRA}} [[Tristan Vautier]]<ref name="TowerLMP2"/>
+| TBC
+|-
+| {{flagicon|NLD}} [[Renger van der Zande]]<ref name="TowerLMP2"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|DEU}} [[Proton Competition]]<ref name="61EntriesDAY"/>
+| rowspan="8" | [[Oreca 07]]
+| rowspan="4" align="center" | 9
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} [[Intersport Racing]]<ref name="61EntriesDAY"/><ref name="IntersportProton">{{cite web|url=https://sportscar365.com/imsa/iwsc/daytona-thursday-notebook-24/|title=Daytona Thursday Notebook|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=December 10, 2026|access-date=December 10, 2026}}</ref>
+| rowspan="4" align="center" | 37
+| {{flagicon|USA}} [[Jon Field]]<ref name="61EntriesDAY"/>
+| TBC
+|-
+| {{flagicon|GRC}} Stylianos Kolovos<ref name="61EntriesDAY"/>
+| TBC
+|-
+| {{flagicon|DEU}} [[Lenny Ried]]<ref name="61EntriesDAY"/>
+| TBC
+|-
+| {{flagicon|BRA}} [[Sérgio Sette Câmara]]<ref name="61EntriesDAY"/>
+| TBC
+|-
+| rowspan="8" | {{flagicon|FRA}} [[TDS Racing|Shopify Rebellion by TDS]]<ref name="TDSLMP2">{{cite web|url=https://www.imsa.com/news/2026/10/20/tds-racing-expands-to-two-car-imsa-lmp2-program-for-2027/|title=TDS Racing Expands to Two-Car IMSA LMP2 Program for 2027|website=imsa.com|publisher=[[International Motor Sports Association]]|last=DiZinno|first=Tony|date=October 20, 2026|access-date=October 20, 2026}}</ref><ref name="ShopifyTDS">{{cite web|url=https://www.endurance-info.com/auto/article/122262-tds-racing-sous-banniere-shopify-rebellion-tds-en-2027|title=TDS Racing sous bannière Shopify Rebellion by TDS en 2027|website=Endurance-Info|language=fr|date=3 December 2026|access-date=3 December 2026}}</ref>
+| rowspan="8" | [[Oreca 07]]
+| rowspan="4" align="center" | 11
+| {{flagicon|CHE}} [[Mathias Beche]]<ref name="TDSLMP2"/>
+| TBC
+|-
+| {{flagicon|CAN}} [[Tobias Lütke]]<ref name="TDSLMP2"/>
+| TBC
+|-
+| {{flagicon|FRA}} [[Esteban Masson]]<ref name="MassonBlomqvistTDS">{{cite web|url=https://www.endurance-info.com/auto/article/122312-masson-et-blomqvist-en-renfort-chez-shopify-rebellion-tds-aux-24h-de-daytona|title=Masson et Blomqvist en renfort chez Shopify Rebellion by TDS aux 24H de Daytona|website=Endurance-Info|language=fr|last=Mercier|first=Laurent|date=December 8, 2026|access-date=December 8, 2026}}</ref>
+| TBC
+|-
+| {{flagicon|FRA}} [[Sami Meguetounif]]<ref name="TDSLMP2"/>
+| TBC
+|-
+| rowspan="4" align="center" | 29
+| {{flagicon|GBR}} [[Tom Blomqvist]]<ref name="MassonBlomqvistTDS"/>
+| TBC
+|-
+|nowrap| {{flagicon|DNK}} [[David Heinemeier Hansson]]<ref name="TDSLMP2"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Scott Huffaker]]<ref name="TDSLMP2"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Steven Thomas (racing driver)|Steven Thomas]]<ref name="TDSLMP2"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} Era Motorsport<ref name="61EntriesDAY"/>
+| rowspan="4" | [[Oreca 07]]
+| rowspan="4" align="center" | 18
+| {{flagicon|GBR}} [[Ryan Dalziel]]<ref name="61EntriesDAY"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Ben Keating]]<ref name="61EntriesDAY"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="8" | {{flagicon|POL}} [[Inter Europol Competition]]<ref name="InterEuropolLMP2">{{cite web|url=https://www.dailysportscar.com/2026/11/20/inter-europol-expands-to-two-car-imsa-programme.html|title=Inter Europol Expands To Two-Car IMSA Programme|website=Dailysportscar|last=O'Connell|first=RJ|date=November 20, 2026|access-date=November 20, 2026}}</ref>
+| rowspan="8" | [[Oreca 07]]
+| rowspan="4" align="center" | 43
+| {{flagicon|USA}} [[Jeremy Clarke (racing driver)|Jeremy Clarke]]<ref name="InterEuropolLMP2"/>
+| TBC
+|-
+| {{flagicon|FRA}} [[Tom Dillmann]]<ref name="InterEuropolLMP2"/>
+| TBC
+|-
+| {{flagicon|POR}} [[António Félix da Costa]]<ref name="InterEuropolLMP2"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Bijoy Garg]]<ref name="InterEuropolLMP2"/>
+| TBC
+|-
+| rowspan="4" align="center" | 343
+| {{flagicon|USA}} [[Dan Goldburg]]<ref name="InterEuropolLMP2"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Nolan Siegel]]<ref name="InterEuropolLMP2"/>
+| TBC
+|-
+| {{flagicon|POL}} [[Jakub Śmiechowski]]<ref name="InterEuropolLMP2"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Nick Yelloly]]<ref name="InterEuropolLMP2"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} [[Bryan Herta Autosport]] with [[PR1/Mathiasen Motorsports|PR1/Mathiasen]]<ref name="PR1LMP2">{{cite web|url=https://www.dailysportscar.com/2026/12/03/ilott-joins-goikhberg-at-herta-pr1-mathiasen.html|title=Ilott Joins Goikhberg At Herta-PR1 Mathiasen|website=Dailysportscar|last=O'Connell|first=RJ|date=December 3, 2026|access-date=December 3, 2026}}</ref>
+| rowspan="4" | [[Oreca 07]]
+| rowspan="4" align="center" | 52
+| {{flagicon|CAN}} [[Misha Goikhberg]]<ref name="PR1LMP2"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Callum Ilott]]<ref name="PR1LMP2"/>
+| TBC
+|-
+| {{flagicon|DNK}} [[Theodor Jensen]]<ref name="PR1LMP2"/>
+| TBC
+|-
+| {{flagicon|FRA}} [[Victor Martins]]<ref name="PR1LMP2"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} [[Pratt Miller Motorsports|Unconventional Racing]]<ref name="UnconventionalPrattLMP2">{{cite web|url=https://www.dailysportscar.com/2026/11/24/unconventional-racing-launches-new-identity-2027-lmp2-programmes.html|title=Unconventional Racing Launches New Identity, 2027 LMP2 Programmes|website=Dailysportscar|last=O'Connell|first=RJ|date=November 24, 2026|access-date=November 24, 2026}}</ref>
+| rowspan="4" | [[Oreca 07]]
+| rowspan="4" align="center" | 73
+| {{flagicon|AUT}} [[Ferdinand Habsburg (racing driver)|Ferdinand Habsburg]]<ref name="UnconventionalLineup">{{cite web|url=https://www.dailysportscar.com/2026/12/01/habsburg-laursen-join-rao-for-unconventional-racings-2027-imsa-campaign.html|title=Habsburg, Laursen Join Rao For Unconventional Racing's 2027 IMSA Campaign|website=Dailysportscar|last=O'Connell|first=RJ|date=December 1, 2026|access-date=December 1, 2026}}</ref>
+| TBC
+|-
+| {{flagicon|NLD}} [[Rik Koen]]<ref name="KoenUnconv">{{cite instagram|author=Unconventional Racing|user=unconv_racing|postid=DgpKgdGsLOY|title=✍🏼 Our Daytona driver has been confirmed... Welcome to the IMSA team, Rik Koen 💜💚|date=7 December 2026|access-date=7 December 2026}}</ref>
+| TBC
+|-
+| {{flagicon|DNK}} [[Conrad Laursen]]<ref name="UnconventionalLineup"/>
+| TBC
+|-
+| {{flagicon|USA}} Naveen Rao<ref name="UnconventionalLineup"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} [[AO Racing]]<ref name="AOSpike&Rexy2027">{{cite web|url=https://www.motorsport.com/imsa/news/ao-racing-adds-connor-zilisch-for-rolex-24-shuffles-lineups-for-2027-imsa-season/10877709/|title=AO Racing adds Connor Zilisch for Rolex 24, shuffles lineups for 2027 IMSA season|website=[[Motorsport.com]]|publisher=[[Motorsport Network]]|last=Barnes|first=Joey|date=November 25, 2026|access-date=November 25, 2026}}</ref>
+| rowspan="4" | [[Oreca 07]]
+| rowspan="4" align="center" | 99
+| {{flagicon|MEX}} [[Sebastián Álvarez]]<ref name="AOSpike&Rexy2027"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Dane Cameron]]<ref name="AOSpike&Rexy2027"/>
+| TBC
+|-
+| {{flagicon|USA}} [[P. J. Hyett]]<ref name="AOSpike&Rexy2027"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Connor Zilisch]]<ref name="AOSpike&Rexy2027"/>
+| TBC
+|}
+
+===GT Daytona (GTD Pro / GTD)===
+<!-- Please order drivers within cars by:
+1) Number of races entered
+2) Earliest race entered
+3) Alphabetical by last name -->
+
+{|class="wikitable" style="font-size: 85%"
+|-
+! Team
+! Chassis
+! Engine
+! {{Tooltip|No.|Car Number}}
+! Drivers
+! Rounds
+|-
+!colspan=6| GTD Pro
+|-
+| rowspan="3" | {{flagicon|NLD}} [[Verstappen Racing]]<ref name="VerstappenAMGRolex">{{cite web|url=https://www.motorsport.com/imsa/news/max-verstappen-confirms-daytona-24-hours-entry-with-surprise-mercedes-team/10879908/|title=Official: Max Verstappen to race in Daytona 24 Hours with surprise Mercedes team|website=[[Motorsport.com]]|publisher=[[Motorsport Network]]|last1=Vording|first1=Ronald|last2=Haidinger|first2=Sven|date=December 2, 2026|access-date=December 2, 2026}}</ref><ref name="AMGRolex24">{{cite web|url=https://media.mercedes-benz.com/en/article/c3f255d2-e384-44a5-a62a-2e63d09afd77|title=Six Mercedes-AMG GT3 on a mission to defend their title at the 2027 Rolex 24 At Daytona|website=Mercedes-Benz Media|last=Proll|first=Aline|date=December 2, 2026|access-date=December 2, 2026}}</ref>
+| rowspan="3" | [[Mercedes-AMG GT3 Evo]]
+| rowspan="3" | [[Mercedes-Benz M156 engine#M159|Mercedes-AMG M159]] 6.2&nbsp;L V8
+| rowspan="3" align="center" | 03
+| {{flagicon|AND}} [[Jules Gounon]]<ref name="VerstappenAMGRolex"/>
+| TBC
+|-
+| {{flagicon|ESP}} [[Daniel Juncadella]]<ref name="VerstappenAMGRolex"/>
+| TBC
+|-
+| {{flagicon|NLD}} [[Max Verstappen]]<ref name="VerstappenAMGRolex"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} [[Triarsi Competizione]]<ref name="TriarsiFerraris">{{cite web|url=https://www.imsa.com/news/2026/december/08/triarsi-competizione-sets-rolex-24-at-daytona-lineup|title=Triarsi Competizione Sets Rolex 24 At Daytona Lineup|website=IMSA.com|date=December 8, 2026|access-date=December 8, 2026}}</ref>
+| rowspan="4" | [[Ferrari 296#296 GT3 Evo|Ferrari 296 GT3 Evo]]
+| rowspan="4" | [[Ferrari F163 engine|Ferrari F163CE]] 3.0&nbsp;L Turbo V6
+| rowspan="4" align="center" | 033
+| {{flagicon|GBR}} [[James Calado]]<ref name="TriarsiFerraris"/>
+| TBC
+|-
+| {{flagicon|ITA}} [[Alessandro Pier Guidi]]<ref name="TriarsiFerraris"/>
+| TBC
+|-
+| {{flagicon|ITA}} [[Davide Rigon]]<ref name="TriarsiFerraris"/>
+| TBC
+|-
+| {{flagicon|BRA}} [[Daniel Serra]]<ref name="TriarsiFerraris"/>
+| TBC
+|-
+| rowspan="6" | {{flagicon|USA}} [[Corvette Racing]] by [[Pratt Miller Motorsports]]<ref name="FactoryCorvette">{{cite news|url=https://www.imsa.com/news/2026/10/07/corvette-racing-by-pratt-miller-motorsports-confirmed-with-two-gtd-pro-cars/|title=Corvette Racing by Pratt Miller Motorsports Confirmed with Two GTD PRO Car|website=IMSA.com|date=October 7, 2026|access-date=October 7, 2026}}</ref>
+| rowspan="6" | [[Chevrolet Corvette Z06 GT3.R Evo]]<ref name="ChevyCorvetteZO6Evo">{{cite web|url=https://www.dailysportscar.com/2026/12/09/corvette-z06-gt3-r-evo-set-for-first-run-at-daytona.html|title=Corvette Z06 GT3.R EVO Set For First Run At Daytona|website=Dailysportscar|last=Johnston|first=Natalie|date=December 9, 2026|access-date=December 9, 2026}}</ref>
+| rowspan="6" | [[Chevrolet Gemini small-block engine#LT6|Chevrolet LT6.R]] 5.5&nbsp;L V8
+| rowspan="3" align="center" | 3
+| {{flagicon|ESP}} [[Antonio García (racing driver)|Antonio García]]<ref name="FactoryCorvette"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Alexander Sims (racing driver)|Alexander Sims]]<ref name="FactoryCorvette"/>
+| TBC
+|-
+| {{flagicon|IRL}} [[Charlie Eastwood]]<ref name="EastwoodVarroneCorvette">{{cite web|url=https://sportscar365.com/imsa/iwsc/eastwood-varrone-complete-pratt-miller-lineups-for-enduros/|title=Eastwood, Varrone Complete Pratt Miller Lineups for Enduros|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=December 1, 2026|access-date=December 1, 2026}}</ref>
+| TBC
+|-
+| rowspan="3" align="center" | 4
+| {{flagicon|NLD}} [[Nicky Catsburg]]<ref name="FactoryCorvette"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Tommy Milner]]<ref name="FactoryCorvette"/>
+| TBC
+|-
+| {{flagicon|ARG}} [[Nicolás Varrone|Nico Varrone]]<ref name="EastwoodVarroneCorvette"/>
+| TBC
+|-
+| rowspan="3" | {{flagicon|JPN}} [[Gazoo Racing]] with [[Vasser Sullivan Racing|Vasser Sullivan]]<ref name="LexustoToyotaGR">{{cite web|url=https://sportscar365.com/imsa/iwsc/gr-gt3-set-for-rolex-24-debut-in-2027-in-lexus-racing-rebrand/|title=GR GT3 Set for IMSA Debut in 2027 as Lexus Racing Rebrands|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=January 22, 2026|access-date=January 22, 2026}}</ref><ref name="ToyotaGRFactory">{{cite web|url=https://sportscar365.com/lemans/wec/gr-gt3-wont-race-outside-factory-backed-teams-until-2028/|title=GR GT3 Limited to Factory-Backed Teams For 2027|website=Sportscar365|publisher=John Dagys Media|last=Klein|first=Jamie|date=August 26, 2026|access-date=August 26, 2026}}</ref><ref name="VSRToyotaGR1stOuting">{{cite web|url=https://www.dailysportscar.com/2026/12/09/gr-gt3-appears-at-imsa-sanctioned-test.html|title=GR GT3 Appears At IMSA Sanctioned Test|website=Dailysportscar|last=O'Connell|first=RJ|date=December 9, 2026|access-date=December 9, 2026}}</ref>
+| rowspan="3" | [[Toyota GR GT#Motorsport|GR GT3 Concept]]
+| rowspan="3" | [[Toyota G40E engine|Toyota G40E]] 4.0 L Turbo [[V8 engine|V8]]
+| rowspan="3" align="center"| 14
+| {{flagicon|GBR}} [[Ben Barnicoat]]<ref name="61EntriesDAY"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Jack Hawksworth]]<ref name="61EntriesDAY"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Kyle Kirkwood]]<ref name="61EntriesDAY"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|ITA}} [[AF Corse|AF Corse USA]]<ref name="AFCorseFerrari">{{cite web|url=https://sportscar365.com/imsa/iwsc/af-corse-expands-imsa-effort-with-full-season-gtd-program/|title=AF Corse Expands IMSA Effort with Full-Season GTD Program|website=Sportscar365|publisher=John Dagys Media|last=Spaulding|first=Dylan|date=November 25, 2026|access-date=November 25, 2026}}</ref>
+| rowspan="4" | [[Ferrari 296#296 GT3 Evo|Ferrari 296 GT3 Evo]]
+| rowspan="4" | [[Ferrari F163 engine|Ferrari F163CE]] 3.0&nbsp;L Turbo V6
+| rowspan="4" align="center" | 21
+| {{flagicon|USA}} [[Simon Mann (racing driver)|Simon Mann]]<ref name="AFCorseFerrari"/>
+| TBC
+|-
+| {{flagicon|ITA}} [[Tommaso Mosca]]<ref name="AFCorseFerrari"/>
+| TBC
+|-
+| {{flagicon|ITA}} [[Alessio Rovera]]<ref name="AFCorseFerrari"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Alec Udell]]<ref name="AFCorseFerrari"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} [[DXDT Racing|Hanley Motorsports]]<ref name="HanleyBMW">{{cite news|url=https://www.motorsport.com/imsa/news/hanley-motorsports-announces-multi-class-imsa-arrival-with-bmw-support-and-dxdt-deal/10871521/|title=Hanley Motorsports announces multi-class IMSA arrival with BMW support and DXDT deal|website=[[Motorsport.com]]|publisher=[[Motorsport Network]]|last=Barnes|first=Joey|date=November 4, 2026|access-date=November 4, 2026}}</ref>
+| rowspan="4" | [[BMW M4 GT3 Evo]]
+| rowspan="4" | [[BMW B58#S58|BMW P58]] 3.0&nbsp;L Turbo I6
+| rowspan="4" align="center" | 46
+| {{flagicon|USA}} [[Connor De Phillippi]]<ref name="HMIGTDProLineup">{{cite web|url=https://www.dailysportscar.com/2026/12/04/verhagen-de-phillippi-to-defend-gtd-pro-championship-with-hmi.html|title=Verhagen & De Phillippi To Defend GTD Pro Championship With HMI|website=Dailysportscar|last=O'Connell|first=RJ|date=December 4, 2026|access-date=December 4, 2026}}</ref>
+| TBC
+|-
+| {{flagicon|DEU}} [[Max Hesse]]<ref name="HMIGTDProLineup"/>
+| TBC
+|-
+| {{flagicon|ZAF}} [[Jordan Pepper]]<ref name="HMIGTDProLineup"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Neil Verhagen]]<ref name="HMIGTDProLineup"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} [[TR3 Racing]]<ref name="TR3Lambo">{{cite web|url=https://sportscar365.com/imsa/iwsc/marcus-hampus-ericsson-in-gtd-pro-tr3-lamborghini-at-daytona/|title=Marcus, Hampus Ericsson in GTD Pro TR3 Lamborghini at Daytona|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=December 4, 2026|access-date=December 4, 2026}}</ref>
+| rowspan="4" | [[Lamborghini Temerario GT3]]
+| rowspan="4" | [[Lamborghini L411 engine|Lamborghini L411]] 4.0&nbsp;L Turbo V8
+| rowspan="4" align="center" | 63
+| {{flagicon|ITA}} [[Andrea Caldarelli]]<ref name="TR3Lambo"/>
+| TBC
+|-
+| {{flagicon|SWE}} [[Hampus Ericsson]]<ref name="TR3Lambo"/>
+| TBC
+|-
+| {{flagicon|SWE}} [[Marcus Ericsson]]<ref name="TR3Lambo"/>
+| TBC
+|-
+| {{flagicon|CAN}} [[Daniel Morad]]<ref name="TR3Lambo"/>
+| TBC
+|-
+| rowspan="6" | {{flagicon|USA}} [[Ford Racing]]<ref name="FactoryMustang27">{{cite news|url=https://www.imsa.com/news/2026/09/25/ford-racing-back-with-two-car-imsa-gtd-pro-lineup/|title=Ford Racing Back with Two-Car IMSA GTD PRO Lineup|website=IMSA.com|date=September 25, 2026|access-date=September 25, 2026}}</ref>
+| rowspan="6" | [[Ford Mustang GT3 Evo]]
+| rowspan="6" | [[Ford Modular engine#Coyote|Ford Coyote]] 5.4&nbsp;L V8
+| rowspan="3" align="center" | 64
+| {{flagicon|GBR}} [[Ben Barker (racing driver)|Ben Barker]]<ref name="FactoryMustang27"/>
+| TBC
+|-
+| {{flagicon|NOR}} [[Dennis Olsen (racing driver)|Dennis Olsen]]<ref name="FactoryMustang27"/>
+| TBC
+|-
+| {{flagicon|DEU}} [[Mike Rockenfeller]]<ref name="61EntriesDAY"/>
+| TBC
+|-
+| rowspan="3" align="center" | 65
+| {{flagicon|DEU}} [[Christopher Mies]]<ref name="FactoryMustang27"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Sebastian Priaulx]]<ref name="61EntriesDAY"/>
+| TBC
+|-
+| {{flagicon|BEL}} [[Frédéric Vervisch]]<ref name="FactoryMustang27"/>
+| TBC
+|-
+| rowspan="3" | {{flagicon|USA}} [[YRB Racing|Car Blanche]]<ref name="CarBlancheAMR27">{{cite news|url=https://www.imsa.com/news/2026/09/20/car-blanche-first-to-confirm-2027-imsa-entry-with-full-gtd-pro-aston-martin-program/|title=Car Blanche First to Confirm 2027 IMSA Entry with Full GTD PRO Aston Martin Program|website=IMSA.com|date=September 20, 2026|access-date=September 20, 2026}}</ref>
+| rowspan="3" | [[Aston Martin Vantage (2018)#GT3|Aston Martin Vantage AMR GT3 Evo]]
+| rowspan="3" | [[Aston Martin]] [[Mercedes-Benz M176/M177/M178 engine|AMR16A]] 4.0&nbsp;L Turbo V8
+| rowspan="3" align="center" | 68
+| {{flagicon|FRA}} [[Valentin Hasse-Clot]]<ref name="CarBlancheAMR27"/>
+| TBC
+|-
+| {{flagicon|DNK}} [[Marco Sørensen]]<ref name="CarBlancheAMR27"/>
+| TBC
+|-
+| {{flagicon|DNK}} [[Nicki Thiim]]<ref>{{cite web|url=https://www.endurance-info.com/auto/article/122319-nicki-thiim-complete-lequipage-car-blanche-daytona|title=Nicki Thiim complète l'équipage Car Blanche à Daytona|website=Endurance-Info|language=fr|date=December 9, 2026|access-date=December 9, 2026}}</ref>
+| TBC
+|-
+| rowspan="4" | {{flagicon|DEU}} [[GetSpeed Performance]]<ref name="BartoneGetSpeedAMG">{{cite news|url=https://speedsport.com/sports-cars/imsa/bartone-bros-racing-set-for-2027-endurance-cup-run/|title=Bartone Bros. Racing Set For 2027 Endurance Cup Run|date=September 29, 2026|last=|first=|website=speedsport.com|publisher=|access-date=October 6, 2026}}</ref><ref name="AMGRolex24"/>
+| rowspan="4" | [[Mercedes-AMG GT3 Evo]]
+| rowspan="4" | [[Mercedes-Benz M156 engine#M159|Mercedes-AMG M159]] 6.2&nbsp;L V8
+| rowspan="4" align="center" | 69
+| {{flagicon|USA}} [[Anthony Bartone]]<ref name="BartoneGetSpeedAMG"/>
+| TBC
+|-
+| {{flagicon|DEU}} [[Maximilian Götz]]<ref name="AMGRolex24"/>
+| TBC
+|-
+| {{flagicon|BEL}} [[Maxime Martin]]<ref name="AMGRolex24"/>
+| TBC
+|-
+| {{flagicon|DEU}} [[Fabian Schiller]]<ref name="BartoneGetSpeedAMG"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|AUS}} [[Kenny Habul|75 Express]]<ref name="AMGRolex24"/>
+| rowspan="4" | [[Mercedes-AMG GT3 Evo]]
+| rowspan="4" | [[Mercedes-Benz M156 engine#M159|Mercedes-AMG M159]] 6.2&nbsp;L V8
+| rowspan="4" align="center" | 75
+| {{flagicon|ITA}} [[Matteo Cairoli]]<ref name="AMGRolex24"/>
+| TBC
+|-
+| {{flagicon|DEU}} [[Maro Engel]]<ref name="AMGRolex24"/>
+| TBC
+|-
+| {{flagicon|CAN}} [[Mikaël Grenier]]<ref name="AMGRolex24"/>
+| TBC
+|-
+| {{flagicon|AUS}} [[Kenny Habul]]<ref name="AMGRolex24"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} [[AO Racing]]<ref name="AOSpike&Rexy2027"/>
+| rowspan="4" | [[Porsche 911 GT3 R (992.2)]]
+| rowspan="4" | [[Porsche flat-six engine|Porsche M97/80]] 4.2&nbsp;L Flat-6
+| rowspan="4" align="center" | 77
+| {{flagicon|CHE}} [[Ricardo Feller]]<ref name="AOSpike&Rexy2027"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Harry King (racing driver)|Harry King]]<ref name="AOSpike&Rexy2027"/>
+| TBC
+|-
+| {{flagicon|BEL}} [[Alessio Picariello]]<ref name="AOSpike&Rexy2027"/>
+| TBC
+|-
+| {{flagicon|NLD}} [[Morris Schuring]]<ref name="AOSpike&Rexy2027"/>
+| TBC
+|-
+| rowspan="3" | {{flagicon|DEU}} [[Manthey Racing]]<ref name="MantheyPorsches">{{cite web|url=https://www.manthey-racing.com/manthey-returns-imsa-michelin-endurance-cup-two-porsche-911-gt3-r-entries-2027-rolex-24-daytona|title=Manthey returns to IMSA Michelin Endurance Cup with two Porsche 911 GT3 R entries at the 2027 Rolex 24 At Daytona|website=Manthey Racing|date=December 7, 2026|access-date=December 7, 2026}}</ref>
+| rowspan="3" | [[Porsche 911 GT3 R (992.2)]]
+| rowspan="3" | [[Porsche flat-six engine|Porsche M97/80]] 4.2&nbsp;L Flat-6
+| rowspan="3" align="center" | 911
+| {{flagicon|ITA}} [[Riccardo Pera]]<ref name="MantheyPorsches"/>
+| TBC
+|-
+| {{flagicon|AUT}} [[Thomas Preining]]<ref name="MantheyPorsches"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Nick Tandy]]<ref name="MantheyPorsches"/>
+| TBC
+|-
+!colspan=6| GTD
+|-
+| rowspan="4" | {{flagicon|USA}} [[Triarsi Competizione]]<ref name="TriarsiFerraris"/>
+| rowspan="4" | [[Ferrari 296#296 GT3 Evo|Ferrari 296 GT3 Evo]]
+| rowspan="4" | [[Ferrari F163 engine|Ferrari F163CE]] 3.0&nbsp;L Turbo V6
+| rowspan="4" align="center" | 023
+| {{flagicon|ITA}} [[Alessandro Balzan]]<ref name="TriarsiFerraris"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Kenton Koch]]<ref name="TriarsiFerraris"/>
+| TBC
+|-
+| {{flagicon|USA}} Dylan Medler<ref name="TriarsiFerraris"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Onofrio Triarsi]]<ref name="TriarsiFerraris"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} [[Vasser Sullivan Racing]]<ref name="LexustoToyotaGR"/><ref name="ToyotaGRFactory"/><ref name="VSRToyotaGR1stOuting"/>
+| rowspan="4" | [[Toyota GR GT#Motorsport|GR GT3 Concept]]
+| rowspan="4" | [[Toyota G40E engine|Toyota G40E]] 4.0 L Turbo [[V8 engine|V8]]
+| rowspan="4" align="center"| 12
+| {{flagicon|DEU}} [[Marvin Kirchhöfer]]<ref name="61EntriesDAY"/>
+| TBC
+|-
+| {{flagicon|FIN}} [[Jesse Krohn]]<ref name="61EntriesDAY"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Frankie Montecalvo]]<ref name="61EntriesDAY"/>
+| TBC
+|-
+| {{flagicon|DNK}} [[Benjamin Pedersen]]<ref name="61EntriesDAY"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|CAN}} [[Andrew Wojteczko Autosport|13 Autosport]]<ref name="13AutosportCorvette">{{cite web|url=https://sportscar365.com/imsa/iwsc/13-autosport-commits-to-imsa-gtd-return-with-corvette/|title=13 Autosport Commits to IMSA GTD Return With Corvette|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=October 13, 2026|access-date=October 13, 2026}}</ref>
+| rowspan="4" | [[Chevrolet Corvette Z06 GT3.R Evo]]<ref name="ChevyCorvetteZO6Evo"/>
+| rowspan="4" | [[Chevrolet Gemini small-block engine#LT6|Chevrolet LT6.R]] 5.5&nbsp;L V8
+| rowspan="4" align="center" | 13
+| {{flagicon|GBR}} [[Matt Bell (British racing driver)|Matt Bell]]<ref name="13AutosportCorvette"/>
+| TBC
+|-
+| {{flagicon|CAN}} [[Orey Fidani]]<ref name="13AutosportCorvette"/>
+| TBC
+|-
+| {{flagicon|FRA}} [[Mathieu Jaminet]]<ref name="Jaminet13Corvette">{{cite web|url=https://sportscar365.com/imsa/iwsc/jaminet-completes-13-autosport-corvette-lineup-for-daytona/|title=Jaminet Completes 13 Autosport Corvette Lineup for Daytona|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=November 19, 2026|access-date=November 19, 2026}}</ref>
+| TBC
+|-
+| {{flagicon|DEU}} [[Lars Kern]]<ref name="13AutosportCorvette"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} [[Riley Technologies|Myers Riley Motorsports]]<ref name="MyersRileyFord">{{cite news|url=https://sportscar365.com/imsa/iwsc/andretti-lands-full-time-drive-in-myers-riley-mustang-gt3-evo/|title=Andretti Secures Full-Time Drive in Myers Riley Mustang GT3|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=November 13, 2026|access-date=November 13, 2026}}</ref>
+| rowspan="4" | [[Ford Mustang GT3 Evo]]
+| rowspan="4" | [[Ford Modular engine#Coyote|Ford Coyote]] 5.4&nbsp;L V8
+| rowspan="4" align="center" | 16
+| {{flagicon|USA}} [[Jarett Andretti]]<ref name="MyersRileyFord"/>
+| TBC
+|-
+| {{flagicon|AUS}} [[Matt Campbell (racing driver)|Matt Campbell]]<ref name="CampbellRiley">{{cite web|url=https://sportscar365.com/imsa/iwsc/campbell-completes-myers-riley-mustang-lineup-for-daytona/|title=Campbell Completes Myers Riley Mustang GT3 Lineup for Daytona|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=December 3, 2026|access-date=December 3, 2026}}</ref>
+| TBC
+|-
+| {{flagicon|USA}} [[Riley Dickinson]]<ref name="MyersRileyFord"/>
+| TBC
+|-
+| {{flagicon|BRA}} [[Felipe Fraga]]<ref name="MyersRileyFord"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} Kellymoss<ref name="KellymossPorsche">{{cite web|url=https://sportscar365.com/imsa/iwsc/kellymoss-to-make-series-return-with-braun-clark/|title=Kellymoss to Make GTD Return With Braun, Clark in Porsche|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=November 6, 2026|access-date=November 6, 2026}}</ref>
+| rowspan="4" | [[Porsche 911 GT3 R (992.2)]]
+| rowspan="4" | [[Porsche flat-six engine|Porsche M97/80]] 4.2&nbsp;L Flat-6
+| rowspan="4" align="center" | 17
+| {{flagicon|USA}} [[Colin Braun]]<ref name="KellymossPorsche"/>
+| TBC
+|-
+| {{flagicon|USA}} Michael Clark<ref name="KellymossPorsche"/>
+| TBC
+|-
+| {{flagicon|CAN}} [[Kyle Marcelli]]<ref name="KellymossPorsche"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} [[The Heart of Racing|Heart of Racing Team]]<ref name="THORLineups"/>
+| rowspan="4" | [[Aston Martin Vantage (2018)#GT3|Aston Martin Vantage AMR GT3 Evo]]
+| rowspan="4" | [[Aston Martin]] [[Mercedes-Benz M176/M177/M178 engine|AMR16A]] 4.0&nbsp;L Turbo V8
+| rowspan="4" align="center" | 27
+| {{flagicon|ITA}} [[Mattia Drudi]]<ref name="THORLineups"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Tom Gamble (racing driver)|Tom Gamble]]<ref name="THORLineups"/>
+| TBC
+|-
+| {{flagicon|BEL}} [[Kobe Pauwels]]<ref name="THORLineups"/>
+| TBC
+|-
+| {{flagicon|CAN}} [[Zacharie Robichon]]<ref name="THORLineups"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} RS1<ref name="61EntriesDAY"/>
+| rowspan="4" | [[Porsche 911 GT3 R (992.2)]]
+| rowspan="4" | [[Porsche flat-six engine|Porsche M97/80]] 4.2&nbsp;L Flat-6
+| rowspan="4" align="center" | 28
+| {{flagicon|DNK}} [[Michael Christensen (racing driver)|Michael Christensen]]<ref name="61EntriesDAY"/>
+| TBC
+|-
+| {{flagicon|IRL}} Alex Denning<ref name="61EntriesDAY"/>
+| TBC
+|-
+| {{flagicon|TUR}} [[Salih Yoluç]]<ref name="61EntriesDAY"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} [[Conquest Racing]]<ref name="ConquestFerrari">{{cite web|url=https://sportscar365.com/imsa/iwsc/franco-returns-to-full-season-program-with-conquest/|title=Franco Returns to Full-Season Program With Conquest|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=November 9, 2026|access-date=November 9, 2026}}</ref>
+| rowspan="4" | [[Ferrari 296#296 GT3 Evo|Ferrari 296 GT3 Evo]]
+| rowspan="4" | [[Ferrari F163 engine|Ferrari F163CE]] 3.0&nbsp;L Turbo V6
+| rowspan="4" align="center" | 34
+| {{flagicon|ITA}} [[Giacomo Altoè]]<ref name="AltoèConquest">{{cite web|url=https://sportscar365.com/imsa/iwsc/altoe-completes-conquest-lineup-for-rolex-24/|title=Altoe Completes Conquest Lineup for Rolex 24|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=December 1, 2026|access-date=December 1, 2026}}</ref>
+| TBC
+|-
+| {{flagicon|ESP}} [[Albert Costa (racing driver)|Albert Costa]]<ref name="ConquestFerrari"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Manny Franco (racing driver)|Manny Franco]]<ref name="ConquestFerrari"/>
+| TBC
+|-
+| {{flagicon|ITA}} [[Lorenzo Patrese]]<ref name="ConquestFerrari"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} [[DXDT Racing|Hanley Motorsports]]<ref name="HanleyBMW"/>
+| rowspan="4" | [[BMW M4 GT3 Evo]]
+| rowspan="4" | [[BMW B58#S58|BMW P58]] 3.0&nbsp;L Turbo I6
+| rowspan="4" align="center" | 42
+| {{flagicon|USA}} [[Mason Filippi]]<ref name="WickensHanley">{{cite news|url=https://sportscar365.com/imsa/iwsc/wickens-filippi-confirmed-in-hanley-bmw-gtd-entry/|title=Wickens, Filippi Confirmed in Hanley BMW GTD Entry|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=November 24, 2026|access-date=November 24, 2026}}</ref>
+| TBC
+|-
+| {{flagicon|NZL}} [[Scott McLaughlin]]<ref name="McLaughlinHMI">{{cite web|url=https://sportscar365.com/imsa/iwsc/thompson-mclaughlin-complete-hanleys-bmw-gtd-lineup/|title=Thompson, McLaughlin Round Out HMI's BMW GTD Lineup|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=December 7, 2026|access-date=December 7, 2026}}</ref>
+| TBC
+|-
+| {{flagicon|CAN}} [[Parker Thompson]]<ref name="McLaughlinHMI"/>
+| TBC
+|-
+| {{flagicon|CAN}} [[Robert Wickens]]<ref name="WickensHanley"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} [[Magnus Racing]]<ref name="MagnusAstonMartin">{{cite web|url=https://sportscar365.com/imsa/iwsc/tincknell-joins-magnus-aston-lineup-for-rolex-24/|title=Tincknell Joins Magnus Aston Martin Lineup for Rolex 24|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=December 3, 2026|access-date=December 4, 2026}}</ref>
+| rowspan="4" | [[Aston Martin Vantage (2018)#GT3|Aston Martin Vantage AMR GT3 Evo]]
+| rowspan="4" | [[Aston Martin]] [[Mercedes-Benz M176/M177/M178 engine|AMR16A]] 4.0&nbsp;L Turbo V8
+| rowspan="4" align="center" | 44
+| {{flagicon|DEU}} [[Mario Farnbacher]]<ref name="MagnusAstonMartin"/>
+| TBC
+|-
+| {{flagicon|USA}} [[John Potter (racing driver)|John Potter]]<ref name="MagnusAstonMartin"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Spencer Pumpelly]]<ref name="MagnusAstonMartin"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Harry Tincknell]]<ref name="MagnusAstonMartin"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} [[Wayne Taylor Racing]]<ref name="WTRTemerario">{{cite web|url=https://www.dailysportscar.com/2026/12/07/wayne-taylor-racing-continues-in-gtd-with-lamborghini-temerario-gt3.html|title=Wayne Taylor Racing Continues In GTD With Lamborghini Temerario GT3|website=Dailysportscar|last=O'Connell|first=RJ|date=December 7, 2026|access-date=December 7, 2026}}</ref>
+| rowspan="4" | [[Lamborghini Temerario GT3]]
+| rowspan="4" | [[Lamborghini L411 engine|Lamborghini L411]] 4.0&nbsp;L Turbo V8
+| rowspan="4" align="center" | 45
+| {{flagicon|USA}} Graham Doyle<ref name="WTRTemerario"/>
+| TBC
+|-
+| {{flagicon|CRC}} [[Danny Formal]]<ref name="WTRTemerario"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Trent Hindman]]<ref name="WTRTemerario"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Sandy Mitchell (racing driver)|Sandy Mitchell]]<ref name="WTRTemerario"/>
+| TBC
+|-
+| rowspan="8" | {{flagicon|USA}} [[Winward Racing]]<ref name="AMGRolex24"/><ref name="WinwardTitleDefence">{{cite news|url=https://www.imsa.com/news/2026/09/23/winward-racing-returns-its-championship-winning-mercedes-amg-gtd-lineup-for-2027/|title=Winward Racing Returns its Championship-Winning Mercedes-AMG GTD Lineup for 2027|website=IMSA.com|date=September 23, 2026|access-date=September 23, 2026}}</ref>
+| rowspan="8" | [[Mercedes-AMG GT3 Evo]]
+| rowspan="8" | [[Mercedes-Benz M156 engine#M159|Mercedes-AMG M159]] 6.2&nbsp;L V8
+| rowspan="4" align="center" | 48
+| {{flagicon|NLD}} {{tooltip|"[[Daan Arrow]]"|Daan Pijl}}<ref name="AMGRolex24"/>
+| TBC
+|-
+| {{flagicon|DEU}} [[Marvin Dienst]]<ref name="AMGRolex24"/>
+| TBC
+|-
+| {{flagicon|DEU}} [[Luca Stolz]]<ref name="AMGRolex24"/>
+| TBC
+|-
+| {{flagicon|USA}} Bryce Ward<ref name="AMGRolex24"/>
+| TBC
+|-
+| rowspan="4" align="center" | 57
+| {{flagicon|AUT}} [[Lucas Auer]]<ref name="AMGRolex24"/>
+| TBC
+|-
+| {{flagicon|NLD}} [[Indy Dontje]]<ref name="AMGRolex24"/>
+| TBC
+|-
+| {{flagicon|CHE}} [[Philip Ellis (racing driver)|Philip Ellis]]<ref name="WinwardTitleDefence"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Russell Ward (racing driver)|Russell Ward]]<ref name="WinwardTitleDefence"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|ITA}} [[AF Corse|AF Corse USA]]<ref name="AFCorseFerrari"/>
+| rowspan="4" | [[Ferrari 296#296 GT3 Evo|Ferrari 296 GT3 Evo]]
+| rowspan="4" | [[Ferrari F163 engine|Ferrari F163CE]] 3.0&nbsp;L Turbo V6
+| rowspan="4" align="center" | 50
+| {{flagicon|MCO}} [[Arthur Leclerc]]<ref name="AFCorseFerrari"/>
+| TBC
+|-
+| {{flagicon|DNK}} [[Nicklas Nielsen]]<ref name="AFCorseFerrari"/>
+| TBC
+|-
+|nowrap| {{flagicon|ARG}} Matías Pérez Companc<ref name="AFCorseFerrari"/>
+| TBC
+|-
+| {{flagicon|FRA}} [[Lilou Wadoux]]<ref name="AFCorseFerrari"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} [[Rahal Letterman Lanigan Racing|RLL Team McLaren]]<ref name="61EntriesDAY"/>
+| rowspan="4" | [[McLaren 720S#720S GT3 Evo|McLaren 720S GT3 Evo]]
+| rowspan="4" | [[McLaren]] [[McLaren M840T engine|M840T]] 4.0&nbsp;L Turbo V8
+| rowspan="4" align="center" | 59
+| {{flagicon|USA}} [[Max Esterson]]<ref name="61EntriesDAY"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} [[Gradient Racing]]<ref name="GradientFord">{{cite news|url=https://sportscar365.com/imsa/iwsc/gradient-confirms-endurance-cup-lineup/|title=Gradient Confirms Endurance Cup Lineup With Mustang GT3|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=December 7, 2026|access-date=December 7, 2026}}</ref>
+| rowspan="4" | [[Ford Mustang GT3 Evo]]
+| rowspan="4" | [[Ford Modular engine#Coyote|Ford Coyote]] 5.4&nbsp;L V8
+| rowspan="4" align="center" | 66
+| {{flagicon|USA}} [[Jenson Altzman]]<ref name="GradientFord"/>
+| TBC
+|-
+| {{flagicon|GBR}} Till Bechtolsheimer<ref name="GradientFord"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Joey Hand]]<ref name="GradientFord"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="4" | {{flagicon|GBR}} [[Optimum Motorsport|Inception Racing]]<ref name="InceptionCorvette">{{cite web|url=https://www.motorsport.com/imsa/news/inception-racing-switches-to-corvette-for-2027-imsa-gtd-season/10867028/|title=Inception Racing switches to Corvette for 2027 IMSA GTD season|website=[[Motorsport.com]]|publisher=[[Motorsport Network]]|last=Barnes|first=Joey|date=22 October 2026|access-date=22 October 2026}}</ref>
+| rowspan="4" | [[Chevrolet Corvette Z06 GT3.R Evo]]<ref name="ChevyCorvetteZO6Evo"/>
+| rowspan="4" | [[Chevrolet Gemini small-block engine#LT6|Chevrolet LT6.R]] 5.5&nbsp;L V8
+| rowspan="4" align="center" | 70
+| {{flagicon|GBR}} [[Ben Green (racing driver)|Ben Green]]<ref name="InceptionDaytonaGreen">{{Cite web|url=https://www.dailysportscar.com/2026/11/26/ben-green-completes-inception-racing-corvette-crew-for-rolex-24.html|title=Ben Green Completes Inception Racing Corvette Crew For Rolex 24|website=Dailysportscar|last=Goodwin|first=Graham|date=November 26, 2026|access-date=November 26, 2026}}</ref>
+| TBC
+|-
+| {{flagicon|USA}} [[Brendan Iribe]]<ref name="InceptionCorvette"/>
+| TBC
+|-
+| {{flagicon|GBR}} [[Ollie Millroy]]<ref name="InceptionCorvette"/>
+| TBC
+|-
+| {{flagicon|DNK}} [[Frederik Schandorff]]<ref name="InceptionCorvette"/>
+| TBC
+|-
+| rowspan="8" | {{flagicon|USA}} [[Wright Motorsports]]<ref name="Wright120">{{cite web|url=https://sportscar365.com/imsa/iwsc/sargent-steps-up-to-full-season-campaign-with-wright/|title=Sargent Steps Up to Full Season Campaign With Wright|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=November 11, 2026|access-date=November 11, 2026}}</ref><ref name="Wright72">{{cite web|url=https://www.dailysportscar.com/2026/11/19/wright-motorsports-adds-second-gtd-porsche-for-michelin-endurance-cup.html|title=Wright Motorsports Adds Second GTD Porsche For Michelin Endurance Cup|website=Dailysportscar|last=O'Connell|first=RJ|date=November 19, 2026|access-date=November 19, 2026}}</ref>
+| rowspan="8" | [[Porsche 911 GT3 R (992.2)]]
+| rowspan="8" | [[Porsche flat-six engine|Porsche M97/80]] 4.2&nbsp;L Flat-6
+| rowspan="4" align="center" | 72
+| {{flagicon|AUT}} [[Klaus Bachler]]<ref name="WrightExtras">{{cite web|url=https://racer.com/2026/12/07/wright-motorsports-adds-porsche-quartet-to-imsa-line-up|title=Wright Motorsports adds Porsche quartet to IMSA line-up|website=[[Racer (magazine)|RACER.com]]|last=O'Connell|first=RJ|date=December 7, 2026|access-date=December 7, 2026}}</ref>
+| TBC
+|-
+| {{flagicon|USA}} Dave Musial Jr.<ref name="Wright72"/>
+| TBC
+|-
+| {{flagicon|NLD}} [[Flynt Schuring]]<ref name="WrightExtras"/>
+| TBC
+|-
+| {{flagicon|NZL}} [[Ryan Yardley]]<ref name="Wright72"/>
+| TBC
+|-
+| rowspan="4" align="center" | 120
+| {{flagicon|USA}} Adam Adelson<ref name="Wright120"/>
+| TBC
+|-
+| {{flagicon|FRA}} [[Dorian Boccolacci]]<ref name="WrightExtras"/>
+| TBC
+|-
+| {{flagicon|DNK}} [[Bastian Buus]]<ref name="WrightExtras"/>
+| TBC
+|-
+| {{flagicon|AUS}} [[Tom Sargent (racing driver)|Tom Sargent]]<ref name="Wright120"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|SMR}} Tsunami RT<ref name="TsunamiPorsche">{{cite web|url=https://www.motorsport.com/imsa/news/tsunami-rt-announces-2027-imsa-michelin-endurance-cup-entry-in-gtd/10877265/|title=Tsunami RT announces 2027 IMSA Michelin Endurance Cup entry in GTD|website=[[Motorsport.com]]|publisher=[[Motorsport Network]]|last=Barnes|first=Joey|date=November 23, 2026|access-date=November 23, 2026}}</ref>
+| rowspan="4" | [[Porsche 911 GT3 R (992.2)]]
+| rowspan="4" | [[Porsche flat-six engine|Porsche M97/80]] 4.2&nbsp;L Flat-6
+| rowspan="4" align="center" | 79
+| {{flagicon|ITA}} [[Fabio Babini]]<ref name="TsunamiPorsche"/>
+| TBC
+|-
+| {{flagicon|ITA}} [[Matteo Cressoni]]<ref name="TsunamiPorsche"/>
+| TBC
+|-
+| {{flagicon|CHE}} [[Alex Fontana]]<ref name="TsunamiPorsche"/>
+| TBC
+|-
+| {{flagicon|ITA}} Johannes Zelger<ref name="TsunamiPorsche"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} Lone Star Racing<ref name="LoneStarMerc">{{Cite web|url=https://www.dailysportscar.com/2026/11/03/lone-star-racing-announces-full-season-imsa-programme-for-2027.html|title=Lone Star Racing Announces Full-Season IMSA Programme For 2027|website=Dailysportscar|last=O'Connell|first=RJ|date=November 3, 2026|access-date=November 4, 2026}}</ref><ref name="AMGRolex24"/>
+| rowspan="4" | [[Mercedes-AMG GT3 Evo]]
+| rowspan="4" | [[Mercedes-Benz M156 engine#M159|Mercedes-AMG M159]] 6.2&nbsp;L V8
+| rowspan="4" align="center" | 80
+| {{flagicon|EST}} [[Ralf Aron]]<ref name="AMGRolex24"/>
+| TBC
+|-
+| {{flagicon|ESP}} [[Rafael Durán (racing driver)|Rafael Durán]]<ref name="AMGRolex24"/>
+| TBC
+|-
+| {{flagicon|NLD}} [[Lin Hodenius]]<ref name="LoneStarMerc"/>
+| TBC
+|-
+| {{flagicon|IRL}} [[James Roe (racing driver)|James Roe]]<ref name="LoneStarMerc"/>
+| TBC
+|-
+| rowspan="4" | {{flagicon|USA}} [[Turner Motorsport]]<ref name="TurnerBMW27">{{cite web|url=https://sportscar365.com/imsa/iwsc/walker-return-to-turner-for-full-season-gtd-effort-with-foley/|title=Walker Return to Turner for Full Season GTD Effort With Foley|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=November 10, 2026|access-date=November 10, 2026}}</ref>
+| rowspan="4" | [[BMW M4 GT3 Evo]]
+| rowspan="4" | [[BMW B58#S58|BMW P58]] 3.0&nbsp;L Turbo I6
+| rowspan="4" align="center" | 96
+| {{flagicon|USA}} [[Robby Foley]]<ref name="TurnerBMW27"/>
+| TBC
+|-
+| {{flagicon|USA}} [[Jake Walker (racing driver)|Jake Walker]]<ref name="TurnerBMW27"/>
+| TBC
+|-
+| {{flagicon|DEU}} [[Jens Klingmann]]<ref name="KlingmannBMWGT3">{{cite web|url=https://newsroom.bmwgroup.com/global/2027-bmw-m-motorsport-gt3-line-ups/|title=2027 BMW M Motorsport GT3 Lineups|website=[[BMW Group]] Newsroom|last=Schwab|first=Andrea|date=December 4, 2026|access-date=December 4, 2026}}</ref>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="4" | {{flagicon|LTU}} [[Manthey Racing|Manthey]] [[Pure Rxcing]]<ref name="MantheyPorsches"/>
+| rowspan="4" | [[Porsche 911 GT3 R (992.2)]]
+| rowspan="4" | [[Porsche flat-six engine|Porsche M97/80]] 4.2&nbsp;L Flat-6
+| rowspan="4" align="center" | 912
+| {{flagicon|KNA}} [[Alex Malykhin]]<ref name="MantheyPorsches"/>
+| TBC
+|-
+| {{flagicon|DEU}} [[Sven Müller (racing driver)|Sven Müller]]<ref name="MantheyPorsches"/>
+| TBC
+|-
+| {{flagicon|DNK}} [[Mikkel O. Pedersen]]<ref name="MantheyPorsches"/>
+| TBC
+|-
+| {{flagicon|DEU}} [[Joel Sturm]]<ref name="MantheyPorsches"/>
+| TBC
+|}
+
+== See also ==
+* [[2027 FIA World Endurance Championship]]
+* [[2027 European Le Mans Series]]
+* [[2026–27 Asian Le Mans Series]]
+
+== References ==
+{{reflist}}
+
+==External links==
+*{{Official website|https://www.imsa.com/}}
+
+{{IMSA GT Championships}}
+
+[[Category:2027 WeatherTech SportsCar Championship season| ]]
+[[Category:WeatherTech SportsCar Championship seasons]]
+[[Category:2027 in American motorsport|IMSA SportsCar Championship]]
+[[Category:Scheduled motorsport seasons|IMSA SportsCar Championship]]

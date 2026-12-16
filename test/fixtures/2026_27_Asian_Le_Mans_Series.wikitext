@@ -1,0 +1,2699 @@
+{{Short description|Sports car racing series}}
+{{Use dmy dates|date=March 2026}}
+{{Motorsport season|series=Asian Le Mans Series|year=2026–27|previous=2025–26|next=2027–28|footer=<small>Support series:</small><br />[[2026–27 Asian Le Mans Cup|Asian Le Mans Cup]]}}
+
+The '''2026–27 Asian Le Mans Series''', also branded as the '''Winter Le Mans Series''',<ref name="calendar">{{cite web|url=https://www.asianlemansseries.com/en/news/asian-le-mans-series-2026-2027-an-exceptional-european-season/13703|title=Asian Le Mans Series 2026–2027: An Exceptional European Season|website=Asian Le Mans Series|publisher=[[Automobile Club de l'Ouest]]|date=3 August 2026|access-date=3 August 2026}}</ref> will be the fifteenth season of the [[Automobile Club de l'Ouest]]'s Asian Le Mans Series. It is the fourth [[24 Hours of Le Mans]]-based series created by the ACO, following the [[American Le Mans Series]] (since merged with the [[Rolex Sports Car Series]] to form the [[IMSA SportsCar Championship]]), the [[European Le Mans Series]] and the [[FIA World Endurance Championship]]. 
+
+Due to the geopolitical impact of the [[2026 Iran war|Iran war]] in Asia, the series exceptionally shifted its calendar to [[Europe]]. The six-event season will begin at [[Circuit Paul Ricard]] in France on 14 November 2026 and conclude at the [[Algarve International Circuit]] in Portugal on 21 February 2027.<ref name="calendar"/><ref name="EuropeShift"/> It marked the debut of the Hypercar ([[Le Mans Hypercar|LMH]] and [[LMDh]]) class in the series, reserved for [[Pro-Am]] entries only,<ref name="AsianHypercar">{{cite web|url=https://www.dailysportscar.com/2025/06/13/pro-am-hypercar-entries-to-be-accepted-for-2026-2027-asian-le-mans-series.html|title=Pro-Am Privateer Hypercar Entries To Be Accepted For 2026/2027 Asian Le Mans Series|website=Dailysportscar|last=Goodwin|first=Graham|date=13 June 2025|access-date=13 June 2025}}</ref><ref name="AsianHYLineupRules">{{cite web|url=https://sportscar365.com/lemans/asian-lms/hypercar-driver-lineup-rules-to-mirror-lmp2-pro-am/|title=Hypercar Driver Lineup Rules to Mirror LMP2 Pro-Am|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=8 July 2026|access-date=8 July 2026}}</ref> with LMP3 dropped and accommodated in a new support series called the [[Asian Le Mans Cup]].<ref name="AsLMSCup">{{cite web|url=https://www.dailysportscar.com/2026/06/12/new-home-for-lmp3-in-asia-confirmed.html|title=New Home For LMP3 In Asia Confirmed|website=Dailysportscar|last=Goodwin|first=Graham|date=12 June 2026|access-date=12 June 2026}}</ref>
+
+== Calendar ==
+After months of uncertainty around the geopolitical impact of the [[2026 Iran war]],<ref name="HoldingPattern">{{cite web|url=https://sportscar365.com/lemans/asian-lms/teams-in-holding-pattern-for-2026-27-asian-lms-calendar/|title=Teams in Holding Pattern for 2026-27 Asian LMS Calendar|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=21 April 2026|access-date=3 August 2026}}</ref> the calendar for the 2026–27 season was announced by the [[Automobile Club de l'Ouest]] on 3 August 2026.<ref name="calendar"/> The ongoing conflict in the Middle East prevented a return to [[Yas Marina Circuit|Abu Dhabi]] and [[Dubai Autodrome|Dubai]], and backup plans involving [[Sepang International Circuit|Sepang]] and [[Buriram International Circuit|Buriram]] fell foul of existing circuit bookings and logistical costs. Instead, the series will be held entirely at European venues for the first time. It will comprise six four-hour length races, run at [[Circuit Paul Ricard|Paul Ricard]], [[Circuito de Jerez|Jerez]] and [[Algarve International Circuit|Portimão]]. The [[2026–27 Asian Le Mans Cup|Asian Le Mans Cup]] support series will make its debut, supporting every round.<ref name="EuropeShift">{{cite web|url=https://www.dailysportscar.com/2026/08/03/asian-le-mans-series-shifts-calendar-to-europe.html|title=Asian Le Mans Series Shifts Calendar To Europe|website=Dailysportscar|last1=Goodwin|first1=Graham|last2=Kilbey|first2=Stephen|date=3 August 2026|access-date=3 August 2026}}</ref>
+
+{| class="wikitable" style="font-size: 85%;" 
+!Rnd
+!Race
+!Circuit
+!Location
+!Date
+!Supporting Events
+|-
+! 1
+| rowspan="2" | [[4 Hours of Le Castellet|4 Hours of Le Castellet by ALMS]]
+| rowspan="2" | {{flagicon|FRA}} [[Circuit Paul Ricard]]
+| rowspan="2" | [[Le Castellet, Var|Le Castellet]], [[Var (department)|Var]], [[France]]
+| 14 November 2026
+| rowspan="6" | ''[[2026–27 Asian Le Mans Cup|Asian Le Mans Cup]]''
+|-
+! 2
+| 15 November 2026
+|-
+! 3
+| rowspan="2" | [[4 Hours of Jerez]]
+| rowspan="2" | {{flagicon|ESP}} [[Circuito de Jerez]]
+| rowspan="2" | [[Jerez de la Frontera]], [[Andalusia]], [[Spain]]
+| 16 January 2027
+|-
+! 4
+| 17 January 2027
+|-
+! 5
+| rowspan="2" | [[4 Hours of Portimão]]
+| rowspan="2" | {{flagicon|PRT}} [[Algarve International Circuit]]
+| rowspan="2" | [[Portimão]], [[Algarve]], [[Portugal]]
+| 20 February 2027
+|-
+! 6
+| 21 February 2027
+|-
+!colspan=6| Map of circuit locations
+|-
+|colspan=6| {{location map+ |float=center |Europe |width=400 |caption= |places=
+{{location map~ |Europe |lat=43.250556 |long=5.791667 |label='''[[Circuit Paul Ricard|Le Castellet]]''' |position=left}}
+{{location map~ |Europe |lat=36.708333 |long=-6.034167 |label='''[[Circuito de Jerez|Jerez]]''' |position=bottom}}
+{{location map~ |Europe |lat=37.231944 |long=-8.631944 |label='''[[Algarve International Circuit|Portimão]]''' |position=right}}
+}}
+|}
+
+== Entry list ==
+=== Hypercar ===
+
+{|class="wikitable" style="font-size:85%;"
+! Entrant/Team
+! Car
+! Engine
+! Hybrid
+! {{Tooltip|No.|Car number}}
+! Drivers
+! Rounds
+|-
+| rowspan="3" nowrap| {{flagicon|ITA}} [[AF Corse|Cetilar Racing]]<ref name="FerrariAsLMS">{{cite news|url=https://www.dailysportscar.com/2026/03/02/ferrari-confirm-hypercar-effort-in-asian-le-mans-series.html|title=Ferrari Confirm Hypercar Effort In Asian Le Mans Series|website=Dailysportscar|last=Goodwin|first=Graham|date=2 March 2026|access-date=2 March 2026}}</ref><ref name="FerrariHypercarLineups">{{cite web|url=https://www.asianlemansseries.com/en/news/team-news-af-corse-and-cetilar-racing-in-the-asian-le-mans-series-with-the-ferrari-499p/13831|title=AF Corse and Cetilar Racing in the ALMS with the Ferrari 499P|website=Asian Le Mans Series|publisher=[[Automobile Club de l'Ouest]]|date=29 September 2026|access-date=29 September 2026}}</ref>
+| rowspan="6" nowrap| [[Ferrari 499P]]
+| rowspan="6" nowrap| [[Ferrari]] [[Ferrari F163 engine|F163CG]] 3.0 L Turbo V6
+| rowspan="6" align="center" | Hybrid
+| rowspan="3" align="center" | 47
+| {{flagicon|ITA}} [[Antonio Fuoco]]<ref name="FerrariHypercarLineups"/>
+| 1–2
+|-
+| {{flagicon|ITA}} [[Nicola Lacorte]]<ref name="FerrariHypercarLineups"/>
+| 1–2
+|-
+| {{flagicon|ITA}} [[Roberto Lacorte]]<ref name="HypercarJeopardy">{{cite web|url=https://sportscar365.com/lemans/asian-lms/asian-hypercar-class-in-jeopardy/|title=Asian Hypercar Class in Jeopardy for 2026-27 Season|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=17 September 2026|access-date=18 September 2026}}</ref>
+| 1–2
+|-
+| rowspan="3" | {{flagicon|ITA}} [[AF Corse]]<ref name="FerrariAsLMS"/><ref name="FerrariHypercarLineups"/>
+| rowspan="3" align="center" | 90
+| {{flagicon|DNK}} [[Nicklas Nielsen]]<ref name="FerrariHypercarLineups"/>
+| 1–2
+|-
+|nowrap| {{flagicon|ARG}} [[Luis Pérez Companc]]<ref name="FerrariHypercarLineups"/>
+| 1–2
+|-
+| {{flagicon|CHN}} [[Yifei Ye]]<ref name="FerrariHypercarLineups"/>
+| 1–2
+|}
+
+==== Notes ====
+* Gentleman driver [[François Perrodo]] was in talks to race a third [[Ferrari 499P]] for [[AF Corse]].<ref>{{cite web|url=https://www.endurance-info.com/auto/article/120399-francois-perrodo-lorgne-sur-la-categorie-hypercar-avec-ferrari|title=François Perrodo lorgne sur la catégorie Hypercar avec Ferrari|website=Endurance-Info|language=fr|last=Mercier|first=Laurent|date=5 June 2026|access-date=9 June 2026}}</ref><ref name="DSCUpdate">{{cite web|url=https://www.dailysportscar.com/2026/09/30/asian-le-mans-pro-am-hypercar-how-many-and-why.html|title=Asian Le Mans Pro-Am Hypercar – How Many – And Why?|website=Dailysportscar|last=Goodwin|first=Graham|date=30 September 2026|access-date=30 September 2026}}</ref> He later told ''Sportscar365'' that he would not enter if the series moved to Europe.<ref name="HypercarJeopardy"/>
+* In November 2025, [[Bob Berridge]]'s BBM Sport became the first team to commit to the Asian Le Mans Series' Hypercar class.<ref>{{cite web|url=https://sportscar365.com/lemans/asian-lms/bbm-sport-planning-hypercar-effort-with-wingless-peugeot-9x8/|title=BBM Sport Planning Wingless Peugeot 9X8 Hypercar Effort|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=8 November 2025|access-date=30 September 2025}}</ref> The team, which already run old [[Peugeot Sport|Peugeot]] LMP1 cars in [[historic motorsport|historic racing]], purchased three 2023-spec wingless [[Peugeot 9X8]], two 2024-spec 9X8, and named [[Kriton Lendoudis]] as a driver.<ref name="BBMSportPeugeot">{{Cite news|url=https://sportscar365.com/lemans/asian-lms/bbm-takes-delivery-of-wingless-peugeot-9x8s/|title=BBM Takes Delivery of Wingless Peugeot 9X8s|website=Sportscar365|publisher=John Dagys Media|last=Euwema|first=Davey|date=28 November 2025|access-date=28 November 2025}}</ref><ref>{{cite web|url=https://www.dailysportscar.com/2025/12/04/bbm-sports-bob-berridge-peugeot-hypercars-to-asian-le-mans.html|title=BBM Sport's Bob Berridge, Peugeot Hypercars To Asian Le Mans|website=Dailysportscar|last=Goodwin|first=Graham|date=4 December 2025|access-date=30 September 2026}}</ref> A full-season entry was eventually ruled out.<ref name="HypercarJeopardy"/><ref name="DSCUpdate"/>
+* Former WEC privateers [[Scuderia Cameron Glickenhaus|Glickenhaus]], [[Isotta Fraschini]] and [[ByKolles Racing|Vanwall]] all targeted or evaluated programmes.<ref name="DSCUpdate"/><ref>{{cite web|url=https://www.dailysportscar.com/2025/12/11/vanwall-suggest-return-to-wec-targeted-via-asian-le-mans-series.html|title=Vanwall Suggest Return To WEC Targeted Via Asian Le Mans|website=Dailysportscar|last=Goodwin|first=Graham|date=11 December 2025|access-date=9 January 2026}}</ref><ref name="VanwallHYReturn">{{Cite news|url=https://sportscar365.com/lemans/asian-lms/vanwall-planning-2026-27-asian-effort-with-upgraded-hypercar/|title=Vanwall Planning 2026-27 Asian Effort With Upgraded Hypercar|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=11 December 2025|access-date=11 December 2025}}</ref> In June 2026, Danish team [[High Class Racing]] partnered with Isotta Fraschini to resurrect the [[Isotta Fraschini Tipo 6 LMH-C|Tipo 6 LMH-C]], and tested in Europe.<ref name="HighClassIsotta">{{cite news|url=https://www.dailysportscar.com/2026/06/09/high-class-racing-to-resurrect-isotta-fraschini-hypercar-programme.html|title=High Class Racing To Resurrect Isotta Fraschini Hypercar Programme|website=Dailysportscar|last=Kilbey|first=Stephen|date=9 June 2026|access-date=9 June 2026}}</ref><ref>{{cite web|url=https://www.autohebdo.fr/actualites/endurance/high-class-racing-va-developper-lisotta-fraschini-tipo-6-lmh.html|title=High Class Racing va développer l'Isotta Fraschini Tipo 6 LMH|website=AutoHebdo|language=fr|last=Duforest|first=Michaël|date=9 June 2026|access-date=30 September 2026}}</ref> In light of the low predicted turnout for the class, the effort was dropped.<ref name="DSCUpdate"/>
+* In March 2026, [[Porsche]] confirmed expectations of up to four [[Porsche 963]] in the series.<ref>{{cite web|url=https://sportscar365.com/lemans/asian-lms/porsche-projecting-possibility-of-two-to-four-963s-for-asia/|title=Porsche Projecting Possibility of "Two to Four" 963s for Asia"|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=23 March 2026|access-date=13 May 2026}}</ref> Former WEC client [[Proton Competition]] stated that it would supply customers with Hypercar efforts should there be interest.<ref name="HoldingPattern"/> [[JDC–Miller MotorSports]] showed early interest, but opted to focus on IMSA.<ref name="JDC–MillerPorsche">{{Cite news|url=https://sportscar365.com/lemans/asian-lms/jdc-miller-evaluating-asian-hypercar-program-with-porsche/|title=JDC-Miller Evaluating Asian Hypercar Program With Porsche|website=Sportscar365|publisher=John Dagys Media|last=Euwema|first=Davey|date=24 June 2025|access-date=24 June 2025}}</ref><ref name="DSCUpdate"/> Reigning LMP2 champion [[Algarve Pro Racing]] plotted an effort of one or two Porsche 963,<ref>{{cite web|url=https://sportscar365.com/lemans/asian-lms/algarve-pro-pushing-hard-for-porsche-hypercar-effort/|title=Algarve Pro "Pushing Hard" for Porsche Hypercar Effort|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=13 April 2026|access-date=13 April 2026}}</ref> but later delayed its plans, citing the risk of running Bronze-rated drivers in the European winter.<ref>{{cite web|url=https://sportscar365.com/lemans/asian-lms/algarve-pro-delays-asian-porsche-hypercar-program/|title=APR Delays Asian Porsche Hypercar Program|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=21 September 2026|access-date=21 September 2026}}</ref>
+* In May 2026, [[HRC US]] president David Salters confirmed ongoing discussions with multiple teams for a potential [[Acura ARX-06]] programme.<ref>{{cite web|url=https://sportscar365.com/lemans/asian-lms/asian-program-for-acura-arx-06-highly-possible/|title=Asian Customer Program for Acura ARX-06 "Highly Possible"|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=1 May 2026|access-date=1 May 2026}}</ref> The project was unsuccessful.<ref name="DSCUpdate"/>
+* In October 2026, [[Lamborghini]] confirmed several inquiries had been made regarding the availability of the [[Lamborghini SC63|SC63]].<ref>{{cite web|url=https://www.dailysportscar.com/2026/10/09/lamborghini-targeting-wec-elms-return.html/|title=Lamborghini Targeting WEC, ELMS Return|website=Dailysportscar|last=Kilbey|first=Stephen|date=9 October 2026|access-date=9 October 2026}}</ref>
+
+===LMP2===
+All cars in the [[Le Mans Prototype#LMP2|LMP2]] class use the [[Gibson GK428]] [[V8 engine]] and [[Michelin]] tyres.
+
+{| class="wikitable" style="font-size: 85%"
+|-
+! Entrant/Team
+! Car
+! {{Tooltip|No.|Car number}}
+! Drivers
+! Rounds
+|-
+| rowspan="6" | {{flagicon|GBR}} [[United Autosports]]<ref name="47EntriesAsLMS"/><ref name="46EntriesLEC">{{cite web|url=https://www.dailysportscar.com/2026/11/02/46-car-entry-for-asian-le-mans-opener-almost-complete.html|title=46-Car Entry For Asian Le Mans Opener Almost Complete|website=Dailysportscar|last=Wane|first=Ewan|date=2 November 2026|access-date=2 November 2026}}</ref>
+| rowspan="6" | [[Oreca 07]]
+| rowspan="3" align="center" | 2
+| {{flagicon|CAN}} Phil Fayer<ref name="United2">{{cite web|url=https://www.asianlemansseries.com/en/news/team-news-united-autosports-imsa-trio-confirmed-as-2026-27-asian-le-mans-series-lmp2-entry/13846|title=TEAM NEWS: United Autosports IMSA Trio confirmed as 2026/27 Asian Le Mans Series LMP2 entry|website=Asian Le Mans Series|publisher=[[Automobile Club de l'Ouest]]|date=7 October 2026|access-date=21 October 2026}}</ref>
+| 1–2
+|-
+| {{flagicon|DNK}} [[Mikkel Jensen (racing driver)|Mikkel Jensen]]<ref name="United2"/>
+| 1–2
+|-
+| {{flagicon|NZL}} [[Hunter McElrea]]<ref name="United2"/>
+| 1–2
+|-
+| rowspan="3" align="center" | 22
+| {{flagicon|MEX}} [[Ian Aguilera]]<ref name="United22">{{cite web|url=https://sportscar365.com/lemans/asian-lms/indycar-racer-robb-to-make-sports-car-bow-with-united-autosports/|title=IndyCar Driver Robb To Make Sports Car Debut With United|website=Sportscar365|publisher=John Dagys Media|last=Lickorish|first=Stephen|date=28 October 2026|access-date=28 October 2026}}</ref>
+| 1–2
+|-
+| {{flagicon|USA}} [[Sting Ray Robb]]<ref name="United22"/>
+| 1–2
+|-
+| {{flagicon|ITA}} [[Giorgio Roda]]<ref name="United22"/>
+| 1–2
+|-
+| rowspan="3" | {{flagicon|LUX}} [[DKR Engineering]]<ref name="47EntriesAsLMS">{{cite web|url=https://www.dailysportscar.com/2026/10/01/capacity-47-car-grid-for-2026-2027-asian-lms.html|title=Capacity 47 Car Grid For 2026/ 2027 Asian LMS|website=Dailysportscar|last=Goodwin|first=Graham|date=1 October 2026|access-date=1 October 2026}}</ref>
+| rowspan="3" nowrap| [[Oreca 07]]
+| rowspan="3" align="center" | 3
+| {{flagicon|DEU}} [[Laurents Hörr]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|DEU}} [[Hugo Schwarze]]<ref name="PaulRicardUpdates">{{cite web|url=https://sportscar365.com/lemans/asian-lms/martins-set-for-lmp2-debut-as-paul-ricard-entry-finalized/|title=Martins Set for LMP2 Debut as Paul Ricard Entry Finalized|website=Sportscar365|publisher=John Dagys Media|last=Klein|first=Jamie|date=November 11, 2026|access-date=November 11, 2026}}</ref>
+| 1–2
+|-
+| {{flagicon|BEL}} [[Tom Van Rompuy]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| rowspan="3" nowrap| {{flagicon|USA}} [[CrowdStrike]] Racing by [[Algarve Pro Racing|APR]]<ref name="47EntriesAsLMS"/>
+| rowspan="9" | [[Oreca 07]]
+| rowspan="3" align="center" | 4
+| {{flagicon|CHE}} [[Louis Delétraz]]<ref name="EIUpdate">{{cite web|url=https://www.endurance-info.com/auto/article/121881-un-point-sur-les-equipages-deja-boucles|title=Un point sur les équipages déjà bouclés|website=Endurance-Info|language=fr|date=30 October 2026|access-date=30 October 2026}}</ref>
+| 1–2
+|-
+| {{flagicon|DEU}} [[Laurin Heinrich]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|USA}} [[George Kurtz]]<ref name="47EntriesAsLMS"/>
+| 1–2
+|-
+| rowspan="6" | {{flagicon|PRT}} [[Algarve Pro Racing]]<ref name="47EntriesAsLMS"/><ref name="HoldingPattern"/>
+| rowspan="3" align="center" | 20
+| {{flagicon|DNK}} [[Theodor Jensen]]<ref name="APR20Lineup">{{cite web|url=https://www.dailysportscar.com/2026/10/30/algarve-pro-racing-reveals-all-new-crew-for-20-oreca.html|title=Algarve Pro Racing Reveals All-New Crew For #20 ORECA Ahead Of Asian LMS|website=Dailysportscar|last=Wane|first=Ewan|date=30 October 2026|access-date=30 October 2026}}</ref>
+| 1–2
+|-
+| {{flagicon|DNK}} [[Jens Reno Møller]]<ref name="APR20Lineup"/>
+| 1–2
+|-
+| {{flagicon|AUT}} [[Charlie Wurz]]<ref name="APR20Lineup"/>
+| 1–2
+|-
+| rowspan="3" align="center" | 25
+| {{flagicon|DNK}} [[Malthe Jakobsen]]<ref name="APR25Lineup">{{cite web|url=https://sportscar365.com/lemans/asian-lms/aprs-elms-pro-am-title-winning-trio-to-continue-in-asian-campaign/|title=APR's ELMS LMP2 Pro-Am Title Trio to Continue in Asian Effort|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=26 October 2026|access-date=26 October 2026}}</ref>
+| 1–2
+|-
+| {{flagicon|DNK}} [[Michael Jensen (racing driver)|Michael Jensen]]<ref name="APR25Lineup"/>
+| 1–2
+|-
+| {{flagicon|ITA}} [[Enzo Trulli]]<ref name="APR25Lineup"/>
+| 1–2
+|-
+| rowspan="6" | {{flagicon|DEU}} [[Proton Competition]]<ref name="47EntriesAsLMS"/>
+| rowspan="6" | [[Oreca 07]]
+| rowspan="3" align="center" | 11
+| {{flagicon|GRC}} Georgios Kolovos<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|FRA}} [[Victor Martins]]<ref name="PaulRicardUpdates"/>
+| 1–2
+|-
+| {{flagicon|FRA}} [[Charles Milesi]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| rowspan="3" align="center" | 66
+| {{flagicon|AUT}} [[Horst Felbermayr Jr.]]<ref name="47EntriesAsLMS"/>
+| 1–2
+|-
+|nowrap| {{flagicon|AUT}} [[Horst Felix Felbermayr]]<ref name="47EntriesAsLMS"/>
+| 1–2
+|-
+| {{flagicon|AUT}} [[Ferdinand Habsburg (racing driver)|Ferdinand Habsburg]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| rowspan="3" | {{flagicon|POL}} Team Virage<ref name="47EntriesAsLMS"/>
+| rowspan="3" | [[Oreca 07]]
+| rowspan="3" align="center" | 16
+| {{flagicon|IRL}} [[Jonathan Browne (racing driver)|Jonathan Browne]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|ALG}} [[Leo Robinson (racing driver)|Leo Robinson]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|POL}} Jacek Zielonka<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| rowspan="3" | {{flagicon|GBR}} [[Nielsen Racing]]<ref name="47EntriesAsLMS"/>
+| rowspan="3" | [[Oreca 07]]
+| rowspan="3" align="center" | 24
+| {{flagicon|USA}} [[Max Garcia (racing driver)|Max Garcia]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|USA}} [[Scott Huffaker]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|USA}} [[Steven Thomas (racing driver)|Steven Thomas]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| rowspan="3" | {{flagicon|FRA}} [[Duqueine Team]]<ref name="47EntriesAsLMS"/>
+| rowspan="3" | [[Oreca 07]]
+| rowspan="3" align="center" | 30
+| {{flagicon|AUS}} [[Gianmarco Pradel]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|SWE}} [[August Raber]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|EST}} [[Antti Rammo]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| rowspan="6" | {{flagicon|POL}} [[Inter Europol Competition]]<ref name="InterEuropolLMP2">{{cite web|url=https://www.endurance-info.com/auto/article/121973-kratz-et-comeau-dernieres-recrues-chez-inter-europol-competition|title=Kratz et Comeau dernières recrues chez Inter Europol Competition|website=Endurance-Info|language=fr|date=9 November 2026|access-date=9 November 2026}}</ref>
+| rowspan="6" | [[Oreca 07]]
+| rowspan="3" align="center" | 34
+| {{flagicon|CAN}} Antoine Comeau<ref name="InterEuropolLMP2"/>
+| 1–2
+|-
+| {{flagicon|USA}} [[Bijoy Garg]]<ref name="InterEuropolLMP2"/>
+| 1–2
+|-
+| {{flagicon|NLD}} [[Niels Koolen]]<ref name="InterEuropolLMP2"/>
+| 1–2
+|-
+| rowspan="3" align="center" | 43
+| {{flagicon|DEU}} [[Torsten Kratz]]<ref name="InterEuropolLMP2"/>
+| 1–2
+|-
+| {{flagicon|GBR}} [[Cian Shields]]<ref name="InterEuropolLMP2"/>
+| 1–2
+|-
+| {{flagicon|GBR}} [[Nick Yelloly]]<ref name="InterEuropolLMP2"/>
+| 1–2
+|-
+| rowspan="3" | {{flagicon|CHE}} [[CLX Motorsport]]<ref name="47EntriesAsLMS"/><ref name="VaxivièreCLX">{{cite web|url=https://www.dailysportscar.com/2026/10/26/vaxiviere-joins-clx-for-asian-le-mans-assault.html|title=Vaxiviere Joins CLX For Asian Le Mans Assault|website=Dailysportscar|last=Wane|first=Ewan|date=26 October 2026|access-date=26 October 2026}}</ref>
+| rowspan="3" | [[Oreca 07]]
+| rowspan="3" align="center" | 37
+| {{flagicon|FRA}} [[Adrien Closmenil]]<ref name="VaxivièreCLX"/>
+| 1–2
+|-
+| {{flagicon|FRA}} Louis Stern<ref name="VaxivièreCLX"/>
+| 1–2
+|-
+| {{flagicon|FRA}} [[Matthieu Vaxivière]]<ref name="VaxivièreCLX"/>
+| 1–2
+|-
+| rowspan="6" | {{flagicon|ITA}} [[AF Corse]]<ref name="47EntriesAsLMS"/>
+| rowspan="6" | [[Oreca 07]]
+| rowspan="3" align="center" | 55
+| {{flagicon|LBN}} Alex Demirdjian<ref name="47EntriesAsLMS"/>
+| 1–2
+|-
+| {{flagicon|AUS}} [[Jack Doohan]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|GBR}} [[Phil Hanson (racing driver)|Phil Hanson]]<ref name="EIUpdate"/>
+| 1–2
+|-
+| rowspan="3" align="center" | 83
+| {{flagicon|FRA}} [[Julien Andlauer]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|USA}} [[Jeremy Clarke (racing driver)|Jeremy Clarke]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|ARG}} [[Nico Varrone]]<ref name="EIUpdate"/>
+| 1–2
+|}
+* Jean Glorieux, Andres Latorre Canon, [[John Falb]], Naveen Rao, [[Fabien Lavergne]] and [[François Perrodo]] were entered drivers at [[DKR Engineering]], Team Virage, [[Algarve Pro Racing]], [[Nielsen Racing]], [[Duqueine Team]] and [[AF Corse]] respectively.<ref name="47EntriesAsLMS"/> All six were replaced prior to the start of the season.<ref name="46EntriesLEC"/><ref name="APR20Lineup"/>
+* [[Jonas Ried]] was scheduled to compete for [[Proton Competition]] in its No.&nbsp;11 LMP2 entry, but later switched to its No.&nbsp;99 GT3 entry.<ref name="47EntriesAsLMS"/><ref name="46EntriesLEC"/>
+* [[Alessio Rovera]] was scheduled to compete for [[AF Corse]] in its No.&nbsp;83 LMP2 entry, but later switched to its No.&nbsp;51 GT3 entry.<ref name="EIUpdate"/><ref name="46EntriesLEC"/>
+
+===GT3===
+{| class="wikitable" style="font-size: 85%"
+|-
+! Entrant/Team
+! Car
+! Engine
+! {{Tooltip|No.|Car number}}
+! Drivers
+! Rounds
+|-
+| rowspan="3" | {{flagicon|MYS}} Petrolife Racing Team<ref name="47EntriesAsLMS"/>
+| rowspan="3" | [[Mercedes-AMG GT3 Evo]]
+| rowspan="3" | [[Mercedes-Benz M156 engine#M159|Mercedes-AMG M159]] 6.2&nbsp;L [[V8 engine|V8]]
+| rowspan="3" align="center" | 7
+| {{flagicon|DNK}} [[Simon Birch (racing driver)|Simon Birch]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|DNK}} [[Frederik Schandorff]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|FRA}} Stéphane Tribaudini<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| rowspan="3" | {{flagicon|UAE}} Dragon Racing<ref name="47EntriesAsLMS"/>
+| rowspan="3" | [[Ferrari 296#296 GT3 Evo|Ferrari 296 GT3 Evo]]
+| rowspan="3" | [[Ferrari F163 engine|Ferrari F163CE]] 3.0&nbsp;L Turbo [[V6 engine|V6]]
+| rowspan="3" align="center" | 8
+| {{flagicon|ZWE}} [[Axcil Jefferies]]<ref name="47EntriesAsLMS"/>
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| {{flagicon image|flag of none.svg}} TBA
+| TBC
+|-
+| rowspan="3" | {{flagicon|DEU}} [[GetSpeed Performance|GetSpeed]]<ref name="47EntriesAsLMS"/><ref name="GetSpeedMerc">{{cite Instagram|author=GetSpeed Performance|user=getspeed|postid=DeMhgRZgEt-|title=GetSpeed will take on the 2026/2027 Asian Le Mans Series, held this season in Europe under the Winter Le Mans Series banner, together with Bartone Brothers Racing|date=7 October 2026|access-date=8 October 2026}}</ref>
+| rowspan="3" | [[Mercedes-AMG GT3 Evo]]
+| rowspan="3" | [[Mercedes-Benz M156 engine#M159|Mercedes-AMG M159]] 6.2&nbsp;L [[V8 engine|V8]]
+| rowspan="3" align="center" | 9
+| {{flagicon|USA}} [[Anthony Bartone]]<ref name="GetSpeedMerc"/>
+| 1–2
+|-
+| {{flagicon|LUX}} [[Steve Jans]]<ref name="GetSpeedMerc"/>
+| 1–2
+|-
+| {{flagicon|DEU}} [[Fabian Schiller]]<ref name="GetSpeedMerc"/>
+| 1–2
+|-
+| rowspan="3" | {{flagicon|DEU}} Herberth Motorsport<ref name="47EntriesAsLMS"/>
+| rowspan="3" | [[Porsche 911 GT3#992.2 GT3 R (2026–present)|Porsche 911 GT3 R (992.2)]]
+| rowspan="3" | [[Porsche flat-six engine|Porsche M97/80]] 4.2&nbsp;L [[Flat-six engine|Flat-6]]
+| rowspan="3" align="center" | 21
+| {{flagicon|DEU}} Ralf Bohn<ref name="47EntriesAsLMS"/>
+| 1–2
+|-
+| {{flagicon|FRA}} [[Mathieu Jaminet]]<ref name="47EntriesAsLMS"/>
+| 1–2
+|-
+| {{flagicon|AUS}} [[Tom Sargent (racing driver)|Tom Sargent]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| rowspan="6" | {{flagicon|USA}} [[The Heart of Racing|Heart of Racing Team]]<ref name="47EntriesAsLMS"/><ref name="THORLineups">{{cite web|url=https://sportscar365.com/lemans/asian-lms/heart-of-racing-sets-lineups-for-asian-le-mans-debut/|title=Heart of Racing Sets Lineups for Asian Le Mans Debut|website=Sportscar365|publisher=John Dagys Media|last=Dagys|first=John|date=21 October 2026|access-date=21 October 2026}}</ref>
+| rowspan="6" nowrap| [[Aston Martin Vantage (2018)#GT3|Aston Martin Vantage AMR GT3 Evo]]
+| rowspan="6" nowrap| [[Aston Martin]] [[Mercedes-Benz M176/M177/M178 engine|M177]] 4.0&nbsp;L Turbo [[V8 engine|V8]]
+| rowspan="3" align="center" | 26
+| {{flagicon|BRA}} [[Eduardo Barrichello]]<ref name="THORLineups"/>
+| 1–2
+|-
+| {{flagicon|CAN}} [[Roman De Angelis]]<ref name="THORLineups"/>
+| 1–2
+|-
+| {{flagicon|USA}} [[Gray Newell]]<ref name="THORLineups"/>
+| 1–2
+|-
+| rowspan="3" align="center" | 27
+| {{flagicon|ITA}} [[Mattia Drudi]]<ref name="THORLineups"/>
+| 1–2
+|-
+| {{flagicon|GBR}} [[Ian James (racing driver)|Ian James]]<ref name="THORLineups"/>
+| 1–2
+|-
+| {{flagicon|CAN}} [[Zacharie Robichon]]<ref name="THORLineups"/>
+| 1–2
+|-
+| rowspan="6" | {{flagicon|BHR}} [[2 Seas Motorsport]]<ref name="47EntriesAsLMS"/>
+| rowspan="6" | [[Mercedes-AMG GT3 Evo]]
+| rowspan="6" | [[Mercedes-Benz M156 engine#M159|Mercedes-AMG M159]] 6.2&nbsp;L [[V8 engine|V8]]
+| rowspan="3" align="center" | 33
+| {{flagicon|ISR}} Guy Albag<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|GBR}} [[Darren Leung]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|GBR}} [[Chris Lulham]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| rowspan="3" align="center" | 46
+| {{flagicon|GBR}} [[Charles Dawson (racing driver)|Charles Dawson]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|GBR}} [[Kiern Jewiss]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|AUS}} [[Christian Mansell]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| rowspan="4" | {{flagicon|JPN}} [[Ponos Racing]]<ref name="47EntriesAsLMS"/><ref name="PonosAsianLeMans">{{cite web|url=https://www.dailysportscar.com/2026/10/17/super-gt-champion-makino-headlines-ponos-racing-alms-entry.html|title=SUPER GT Champion Makino Headlines PONOS Racing ALMS Entry|website=Dailysportscar|last=O'Connell|first=RJ|date=17 October 2026|access-date=17 October 2026}}</ref><ref name="PaulRicardNotes">{{cite web|url=https://www.dailysportscar.com/2026/11/11/asian-le-mans-4h-le-castellet-wednesday-paddock-notes.html|title=Asian Le Mans 4H Le Castellet: Wednesday Paddock Notes|website=Dailysportscar|last=Goodwin|first=Graham|date=10 November 2026|access-date=10 November 2026}}</ref>
+| rowspan="10" | [[Ferrari 296#296 GT3 Evo|Ferrari 296 GT3 Evo]]
+| rowspan="10" | [[Ferrari F163 engine|Ferrari F163CE]] 3.0&nbsp;L Turbo [[V6 engine|V6]]
+| rowspan="4" align="center" | 45
+| {{flagicon|JPN}} [[Tadasuke Makino]]<ref name="PonosAsianLeMans"/>
+| 1–2
+|-
+| {{flagicon|JPN}} [[Takuro Shinohara]]<ref name="PonosAsianLeMans"/>
+| 1–2
+|-
+| {{flagicon|JPN}} [[Yorikatsu Tsujiko]]<ref name="PonosAsianLeMans"/>
+| 1–2
+|-
+| {{flagicon|JPN}} [[Seita Nonaka]]<ref name="EIUpdate"/>
+| TBC
+|-
+| rowspan="6" | {{flagicon|ITA}} [[AF Corse]]<ref name="47EntriesAsLMS"/>
+| rowspan="3" align="center" | 50
+| {{flagicon|IRL}} [[Peter Dempsey]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|ESP}} [[Rafael Durán (racing driver)|Rafael Durán]]<ref name="47EntriesAsLMS"/>
+| 1–2
+|-
+| {{flagicon|ZAF}} [[David Perel]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| rowspan="3" align="center" | 51
+| {{flagicon|BEL}} Jef Machiels<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|PUR}} Francesco Piovanetti<ref name="47EntriesAsLMS"/>
+| 1–2
+|-
+| {{flagicon|ITA}} [[Alessio Rovera]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| rowspan="4" | {{flagicon|DNK}} [[High Class Racing]]<ref name="47EntriesAsLMS"/>
+| rowspan="4" | [[Porsche 911 GT3#992.2 GT3 R (2026–present)|Porsche 911 GT3 R (992.2)]]
+| rowspan="4" | [[Porsche flat-six engine|Porsche M97/80]] 4.2&nbsp;L [[Flat-six engine|Flat-6]]
+| rowspan="4" align="center" | 54
+| {{flagicon|DNK}} [[Anders Fjordbach]]<ref name="47EntriesAsLMS"/>
+| 1–2
+|-
+| {{flagicon|DEU}} Thomas Kiefer<ref name="PaulRicardList">{{cite web|url=https://press.asianlemansseries.com/assets/fileuploads/6a/f4/6af44b0022f5f.pdf|title=2026-2027 ASIAN LE MANS SERIES - Provisional Entry List - 4H Of Le Castellet by ALMS|website=Asian Le Mans Series|publisher=[[Automobile Club de l'Ouest]]|date=8 November 2026|access-date=13 November 2026}}</ref>
+| 1–2
+|-
+| {{flagicon|DNK}} Philip Lindberg<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|AUT}} Harald Huber<ref name="46EntriesLEC"/>
+| TBC
+|-
+| rowspan="3" | {{flagicon|JPN}} [[CarGuy Racing]]<ref name="47EntriesAsLMS"/><ref name="KesselCarGuy">{{cite web|url=https://endurance24.fr/jaubert-et-masson-en-mission-avec-kessel-racing-en-asian-le-mans-series/|title=Jaubert et Masson en mission avec Kessel Racing en Asian Le Mans Series|website=Endurance24|language=fr|last=Defet|first=Florian|date=22 October 2026|access-date=22 October 2026}}</ref>
+| rowspan="3" | [[Ferrari 296#296 GT3 Evo|Ferrari 296 GT3 Evo]]
+| rowspan="3" | [[Ferrari F163 engine|Ferrari F163CE]] 3.0&nbsp;L Turbo [[V6 engine|V6]]
+| rowspan="3" align="center" | 57
+| {{flagicon|FRA}} [[Mathys Jaubert]]<ref name="KesselCarGuy"/>
+| 1–2
+|-
+| {{flagicon|JPN}} [[Takeshi Kimura (racing driver)|Takeshi Kimura]]<ref name="KesselCarGuy"/>
+| 1–2
+|-
+| {{flagicon|FRA}} [[Esteban Masson]]<ref name="KesselCarGuy"/>
+| 1–2
+|-
+| rowspan="6" | {{flagicon|GBR}} [[Garage 59]]<ref name="47EntriesAsLMS"/><ref name="Garage59McLaren">{{cite web|url=https://gt-place.com/2026/10/30/asian-le-mans-series-garage-59-bestaetigt-fahreraufgebot/|title=Asian Le Mans Series: Garage 59 bestätigt Fahreraufgebot|website=GT-Place.com|language=de|last=Plümer|first=Jonas|date=30 October 2026|access-date=30 October 2026}}</ref>
+| rowspan="6" | [[McLaren 720S#720S GT3 Evo|McLaren 720S GT3 Evo]]
+| rowspan="6" | [[McLaren]] [[McLaren M840T engine|M840T]] 4.0&nbsp;L Turbo [[V8 engine|V8]]
+| rowspan="3" align="center" | 58
+| {{flagicon|USA}} [[Dustin Blattner]]<ref name="Garage59McLaren"/>
+| 1–2
+|-
+| {{flagicon|GBR}} [[Tom Fleming (racing driver)|Tom Fleming]]<ref name="Garage59McLaren"/>
+| 1–2
+|-
+| {{flagicon|DEU}} [[Dennis Marschall]]<ref name="Garage59McLaren"/>
+| 1–2
+|-
+| rowspan="3" align="center" | 60
+| {{flagicon|GBR}} [[Joseph Loake]]<ref name="Garage59McLaren"/>
+| 1–2
+|-
+| {{flagicon|ITA}} Marco Pulcini<ref name="Garage59McLaren"/>
+| 1–2
+|-
+| {{flagicon|GBR}} Freddie Tomlinson<ref name="Garage59McLaren"/>
+| 1–2
+|-
+| rowspan="3" | {{flagicon|QAT}} [[Qatar Motor and Motorcycle Federation|Team Qatar]] by [[Iron Lynx]]<ref name="47EntriesAsLMS"/><ref name="IronLynxGT">{{cite web|url=https://www.asianlemansseries.com/en/news/team-news-iron-lynx-announces-two-car-alms-effort/13848|title=TEAM NEWS: Iron Lynx Announces Two-Car ALMS Effort|website=Asian Le Mans Series|publisher=[[Automobile Club de l'Ouest]]|date=8 October 2026|access-date=21 October 2026}}</ref>
+| rowspan="7" | [[Mercedes-AMG GT3 Evo]]
+| rowspan="7" | [[Mercedes-Benz M156 engine#M159|Mercedes-AMG M159]] 6.2&nbsp;L [[V8 engine|V8]]
+| rowspan="3" align="center" | 62
+| {{flagicon|QAT}} [[Abdulla Al-Khelaifi]]<ref name="IronLynxGT"/>
+| 1–2
+|-
+| {{flagicon|DEU}} [[Julian Hanses]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|BEL}} [[Maxime Martin]]<ref name="IronLynxGT"/>
+| 1–2
+|-
+| rowspan="4" nowrap| {{flagicon|HKG}} [[Craft-Bamboo Racing|Craft-Bamboo]] [[Iron Lynx]]<ref name="47EntriesAsLMS"/><ref name="46EntriesLEC"/><ref name="IronLynxGT"/>
+| rowspan="4" align="center" | 88
+| {{flagicon|ZWE}} Ameerh Naran<ref name="IronLynxGT"/>
+| 1–2
+|-
+|nowrap| {{flagicon|DNK}} [[Mikkel Gaarde Pedersen]]<ref name="IronLynxGT"/>
+| 1–2
+|-
+| {{flagicon|DEU}} [[Luca Stolz]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|BRA}} [[Sérgio Sette Câmara]]<ref name="IronLynxGT"/>
+| TBC
+|-
+| rowspan="3" | {{flagicon|DEU}} Leipert Motorsport<ref name="47EntriesAsLMS"/><ref name="LeipertLamborghini">{{cite web|url=https://www.endurance-info.com/auto/article/121805-leipert-motorsport-prepare-une-offensive-denvergure-avec-lamborghini|title=Leipert Motorsport prépare une offensive d'envergure avec Lamborghini|website=Endurance-Info|language=fr|date=20 October 2026|access-date=20 October 2026}}</ref>
+| rowspan="3" | [[Lamborghini Temerario GT3]]
+| rowspan="3" | [[Lamborghini L411 engine|Lamborghini L411]] 4.0&nbsp;L Turbo [[V8 engine|V8]]
+| rowspan="3" align="center" | 63
+| {{flagicon|USA}} Lance Bergstein<ref name="LeipertLamborghini"/>
+| 1–2
+|-
+| {{flagicon|NZL}} [[Brendon Leitch]]<ref name="LeipertLamborghini"/>
+| 1–2
+|-
+| {{flagicon|AUS}} [[Nicolas Stati]]<ref name="LeipertLamborghini"/>
+| 1–2
+|-
+| rowspan="6" | {{flagicon|DEU}} [[Haupt Racing Team]]<ref name="47EntriesAsLMS"/>
+| rowspan="6" | [[Ford Mustang GT3 Evo]]
+| rowspan="6" | [[Ford Modular engine#Coyote|Ford Coyote]] 5.4&nbsp;L [[V8 engine|V8]]
+| rowspan="3" align="center" | 64
+| {{flagicon|IND}} [[Arjun Maini]]<ref name="47EntriesAsLMS"/>
+| 1–2
+|-
+| {{flagicon|USA}} Michael Tosi<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|DEU}} [[Finn Wiebelhaus]]<ref name="47EntriesAsLMS"/>
+| 1–2
+|-
+| rowspan="3" align="center" | 65
+| {{flagicon|DEU}} [[Hubert Haupt]]<ref name="47EntriesAsLMS"/>
+| 1–2
+|-
+| {{flagicon|CHE}} [[Fabio Scherer]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|DEU}} [[David Schumacher (racing driver)|David Schumacher]]<ref name="47EntriesAsLMS"/>
+| 1–2
+|-
+| rowspan="3" | {{flagicon|FRA}} [[YRB Racing|Car Blanche]] by [[Racing Spirit of Léman|RSL]]<ref name="47EntriesAsLMS"/>
+| rowspan="3" | [[Aston Martin Vantage (2018)#GT3|Aston Martin Vantage AMR GT3 Evo]]
+| rowspan="3" | [[Aston Martin]] [[Mercedes-Benz M176/M177/M178 engine|M177]] 4.0&nbsp;L Turbo [[V8 engine|V8]]
+| rowspan="3" align="center" | 68
+| {{flagicon|GBR}} [[Jonny Edgar]]<ref name="47EntriesAsLMS"/>
+| 1–2
+|-
+| {{flagicon|FRA}} [[Valentin Hasse-Clot]]<ref name="47EntriesAsLMS"/>
+| 1–2
+|-
+| {{flagicon|FRA}} Arnold Robin<ref name="47EntriesAsLMS"/>
+| 1–2
+|-
+| rowspan="3" | {{flagicon|BEL}} [[W Racing Team|Team WRT]]<ref name="47EntriesAsLMS"/>
+| rowspan="3" | [[BMW M4#M4 GT3 Evo|BMW M4 GT3 Evo]]
+| rowspan="3" | [[BMW B58#S58|BMW P58]] 3.0&nbsp;L Turbo [[Straight-six engine|I6]]
+| rowspan="3" align="center" | 69
+| {{flagicon|DEU}} [[Max Hesse]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|USA}} [[Anthony McIntosh]]<ref name="47EntriesAsLMS"/>
+| 1–2
+|-
+| {{flagicon|CAN}} [[Parker Thompson]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| rowspan="3" | {{flagicon|GBR}} [[Ecurie Ecosse]] Blackthorn<ref name="47EntriesAsLMS"/>
+| rowspan="3" | [[Aston Martin Vantage (2018)#GT3|Aston Martin Vantage AMR GT3 Evo]]
+| rowspan="3" | [[Aston Martin]] [[Mercedes-Benz M176/M177/M178 engine|M177]] 4.0&nbsp;L Turbo [[V8 engine|V8]]
+| rowspan="3" align="center" | 70
+| {{flagicon|GBR}} [[Jonny Adam]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|BEL}} [[Kobe Pauwels]]<ref name="47EntriesAsLMS"/>
+| 1–2
+|-
+| {{flagicon|ITA}} Giacomo Petrobelli<ref name="47EntriesAsLMS"/>
+| 1–2
+|-
+| rowspan="8" | {{flagicon|DEU}} [[Proton Competition]]<ref name="47EntriesAsLMS"/>
+| rowspan="8" | [[Porsche 911 GT3#992.2 GT3 R (2026–present)|Porsche 911 GT3 R (992.2)]]
+| rowspan="8" | [[Porsche flat-six engine|Porsche M97/80]] 4.2&nbsp;L [[Flat-six engine|Flat-6]]
+| rowspan="4" align="center" | 77
+| {{flagicon|NLD}} [[Robert de Haan]]<ref name="PaulRicardUpdates"/>
+| 1–2
+|-
+| {{flagicon|USA}} [[Matt Kurzejewski]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|DEU}} [[Lenny Ried]]<ref name="47EntriesAsLMS"/>
+| 1–2
+|-
+| {{flagicon|JPN}} "{{Tooltip|Bankcy|Full name: Hiroyuki Ogawa}}"<ref name="47EntriesAsLMS"/>
+| TBC
+|-
+| rowspan="4" align="center" | 99
+| {{flagicon|GBR}} [[Harry King (racing driver)|Harry King]]<ref name="PaulRicardUpdates"/>
+| 1–2
+|-
+| {{flagicon|DEU}} [[Christian Ried]]<ref name="PaulRicardUpdates"/>
+| 1–2
+|-
+| {{flagicon|DEU}} [[Jonas Ried]]<ref name="46EntriesLEC"/>
+| 1–2
+|-
+| {{flagicon|AUS}} [[Martin Berry]]<ref name="47EntriesAsLMS"/>
+| TBC
+|-
+| rowspan="3" | {{flagicon|USA}} [[Winward Racing]]<ref name="47EntriesAsLMS"/><ref name="WinwardMercedes">{{cite web|url=https://www.dailysportscar.com/2026/10/27/winward-retains-gtwc-europe-trio-for-asian-le-mans-series.html|title=Winward Retains GTWC Europe Trio For Asian Le Mans Series|website=Dailysportscar|last=Wane|first=Ewan|date=27 October 2026|access-date=27 October 2026}}</ref>
+| rowspan="3" | [[Mercedes-AMG GT3 Evo]]
+| rowspan="3" | [[Mercedes-Benz M156 engine#M159|Mercedes-AMG M159]] 6.2&nbsp;L [[V8 engine|V8]]
+| rowspan="3" align="center" | 87
+| {{flagicon|DEU}} [[Marvin Dienst]]<ref name="WinwardMercedes"/>
+| 1–2
+|-
+| {{flagicon|ITA}} [[Gabriele Piana]]<ref name="WinwardMercedes"/>
+| 1–2
+|-
+| {{flagicon|RUS}} [[Rinat Salikhov]]<ref name="WinwardMercedes"/>
+| 1–2
+|-
+| rowspan="6" | {{flagicon|DEU}} [[Manthey Racing]]<ref name="47EntriesAsLMS"/><ref name="MantheyPorsche">{{cite web|url=https://gt-place.com/2026/10/30/asian-le-mans-series-manthey-zum-dritten-mal-am-start/|title=Asian Le Mans Series: Manthey zum dritten Mal am Start|website=GT-Place.com|language=de|last=Plümer|first=Jonas|date=30 October 2026|access-date=30 October 2026}}</ref>
+| rowspan="6" | [[Porsche 911 GT3#992.2 GT3 R (2026–present)|Porsche 911 GT3 R (992.2)]]
+| rowspan="6" | [[Porsche flat-six engine|Porsche M97/80]] 4.2&nbsp;L [[Flat-six engine|Flat-6]]
+| rowspan="3" align="center" | 91
+| {{flagicon|AUT}} [[Klaus Bachler]]<ref name="MantheyPorsche"/>
+| 1–2
+|-
+| {{flagicon|DEU}} Max Moritz<ref name="MantheyPorsche"/>
+| 1–2
+|-
+| {{flagicon|AUT}} [[Raphael Rennhofer]]<ref name="MantheyPorsche"/>
+| 1–2
+|-
+| rowspan="3" align="center" | 92
+| {{flagicon|AUT}} [[Richard Lietz]]<ref name="MantheyPorsche"/>
+| 1–2
+|-
+| {{flagicon|DOM}} Joel Monegro<ref name="MantheyPorsche"/>
+| 1–2
+|-
+| {{flagicon|NLD}} [[Flynt Schuring]]<ref name="MantheyPorsche"/>
+| 1–2
+|-
+| rowspan="4" | {{flagicon|ITA}} DFYNE Racing Team<ref name="47EntriesAsLMS"/>
+| rowspan="4" | [[Lamborghini Temerario GT3]]
+| rowspan="4" | [[Lamborghini L411 engine|Lamborghini L411]] 4.0&nbsp;L Turbo [[V8 engine|V8]]
+| rowspan="4" align="center" | 93
+| {{flagicon|ITA}} [[Giacomo Altoè]]<ref name="47EntriesAsLMS"/>
+| 1–2
+|-
+| {{flagicon|ITA}} Leonardo Moncini<ref name="PaulRicardUpdates"/>
+| 1–2
+|-
+| {{flagicon|GBR}} Oscar Ryndziewicz<ref name="47EntriesAsLMS"/>
+| 1–2
+|-
+| {{flagicon|ITA}} Giovanni Altoè<ref name="47EntriesAsLMS"/>
+| TBC
+|}
+* [[Afiq Yazid]], Alfred Renauer and [[Alexander West]] were scheduled to compete for Petrolife Racing Team, Herberth Motorsport and [[Garage 59]] respectively.<ref name="47EntriesAsLMS"/> All three were replaced prior to the start of the season.<ref name="46EntriesLEC"/><ref name="Garage59McLaren"/>
+* Freddie and [[Lawrence Tomlinson]] were scheduled to share [[2 Seas Motorsport]]'s No.&nbsp;33 Mercedes and [[Abdullah bin Hamad bin Isa Al Khalifa#Marriage and children|Isa Al Khalifa]] and Nick Cristofaro were scheduled to share its No.&nbsp;46 Mercedes, but the team reshuffled both its lineups prior to the start of the season.<ref name="47EntriesAsLMS"/><ref name="46EntriesLEC"/> Freddie Tomlinson later switched to [[Garage 59]]'s No.&nbsp;60 McLaren.<ref name="Garage59McLaren"/>
+
+== Results ==
+'''Bold''' indicates overall winner.
+{| class="wikitable" style="font-size:85%;"
+! rowspan="2" |Round
+! rowspan="2" |Circuit
+!Hypercar Winning Team
+!LMP2 Winning Team
+!GT3 Winning Team
+! rowspan="2" |{{Tooltip|Ref.|Reference}}
+|-
+!Hypercar Winning Drivers
+!LMP2 Winning Drivers
+!GT3 Winning Drivers
+|-
+! rowspan="2" |1
+| rowspan="4" |{{flagicon|FRA}} [[Circuit Paul Ricard|Paul Ricard]]
+| '''{{flagicon|ITA}} No. 90 [[AF Corse]]'''
+| {{flagicon|PRT}} No. 25 [[Algarve Pro Racing]]
+| {{flagicon|QTR}} No. 62 [[Qatar Motor and Motorcycle Federation|Team Qatar]] by [[Iron Lynx]]
+| rowspan="4" align="center" |[[2026 4 Hours of Le Castellet (AsLMS)|Report]]
+|-
+| '''{{flagicon|DNK}} [[Nicklas Nielsen]]<br>{{flagicon|ARG}} [[Luis Pérez Companc]]<br>{{flagicon|CHN}} [[Yifei Ye]]'''
+| {{flagicon|DNK}} [[Malthe Jakobsen]]<br>{{flagicon|DNK}} [[Michael Jensen (racing driver)|Michael Jensen]]<br>{{flagicon|ITA}} [[Enzo Trulli]]
+| {{flagicon|QTR}} [[Abdulla Al-Khelaifi]]<br>{{flagicon|DEU}} [[Julian Hanses]]<br>{{flagicon|BEL}} [[Maxime Martin]]
+|-
+! rowspan="2" |2
+| '''{{flagicon|ITA}} No. 90 [[AF Corse]]'''
+| {{flagicon|DEU}} No. 11 [[Proton Competition]]
+| {{flagicon|GBR}} No. 58 [[Garage 59]]
+|-
+| '''{{flagicon|DNK}} [[Nicklas Nielsen]]<br>{{flagicon|ARG}} [[Luis Pérez Companc]]<br>{{flagicon|CHN}} [[Yifei Ye]]'''
+| {{flagicon|GRE}} Georgios Kolovos<br>{{flagicon|FRA}} [[Victor Martins]]<br>{{flagicon|FRA}} [[Charles Milesi]]
+| {{flagicon|USA}} [[Dustin Blattner]]<br>{{flagicon|GBR}} [[Tom Fleming (racing driver)|Tom Fleming]]<br>{{flagicon|DEU}} [[Dennis Marschall]]
+|-
+! rowspan="2" |3
+| rowspan="4" |{{flagicon|ESP}} [[Circuito de Jerez|Jerez]]
+|
+|
+|
+| rowspan="4" align="center" |[[2027 4 Hours of Jerez|Report]]
+|-
+|
+|
+|
+|-
+! rowspan="2" |4
+|
+|
+|
+|-
+|
+|
+|
+|-
+! rowspan="2" |5
+| rowspan="4" |{{flagicon|POR}} [[Algarve International Circuit|Algarve]]
+|
+|
+|
+| rowspan="4" align="center" |[[2027 4 Hours of Portimão (AsLMS)|Report]]
+|-
+|
+|
+|
+|-
+! rowspan="2" |6
+|
+|
+|
+|-
+|
+|
+|
+|}
+
+== Teams Championships ==
+
+=== Hypercar Teams Championship ===
+{|
+|valign="top"|
+{|class="wikitable" style="font-size:85%; text-align:center;"
+! {{Tooltip|Pos.|Position number}}
+! Team
+! Car
+!colspan=2| [[Circuit Paul Ricard|LEC]]<br>{{flagicon|FRA}}
+!colspan=2| [[Circuito de Jerez|JER]]<br>{{flagicon|ESP}}
+!colspan=2| [[Algarve International Circuit|POR]]<br>{{flagicon|PRT}}
+! Points
+|-
+! 1
+|align=left| {{flagicon|ITA}} #90 [[AF Corse]]
+|align=left| [[Ferrari 499P]]
+|style="background:#ffffbf;"| ''1''
+|style="background:#ffffbf;"| '''''1'''''
+|
+|
+|
+|
+! 51
+|-
+! 2
+|align=left| {{flagicon|ITA}} #47 [[AF Corse|Cetilar Racing]]
+|align=left| [[Ferrari 499P]]
+|style="background:#dfdfdf;"| '''2'''
+|style="background:#dfdfdf;"| 2
+|
+|
+|
+|
+! 37
+|}
+|valign="top"|
+{{FIA GT1 results legend}}
+<span style="font-size: 85%">'''Bold'''&nbsp;– Pole<br></span>
+<span style="font-size: 85%">''Italic''&nbsp;– Fastest Lap<br></span>
+|}
+
+=== LMP2 Teams Championship ===
+{|class="wikitable" style="font-size:85%; text-align:center;"
+! {{Tooltip|Pos.|Position number}}
+! Team
+! Car
+!colspan=2| [[Circuit Paul Ricard|LEC]]<br>{{flagicon|FRA}}
+!colspan=2| [[Circuito de Jerez|JER]]<br>{{flagicon|ESP}}
+!colspan=2| [[Algarve International Circuit|POR]]<br>{{flagicon|PRT}}
+! Points
+|-
+! 1
+|align=left| {{flagicon|CHE}} #37 [[CLX Motorsport]]
+|align=left| [[Oreca 07]]
+|style="background:#dfdfdf;"| 2
+|style="background:#dfdfdf;"| 2
+|
+|
+|
+|
+! 36
+|-
+! 2
+|align=left| {{flagicon|PRT}} #25 [[Algarve Pro Racing]]
+|align=left| [[Oreca 07]]
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 5
+|
+|
+|
+|
+! 35
+|-
+! 3
+|align=left| {{flagicon|DEU}} #11 [[Proton Competition]]
+|align=left| [[Oreca 07]]
+|style="background:#dfffdf;"| ''9''
+|style="background:#ffffbf;"| '''1'''
+|
+|
+|
+|
+! 28
+|-
+! 4
+|align=left| {{flagicon|GBR}} #22 [[United Autosports]]
+|align=left| [[Oreca 07]]
+|style="background:#dfffdf;"| '''5'''
+|style="background:#ffdf9f;"| 3
+|
+|
+|
+|
+! 26
+|-
+! 5
+|align=left| {{flagicon|LUX}} #3 [[DKR Engineering]]
+|align=left| [[Oreca 07]]
+|style="background:#dfffdf;"| 4
+|style="background:#dfffdf;"| 8
+|
+|
+|
+|
+! 16
+|-
+! 6
+|align=left| {{flagicon|POL}} #43 [[Inter Europol Competition]]
+|align=left| [[Oreca 07]]
+|style="background:#ffdf9f;"| 3
+|style="background:#cfcfff;"| 14
+|
+|
+|
+|
+! 15
+|-
+! 7
+|align=left| {{flagicon|USA}} #4 [[CrowdStrike]] Racing by [[Algarve Pro Racing|APR]]
+|align=left| [[Oreca 07]]
+|style="background:#dfffdf;"| 7
+|style="background:#dfffdf;"| 4
+|
+|
+|
+|
+! 12
+|-
+! 8
+|align=left| {{flagicon|ITA}} #83 [[AF Corse]]
+|align=left| [[Oreca 07]]
+|style="background:#dfffdf;"| 10
+|style="background:#dfffdf;"| ''6''
+|
+|
+|
+|
+! 9
+|-
+! 9
+|align=left| {{flagicon|ITA}} #55 [[AF Corse]]
+|align=left| [[Oreca 07]]
+|style="background:#dfffdf;"| 6
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+! 8
+|-
+! 10
+|align=left| {{flagicon|DEU}} #66 [[Proton Competition]]
+|align=left| [[Oreca 07]]
+|style="background:#cfcfff;"| 13
+|style="background:#dfffdf;"| 7
+|
+|
+|
+|
+! 6
+|-
+! 11
+|align=left| {{flagicon|GBR}} #24 [[Nielsen Racing]]
+|align=left| [[Oreca 07]]
+|style="background:#dfffdf;"| 8
+|style="background:#dfffdf;"| 10
+|
+|
+|
+|
+! 5
+|-
+! 12
+|align=left| {{flagicon|GBR}} #2 [[United Autosports]]
+|align=left| [[Oreca 07]]
+|style="background:#cfcfff;"| NC
+|style="background:#dfffdf;"| 9
+|
+|
+|
+|
+! 2
+|-
+! 13
+|align=left| {{flagicon|POL}} #16 Team Virage
+|align=left| [[Oreca 07]]
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 12
+|
+|
+|
+|
+! 0
+|-
+! 14
+|align=left| {{flagicon|PRT}} #20 [[Algarve Pro Racing]]
+|align=left| [[Oreca 07]]
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 11
+|
+|
+|
+|
+! 0
+|-
+! 15
+|align=left| {{flagicon|POL}} #34 [[Inter Europol Competition]]
+|align=left| [[Oreca 07]]
+|style="background:#cfcfff;"| 15
+|style="background:#cfcfff;"| 13
+|
+|
+|
+|
+! 0
+|-
+! 16
+|align=left| {{flagicon|FRA}} #30 [[Duqueine Team]]
+|align=left| [[Oreca 07]]
+|style="background:#cfcfff;"| 14
+|style="background:#cfcfff;"| 15
+|
+|
+|
+|
+! 0
+|}
+
+=== GT3 Teams Championship ===
+{|class="wikitable" style="font-size:85%; text-align:center;"
+! {{Tooltip|Pos.|Position number}}
+! Team
+! Car
+!colspan=2| [[Circuit Paul Ricard|LEC]]<br>{{flagicon|FRA}}
+!colspan=2| [[Circuito de Jerez|JER]]<br>{{flagicon|ESP}}
+!colspan=2| [[Algarve International Circuit|POR]]<br>{{flagicon|PRT}}
+! Points
+|-
+! 1
+|align=left| {{flagicon|QTR}} #62 [[Qatar Motor and Motorcycle Federation|Team Qatar]] by [[Iron Lynx]]
+|align=left| [[Mercedes-AMG GT3 Evo]]
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 5
+|
+|
+|
+|
+! 35
+|-
+! 2
+|align=left| {{flagicon|GBR}} #58 [[Garage 59]]
+|align=left| [[McLaren 720S GT3 Evo]]
+|style="background:#dfffdf;"| 9
+|style="background:#ffffbf;"| 1
+|
+|
+|
+|
+! 27
+|-
+! 3
+|align=left| {{flagicon|ITA}} #50 [[AF Corse]]
+|align=left| [[Ferrari 296 GT3 Evo]]
+|style="background:#dfffdf;"| 6
+|style="background:#dfdfdf;"| '''2'''
+|
+|
+|
+|
+! 27
+|-
+! 4
+|align=left| {{flagicon|DEU}} #9 [[GetSpeed Performance|GetSpeed]]
+|align=left| [[Mercedes-AMG GT3 Evo]]
+|style="background:#dfdfdf;"| '''2'''
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+! 19
+|-
+! 5
+|align=left| {{flagicon|HKG}} #88 [[Craft-Bamboo Racing|Craft-Bamboo]] [[Iron Lynx]]
+|align=left| [[Mercedes-AMG GT3 Evo]]
+|style="background:#ffdf9f;"| 3
+|style="background:#cfcfff;"| 15
+|
+|
+|
+|
+! 15
+|-
+! 6
+|align=left| {{flagicon|USA}} #27 [[The Heart of Racing|Heart of Racing Team]]
+|align=left| [[Aston Martin Vantage AMR GT3 Evo]]
+|style="background:#cfcfff;"| 15
+|style="background:#ffdf9f;"| 3
+|
+|
+|
+|
+! 15
+|-
+! 7
+|align=left| {{flagicon|USA}} #87 [[Winward Racing]]
+|align=left| [[Mercedes-AMG GT3 Evo]]
+|style="background:#dfffdf;"| 10
+|style="background:#dfffdf;"| 4
+|
+|
+|
+|
+! 13
+|-
+! 8
+|align=left| {{flagicon|BHR}} #46 [[2 Seas Motorsport]]
+|align=left| [[Mercedes-AMG GT3 Evo]]
+|style="background:#dfffdf;"| 4
+|style="background:#cfcfff;"| 16
+|
+|
+|
+|
+! 12
+|-
+! 9
+|align=left| {{flagicon|DEU}} #77 [[Proton Competition]]
+|align=left| [[Porsche 911 GT3|Porsche 911 GT3 R (992.2)]]
+|style="background:#dfffdf;"| 5
+|style="background:#cfcfff;"| 17
+|
+|
+|
+|
+! 10
+|-
+! 10
+|align=left| {{flagicon|JPN}} #57 [[CarGuy Racing]]
+|align=left| [[Ferrari 296 GT3 Evo]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 6
+|
+|
+|
+|
+! 8
+|-
+! 11
+|align=left| {{flagicon|MYS}} #7 Petrolife Racing Team
+|align=left| [[Mercedes-AMG GT3 Evo]]
+|style="background:#dfffdf;"| 7
+|style="background:#cfcfff;"| 11
+|
+|
+|
+|
+! 6
+|-
+! 12
+|align=left| {{flagicon|DEU}} #64 [[Haupt Racing Team]]
+|align=left| [[Ford Mustang GT3 Evo]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 7
+|
+|
+|
+|
+! 6
+|-
+! 13
+|align=left| {{flagicon|FRA}} #68 [[YRB Racing|Car Blanche]] by [[Racing Spirit of Léman|RSL]]
+|align=left| [[Aston Martin Vantage AMR GT3 Evo]]
+|style="background:#dfffdf;"| 8
+|style="background:#dfffdf;"| ''10''
+|
+|
+|
+|
+! 5
+|-
+! 14
+|align=left| {{flagicon|BEL}} #69 [[W Racing Team|Team WRT]]
+|align=left| [[BMW M4 GT3 Evo]]
+|style="background:#cfcfff;"| 17
+|style="background:#dfffdf;"| 8
+|
+|
+|
+|
+! 4
+|-
+! 15
+|align=left| {{flagicon|GBR}} #70 [[Ecurie Ecosse]] Blackthorn
+|align=left| [[Aston Martin Vantage AMR GT3 Evo]]
+|style="background:#cfcfff;"| NC
+|style="background:#dfffdf;"| 9
+|
+|
+|
+|
+! 2
+|-
+! 16
+|align=left| {{flagicon|USA}} #26 [[The Heart of Racing|Heart of Racing Team]]
+|align=left| [[Aston Martin Vantage AMR GT3 Evo]]
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 14
+|
+|
+|
+|
+! 0
+|-
+! 17
+|align=left| {{flagicon|DEU}} #92 [[Manthey Racing]]
+|align=left| [[Porsche 911 GT3|Porsche 911 GT3 R (992.2)]]
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 13
+|
+|
+|
+|
+! 0
+|-
+! 18
+|align=left| {{flagicon|BHR}} #33 [[2 Seas Motorsport]]
+|align=left| [[Mercedes-AMG GT3 Evo]]
+|style="background:#cfcfff;"| ''NC''
+|style="background:#cfcfff;"| 12
+|
+|
+|
+|
+! 0
+|-
+! 19
+|align=left| {{flagicon|DNK}} #54 [[High Class Racing]]
+|align=left| [[Porsche 911 GT3|Porsche 911 GT3 R (992.2)]]
+|style="background:#cfcfff;"| 13
+|style="background:#cfcfff;"| 18
+|
+|
+|
+|
+! 0
+|-
+! 20
+|align=left| {{flagicon|DEU}} #91 [[Manthey Racing]]
+|align=left| [[Porsche 911 GT3|Porsche 911 GT3 R (992.2)]]
+|style="background:#cfcfff;"| 14
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+! 0
+|-
+! 21
+|align=left| {{flagicon|ITA}} #93 DFYNE Racing Team
+|align=left| [[Lamborghini Temerario GT3]]
+|style="background:#cfcfff;"| 16
+|style="background:#cfcfff;"| 20
+|
+|
+|
+|
+! 0
+|-
+! 22
+|align=left| {{flagicon|DEU}} #65 [[Haupt Racing Team]]
+|align=left| [[Ford Mustang GT3 Evo]]
+|style="background:#cfcfff;"| 18
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+! 0
+|-
+! 23
+|align=left| {{flagicon|ITA}} #51 [[AF Corse]]
+|align=left| [[Ferrari 296 GT3 Evo]]
+|style="background:#cfcfff;"| 21
+|style="background:#cfcfff;"| 19
+|
+|
+|
+|
+! 0
+|-
+! 24
+|align=left| {{flagicon|DEU}} #21 Herberth Motorsport
+|align=left| [[Porsche 911 GT3|Porsche 911 GT3 R (992.2)]]
+|style="background:#cfcfff;"| 19
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+! 0
+|-
+! 25
+|align=left| {{flagicon|DEU}} #99 [[Proton Competition]]
+|align=left| [[Porsche 911 GT3|Porsche 911 GT3 R (992.2)]]
+|style="background:#cfcfff;"| 20
+|style="background:#cfcfff;"| 23
+|
+|
+|
+|
+! 0
+|-
+! 26
+|align=left| {{flagicon|JPN}} #45 [[Ponos Racing]]
+|align=left| [[Ferrari 296 GT3 Evo]]
+|style="background:#cfcfff;"| 23
+|style="background:#cfcfff;"| 21
+|
+|
+|
+|
+! 0
+|-
+! 27
+|align=left| {{flagicon|GBR}} #60 [[Garage 59]]
+|align=left| [[McLaren 720S GT3 Evo]]
+|style="background:#cfcfff;"| 22
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+! 0
+|-
+! 28
+|align=left| {{flagicon|DEU}} #63 Leipert Motorsport
+|align=left| [[Lamborghini Temerario GT3]]
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 22
+|
+|
+|
+|
+! 0
+|}
+
+== Drivers Championships ==
+
+=== Hypercar Drivers Championship ===
+{|
+|valign="top"|
+{|class="wikitable" style="font-size:85%; text-align:center;"
+! {{Tooltip|Pos.|Position number}}
+! Driver
+! Team
+!colspan=2| [[Circuit Paul Ricard|LEC]]<br>{{flagicon|FRA}}
+!colspan=2| [[Circuito de Jerez|JER]]<br>{{flagicon|ESP}}
+!colspan=2| [[Algarve International Circuit|POR]]<br>{{flagicon|PRT}}
+! Points
+|-
+!rowspan=3| 1
+|align=left| {{flagicon|DNK}} [[Nicklas Nielsen]]
+|align=left| {{flagicon|ITA}} [[AF Corse]]
+|style="background:#ffffbf;"| 1
+|style="background:#ffffbf;"| '''1'''
+|
+|
+|
+|
+!rowspan=3| 51
+|-
+|align=left| {{flagicon|ARG}} [[Luis Pérez Companc]]
+|align=left| {{flagicon|ITA}} [[AF Corse]]
+|style="background:#ffffbf;"| 1
+|style="background:#ffffbf;"| '''1'''
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|CHN}} [[Yifei Ye]]
+|align=left| {{flagicon|ITA}} [[AF Corse]]
+|style="background:#ffffbf;"| ''1''
+|style="background:#ffffbf;"| '''''1'''''
+|
+|
+|
+|
+|-
+!rowspan=3| 2
+|align=left| {{flagicon|ITA}} [[Antonio Fuoco]]
+|align=left| {{flagicon|ITA}} [[AF Corse|Cetilar Racing]]
+|style="background:#dfdfdf;"| '''2'''
+|style="background:#dfdfdf;"| 2
+|
+|
+|
+|
+!rowspan=3| 37
+|-
+|align=left| {{flagicon|ITA}} [[Nicola Lacorte]]
+|align=left| {{flagicon|ITA}} [[AF Corse|Cetilar Racing]]
+|style="background:#dfdfdf;"| '''2'''
+|style="background:#dfdfdf;"| 2
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|ITA}} [[Roberto Lacorte]]
+|align=left| {{flagicon|ITA}} [[AF Corse|Cetilar Racing]]
+|style="background:#dfdfdf;"| '''2'''
+|style="background:#dfdfdf;"| 2
+|
+|
+|
+|
+|}
+|valign="top"|
+{{FIA GT1 results legend}}
+<span style="font-size: 85%">'''Bold'''&nbsp;– Pole<br></span>
+<span style="font-size: 85%">''Italic''&nbsp;– Fastest Lap<br></span>
+|}
+
+=== LMP2 Drivers Championship ===
+{|class="wikitable" style="font-size:85%; text-align:center"
+! {{Tooltip|Pos.|Position number}}
+! Driver
+! Team
+!colspan=2| [[Circuit Paul Ricard|LEC]]<br>{{flagicon|FRA}}
+!colspan=2| [[Circuito de Jerez|JER]]<br>{{flagicon|ESP}}
+!colspan=2| [[Algarve International Circuit|POR]]<br>{{flagicon|PRT}}
+! Points
+|-
+!rowspan=3| 1
+|align=left| {{flagicon|FRA}} [[Adrien Closmenil]]
+|align=left| {{flagicon|CHE}} [[CLX Motorsport]]
+|style="background:#dfdfdf;"| 2
+|style="background:#dfdfdf;"| 2
+|
+|
+|
+|
+!rowspan=3| 36
+|-
+|align=left| {{flagicon|FRA}} Louis Stern
+|align=left| {{flagicon|CHE}} [[CLX Motorsport]]
+|style="background:#dfdfdf;"| 2
+|style="background:#dfdfdf;"| 2
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|FRA}} [[Matthieu Vaxivière]]
+|align=left| {{flagicon|CHE}} [[CLX Motorsport]]
+|style="background:#dfdfdf;"| 2
+|style="background:#dfdfdf;"| 2
+|
+|
+|
+|
+|-
+!rowspan=3| 2
+|align=left| {{flagicon|DNK}} [[Malthe Jakobsen]]
+|align=left| {{flagicon|PRT}} [[Algarve Pro Racing]]
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 5
+|
+|
+|
+|
+!rowspan=3| 35
+|-
+|align=left| {{flagicon|DNK}} [[Michael Jensen (racing driver)|Michael Jensen]]
+|align=left| {{flagicon|PRT}} [[Algarve Pro Racing]]
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 5
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|ITA}} [[Enzo Trulli]]
+|align=left| {{flagicon|PRT}} [[Algarve Pro Racing]]
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 5
+|
+|
+|
+|
+|-
+!rowspan=3| 3
+|align=left| {{flagicon|GRE}} Georgios Kolovos
+|align=left| {{flagicon|DEU}} [[Proton Competition]]
+|style="background:#dfffdf;"| 9
+|style="background:#ffffbf;"| '''1'''
+|
+|
+|
+|
+!rowspan=3| 28
+|-
+|align=left| {{flagicon|FRA}} [[Victor Martins]]
+|align=left| {{flagicon|DEU}} [[Proton Competition]]
+|style="background:#dfffdf;"| ''9''
+|style="background:#ffffbf;"| '''1'''
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|FRA}} [[Charles Milesi]]
+|align=left| {{flagicon|DEU}} [[Proton Competition]]
+|style="background:#dfffdf;"| 9
+|style="background:#ffffbf;"| '''1'''
+|
+|
+|
+|
+|-
+!rowspan=3| 4
+|align=left| {{flagicon|MEX}} [[Ian Aguilera]]
+|align=left| {{flagicon|GBR}} [[United Autosports]]
+|style="background:#dfffdf;"| '''5'''
+|style="background:#ffdf9f;"| 3
+|
+|
+|
+|
+!rowspan=3| 26
+|-
+|align=left| {{flagicon|USA}} [[Sting Ray Robb]]
+|align=left| {{flagicon|GBR}} [[United Autosports]]
+|style="background:#dfffdf;"| '''5'''
+|style="background:#ffdf9f;"| 3
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|ITA}} [[Giorgio Roda]]
+|align=left| {{flagicon|GBR}} [[United Autosports]]
+|style="background:#dfffdf;"| '''5'''
+|style="background:#ffdf9f;"| 3
+|
+|
+|
+|
+|-
+!rowspan=3| 5
+|align=left| {{flagicon|CHE}} [[Louis Delétraz]]
+|align=left| {{flagicon|USA}} [[CrowdStrike]] Racing by [[Algarve Pro Racing|APR]]
+|style="background:#dfffdf;"| 7
+|style="background:#dfffdf;"| 4
+|
+|
+|
+|
+!rowspan=3| 18
+|-
+|align=left| {{flagicon|DEU}} [[Laurin Heinrich]]
+|align=left| {{flagicon|USA}} [[CrowdStrike]] Racing by [[Algarve Pro Racing|APR]]
+|style="background:#dfffdf;"| 7
+|style="background:#dfffdf;"| 4
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|USA}} [[George Kurtz]]
+|align=left| {{flagicon|USA}} [[CrowdStrike]] Racing by [[Algarve Pro Racing|APR]]
+|style="background:#dfffdf;"| 7
+|style="background:#dfffdf;"| 4
+|
+|
+|
+|
+|-
+!rowspan=3| 6
+|align=left| {{flagicon|DEU}} [[Laurents Hörr]]
+|align=left| {{flagicon|LUX}} [[DKR Engineering]]
+|style="background:#dfffdf;"| 4
+|style="background:#dfffdf;"| 8
+|
+|
+|
+|
+!rowspan=3| 16
+|-
+|align=left| {{flagicon|DEU}} [[Hugo Schwarze]]
+|align=left| {{flagicon|LUX}} [[DKR Engineering]]
+|style="background:#dfffdf;"| 4
+|style="background:#dfffdf;"| 8
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|BEL}} [[Tom Van Rompuy]]
+|align=left| {{flagicon|LUX}} [[DKR Engineering]]
+|style="background:#dfffdf;"| 4
+|style="background:#dfffdf;"| 8
+|
+|
+|
+|
+|-
+!rowspan=3| 7
+|align=left| {{flagicon|DEU}} [[Torsten Kratz]]
+|align=left| {{flagicon|POL}} [[Inter Europol Competition]]
+|style="background:#ffdf9f;"| 3
+|style="background:#cfcfff;"| 14
+|
+|
+|
+|
+!rowspan=3| 15
+|-
+|align=left| {{flagicon|GBR}} [[Cian Shields]]
+|align=left| {{flagicon|POL}} [[Inter Europol Competition]]
+|style="background:#ffdf9f;"| 3
+|style="background:#cfcfff;"| 14
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|GBR}} [[Nick Yelloly]]
+|align=left| {{flagicon|POL}} [[Inter Europol Competition]]
+|style="background:#ffdf9f;"| 3
+|style="background:#cfcfff;"| 14
+|
+|
+|
+|
+|-
+!rowspan=3| 8
+|align=left| {{flagicon|FRA}} [[Julien Andlauer]]
+|align=left| {{flagicon|ITA}} [[AF Corse]]
+|style="background:#dfffdf;"| 10
+|style="background:#dfffdf;"| 4
+|
+|
+|
+|
+!rowspan=3| 9
+|-
+|align=left| {{flagicon|USA}} [[Jeremy Clarke (racing driver)|Jeremy Clarke]]
+|align=left| {{flagicon|ITA}} [[AF Corse]]
+|style="background:#dfffdf;"| 10
+|style="background:#dfffdf;"| 4
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|ARG}} [[Nico Varrone]]
+|align=left| {{flagicon|ITA}} [[AF Corse]]
+|style="background:#dfffdf;"| 10
+|style="background:#dfffdf;"| ''4''
+|
+|
+|
+|
+|-
+!rowspan=3| 9
+|align=left| {{flagicon|LBN}} Alex Demirdjian
+|align=left| {{flagicon|ITA}} [[AF Corse]]
+|style="background:#dfffdf;"| 6
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+!rowspan=3| 8
+|-
+|align=left| {{flagicon|AUS}} [[Jack Doohan]]
+|align=left| {{flagicon|ITA}} [[AF Corse]]
+|style="background:#dfffdf;"| 6
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|GBR}} [[Phil Hanson (racing driver)|Phil Hanson]]
+|align=left| {{flagicon|ITA}} [[AF Corse]]
+|style="background:#dfffdf;"| 6
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+|-
+!rowspan=3| 10
+|align=left| {{flagicon|AUT}} [[Horst Felbermayr Jr.]]
+|align=left| {{flagicon|DEU}} [[Proton Competition]]
+|style="background:#cfcfff;"| 13
+|style="background:#dfffdf;"| 7
+|
+|
+|
+|
+!rowspan=3| 6
+|-
+|align=left| {{flagicon|AUT}} [[Horst Felix Felbermayr]]
+|align=left| {{flagicon|DEU}} [[Proton Competition]]
+|style="background:#cfcfff;"| 13
+|style="background:#dfffdf;"| 7
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|AUT}} [[Ferdinand Habsburg (racing driver)|Ferdinand Habsburg]]
+|align=left| {{flagicon|DEU}} [[Proton Competition]]
+|style="background:#cfcfff;"| 13
+|style="background:#dfffdf;"| 7
+|
+|
+|
+|
+|-
+!rowspan=3| 11
+|align=left| {{flagicon|USA}} [[Max Garcia (racing driver)|Max Garcia]]
+|align=left| {{flagicon|GBR}} [[Nielsen Racing]]
+|style="background:#dfffdf;"| 8
+|style="background:#dfffdf;"| 10
+|
+|
+|
+|
+!rowspan=3| 5
+|-
+|align=left| {{flagicon|USA}} [[Scott Huffaker]]
+|align=left| {{flagicon|GBR}} [[Nielsen Racing]]
+|style="background:#dfffdf;"| 8
+|style="background:#dfffdf;"| 10
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|USA}} [[Steven Thomas (racing driver)|Steven Thomas]]
+|align=left| {{flagicon|GBR}} [[Nielsen Racing]]
+|style="background:#dfffdf;"| 8
+|style="background:#dfffdf;"| 10
+|
+|
+|
+|
+|-
+!rowspan=3| 12
+|align=left| {{flagicon|CAN}} Phil Fayer
+|align=left| {{flagicon|GBR}} [[United Autosports]]
+|style="background:#cfcfff;"| NC
+|style="background:#dfffdf;"| 9
+|
+|
+|
+|
+!rowspan=3| 2
+|-
+|align=left| {{flagicon|DNK}} [[Mikkel Jensen (racing driver)|Mikkel Jensen]]
+|align=left| {{flagicon|GBR}} [[United Autosports]]
+|style="background:#cfcfff;"| NC
+|style="background:#dfffdf;"| 9
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|NZL}} [[Hunter McElrea]]
+|align=left| {{flagicon|GBR}} [[United Autosports]]
+|style="background:#cfcfff;"| NC
+|style="background:#dfffdf;"| 9
+|
+|
+|
+|
+|-
+!rowspan=3| 13
+|align=left| {{flagicon|IRL}} [[Jonathan Browne (racing driver)|Jonathan Browne]]
+|align=left| {{flagicon|POL}} Team Virage
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 12
+|
+|
+|
+|
+!rowspan=3| 0
+|-
+|align=left| {{flagicon|ALG}} [[Leo Robinson (racing driver)|Leo Robinson]]
+|align=left| {{flagicon|POL}} Team Virage
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 12
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|POL}} Jacek Zielonka
+|align=left| {{flagicon|POL}} Team Virage
+|style="background:#cfcfff;"| 11
+|style="background:#cfcfff;"| 12
+|
+|
+|
+|
+|-
+!rowspan=3| 14
+|align=left| {{flagicon|DNK}} [[Theodor Jensen]]
+|align=left| {{flagicon|PRT}} [[Algarve Pro Racing]]
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 11
+|
+|
+|
+|
+!rowspan=3| 0
+|-
+|align=left| {{flagicon|DNK}} [[Jens Reno Møller]]
+|align=left| {{flagicon|PRT}} [[Algarve Pro Racing]]
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 11
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|AUT}} [[Charlie Wurz]]
+|align=left| {{flagicon|PRT}} [[Algarve Pro Racing]]
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 11
+|
+|
+|
+|
+|-
+!rowspan=3| 15
+|align=left| {{flagicon|CAN}} Antoine Comeau
+|align=left| {{flagicon|POL}} [[Inter Europol Competition]]
+|style="background:#cfcfff;"| 15
+|style="background:#cfcfff;"| 13
+|
+|
+|
+|
+!rowspan=3| 0
+|-
+|align=left| {{flagicon|USA}} [[Bijoy Garg]]
+|align=left| {{flagicon|POL}} [[Inter Europol Competition]]
+|style="background:#cfcfff;"| 15
+|style="background:#cfcfff;"| 13
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|NLD}} [[Niels Koolen]]
+|align=left| {{flagicon|POL}} [[Inter Europol Competition]]
+|style="background:#cfcfff;"| 15
+|style="background:#cfcfff;"| 13
+|
+|
+|
+|
+|-
+!rowspan=3| 16
+|align=left| {{flagicon|AUS}} [[Gianmarco Pradel]]
+|align=left| {{flagicon|FRA}} [[Duqueine Team]]
+|style="background:#cfcfff;"| 14
+|style="background:#cfcfff;"| 15
+|
+|
+|
+|
+!rowspan=3| 0
+|-
+|align=left| {{flagicon|SWE}} [[August Raber]]
+|align=left| {{flagicon|FRA}} [[Duqueine Team]]
+|style="background:#cfcfff;"| 14
+|style="background:#cfcfff;"| 15
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|EST}} [[Antti Rammo]]
+|align=left| {{flagicon|FRA}} [[Duqueine Team]]
+|style="background:#cfcfff;"| 14
+|style="background:#cfcfff;"| 15
+|
+|
+|
+|
+|}
+
+=== GT3 Drivers Championship ===
+{|class="wikitable" style="font-size:85%; text-align:center;"
+! {{Tooltip|Pos.|Position number}}
+! Driver
+! Team
+!colspan=2| [[Circuit Paul Ricard|LEC]]<br>{{flagicon|FRA}}
+!colspan=2| [[Circuito de Jerez|JER]]<br>{{flagicon|ESP}}
+!colspan=2| [[Algarve International Circuit|POR]]<br>{{flagicon|PRT}}
+! Points
+|-
+!rowspan=3| 1
+|align=left| {{flagicon|QTR}} [[Abdulla Al-Khelaifi]]
+|align=left| {{flagicon|QTR}} [[Qatar Motor and Motorcycle Federation|Team Qatar]] by [[Iron Lynx]]
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 5
+|
+|
+|
+|
+!rowspan=3| 35
+|-
+|align=left| {{flagicon|DEU}} [[Julian Hanses]]
+|align=left| {{flagicon|QTR}} [[Qatar Motor and Motorcycle Federation|Team Qatar]] by [[Iron Lynx]]
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 5
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|BEL}} [[Maxime Martin]]
+|align=left| {{flagicon|QTR}} [[Qatar Motor and Motorcycle Federation|Team Qatar]] by [[Iron Lynx]]
+|style="background:#ffffbf;"| 1
+|style="background:#dfffdf;"| 5
+|
+|
+|
+|
+|-
+!rowspan=3| 2
+|align=left| {{flagicon|IRL}} [[Peter Dempsey]]
+|align=left| {{flagicon|ITA}} [[AF Corse]]
+|style="background:#dfffdf;"| 5
+|style="background:#dfdfdf;"| '''2'''
+|
+|
+|
+|
+!rowspan=3| 29
+|-
+|align=left| {{flagicon|ESP}} [[Rafael Durán (racing driver)|Rafael Durán]]
+|align=left| {{flagicon|ITA}} [[AF Corse]]
+|style="background:#dfffdf;"| 5
+|style="background:#dfdfdf;"| '''2'''
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|ZAF}} [[David Perel]]
+|align=left| {{flagicon|ITA}} [[AF Corse]]
+|style="background:#dfffdf;"| 5
+|style="background:#dfdfdf;"| '''2'''
+|
+|
+|
+|
+|-
+!rowspan=3| 3
+|align=left| {{flagicon|USA}} [[Dustin Blattner]]
+|align=left| {{flagicon|GBR}} [[Garage 59]]
+|style="background:#cfcfff;"| 18
+|style="background:#ffffbf;"| 1
+|
+|
+|
+|
+!rowspan=3| 25
+|-
+|align=left| {{flagicon|GBR}} [[Tom Fleming (racing driver)|Tom Fleming]]
+|align=left| {{flagicon|GBR}} [[Garage 59]]
+|style="background:#cfcfff;"| 18
+|style="background:#ffffbf;"| 1
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|DEU}} [[Dennis Marschall]]
+|align=left| {{flagicon|GBR}} [[Garage 59]]
+|style="background:#cfcfff;"| 18
+|style="background:#ffffbf;"| 1
+|
+|
+|
+|
+|-
+!rowspan=3| 4
+|align=left| {{flagicon|ZIM}} Ameerh Naran
+|align=left| {{flagicon|HKG}} [[Craft-Bamboo Racing|Craft-Bamboo]] [[Iron Lynx]]
+|style="background:#dfdfdf;"| 2
+|style="background:#cfcfff;"| 15
+|
+|
+|
+|
+!rowspan=3| 18
+|-
+|align=left| {{flagicon|DNK}} [[Mikkel Gaarde Pedersen]]
+|align=left| {{flagicon|HKG}} [[Craft-Bamboo Racing|Craft-Bamboo]] [[Iron Lynx]]
+|style="background:#dfdfdf;"| 2
+|style="background:#cfcfff;"| 15
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|DEU}} [[Luca Stolz]]
+|align=left| {{flagicon|HKG}} [[Craft-Bamboo Racing|Craft-Bamboo]] [[Iron Lynx]]
+|style="background:#dfdfdf;"| 2
+|style="background:#cfcfff;"| 15
+|
+|
+|
+|
+|-
+!rowspan=3| 5
+|align=left| {{flagicon|DEU}} [[Marvin Dienst]]
+|align=left| {{flagicon|USA}} [[Winward Racing]]
+|style="background:#dfffdf;"| 8
+|style="background:#dfffdf;"| 4
+|
+|
+|
+|
+!rowspan=3| 16
+|-
+|align=left| {{flagicon|ITA}} [[Gabriele Piana]]
+|align=left| {{flagicon|USA}} [[Winward Racing]]
+|style="background:#dfffdf;"| 8
+|style="background:#dfffdf;"| 4
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|RUS}} [[Rinat Salikhov]]
+|align=left| {{flagicon|USA}} [[Winward Racing]]
+|style="background:#dfffdf;"| 8
+|style="background:#dfffdf;"| 4
+|
+|
+|
+|
+|-
+!rowspan=3| 6
+|align=left| {{flagicon|ITA}} [[Mattia Drudi]]
+|align=left| {{flagicon|USA}} [[The Heart of Racing|Heart of Racing Team]]
+|style="background:#cfcfff;"| 13
+|style="background:#ffdf9f;"| 3
+|
+|
+|
+|
+!rowspan=3| 15
+|-
+|align=left| {{flagicon|GBR}} [[Ian James (racing driver)|Ian James]]
+|align=left| {{flagicon|USA}} [[The Heart of Racing|Heart of Racing Team]]
+|style="background:#cfcfff;"| 13
+|style="background:#ffdf9f;"| 3
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|CAN}} [[Zacharie Robichon]]
+|align=left| {{flagicon|USA}} [[The Heart of Racing|Heart of Racing Team]]
+|style="background:#cfcfff;"| 13
+|style="background:#ffdf9f;"| 3
+|
+|
+|
+|
+|-
+!rowspan=3| 7
+|align=left| {{flagicon|GBR}} [[Charles Dawson (racing driver)|Charles Dawson]]
+|align=left| {{flagicon|BHR}} [[2 Seas Motorsport]]
+|style="background:#ffdf9f;"| 3
+|style="background:#cfcfff;"| 16
+|
+|
+|
+|
+!rowspan=3| 15
+|-
+|align=left| {{flagicon|GBR}} [[Kiern Jewiss]]
+|align=left| {{flagicon|BHR}} [[2 Seas Motorsport]]
+|style="background:#ffdf9f;"| 3
+|style="background:#cfcfff;"| 16
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|AUS}} [[Christian Mansell]]
+|align=left| {{flagicon|BHR}} [[2 Seas Motorsport]]
+|style="background:#ffdf9f;"| 3
+|style="background:#cfcfff;"| 16
+|
+|
+|
+|
+|-
+!rowspan=3| 8
+|align=left| {{flagicon|NLD}} [[Robert de Haan]]
+|align=left| {{flagicon|DEU}} [[Proton Competition]]
+|style="background:#dfffdf;"| 4
+|style="background:#cfcfff;"| 17
+|
+|
+|
+|
+!rowspan=3| 12
+|-
+|align=left| {{flagicon|USA}} [[Matt Kurzejewski]]
+|align=left| {{flagicon|DEU}} [[Proton Competition]]
+|style="background:#dfffdf;"| 4
+|style="background:#cfcfff;"| 17
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|DEU}} [[Lenny Ried]]
+|align=left| {{flagicon|DEU}} [[Proton Competition]]
+|style="background:#dfffdf;"| 4
+|style="background:#cfcfff;"| 17
+|
+|
+|
+|
+|-
+!rowspan=3| 9
+|align=left| {{flagicon|DNK}} [[Simon Birch (racing driver)|Simon Birch]]
+|align=left| {{flagicon|MYS}} PetroLife Racing Team
+|style="background:#dfffdf;"| 6
+|style="background:#cfcfff;"| 11
+|
+|
+|
+|
+!rowspan=3| 8
+|-
+|align=left| {{flagicon|DNK}} [[Frederik Schandorff]]
+|align=left| {{flagicon|MYS}} PetroLife Racing Team
+|style="background:#dfffdf;"| 6
+|style="background:#cfcfff;"| 11
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|FRA}} Stéphane Tribaudini
+|align=left| {{flagicon|MYS}} PetroLife Racing Team
+|style="background:#dfffdf;"| 6
+|style="background:#cfcfff;"| 11
+|
+|
+|
+|
+|-
+!rowspan=3| 10
+|align=left| {{flagicon|FRA}} [[Mathys Jaubert]]
+|align=left| {{flagicon|JPN}} [[CarGuy Racing]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 6
+|
+|
+|
+|
+!rowspan=3| 8
+|-
+|align=left| {{flagicon|JPN}} [[Takeshi Kimura (racing driver)|Takeshi Kimura]]
+|align=left| {{flagicon|JPN}} [[CarGuy Racing]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 6
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|FRA}} [[Esteban Masson]]
+|align=left| {{flagicon|JPN}} [[CarGuy Racing]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 6
+|
+|
+|
+|
+|-
+!rowspan=3| 11
+|align=left| {{flagicon|GBR}} [[Jonny Edgar]]
+|align=left| {{flagicon|FRA}} [[YRB Racing|Car Blanche]] by [[Racing Spirit of Léman|RSL]]
+|style="background:#dfffdf;"| 7
+|style="background:#dfffdf;"| 10
+|
+|
+|
+|
+!rowspan=3| 7
+|-
+|align=left| {{flagicon|FRA}} [[Valentin Hasse-Clot]]
+|align=left| {{flagicon|FRA}} [[YRB Racing|Car Blanche]] by [[Racing Spirit of Léman|RSL]]
+|style="background:#dfffdf;"| 7
+|style="background:#dfffdf;"| ''10''
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|FRA}} Arnold Robin
+|align=left| {{flagicon|FRA}} [[YRB Racing|Car Blanche]] by [[Racing Spirit of Léman|RSL]]
+|style="background:#dfffdf;"| 7
+|style="background:#dfffdf;"| 10
+|
+|
+|
+|
+|-
+!rowspan=3| 12
+|align=left| {{flagicon|IND}} [[Arjun Maini]]
+|align=left| {{flagicon|DEU}} [[Haupt Racing Team]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 7
+|
+|
+|
+|
+!rowspan=3| 6
+|-
+|align=left| {{flagicon|USA}} Michael Tosi
+|align=left| {{flagicon|DEU}} [[Haupt Racing Team]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 7
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|DEU}} [[Finn Wiebelhaus]]
+|align=left| {{flagicon|DEU}} [[Haupt Racing Team]]
+|style="background:#efcfff;"| Ret
+|style="background:#dfffdf;"| 7
+|
+|
+|
+|
+|-
+!rowspan=3| 13
+|align=left| {{flagicon|DEU}} [[Max Hesse]]
+|align=left| {{flagicon|BEL}} [[W Racing Team|Team WRT]]
+|style="background:#cfcfff;"| 16
+|style="background:#dfffdf;"| 8
+|
+|
+|
+|
+!rowspan=3| 4
+|-
+|align=left| {{flagicon|USA}} [[Anthony McIntosh]]
+|align=left| {{flagicon|BEL}} [[W Racing Team|Team WRT]]
+|style="background:#cfcfff;"| 16
+|style="background:#dfffdf;"| 8
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|CAN}} [[Parker Thompson]]
+|align=left| {{flagicon|BEL}} [[W Racing Team|Team WRT]]
+|style="background:#cfcfff;"| 16
+|style="background:#dfffdf;"| 8
+|
+|
+|
+|
+|-
+!rowspan=3| 14
+|align=left| {{flagicon|BRA}} [[Eduardo Barrichello]]
+|align=left| {{flagicon|USA}} [[The Heart of Racing|Heart of Racing Team]]
+|style="background:#dfffdf;"| 9
+|style="background:#cfcfff;"| 14
+|
+|
+|
+|
+!rowspan=3| 2
+|-
+|align=left| {{flagicon|CAN}} [[Roman De Angelis]]
+|align=left| {{flagicon|USA}} [[The Heart of Racing|Heart of Racing Team]]
+|style="background:#dfffdf;"| 9
+|style="background:#cfcfff;"| 14
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|USA}} [[Gray Newell]]
+|align=left| {{flagicon|USA}} [[The Heart of Racing|Heart of Racing Team]]
+|style="background:#dfffdf;"| 9
+|style="background:#cfcfff;"| 14
+|
+|
+|
+|
+|-
+!rowspan=3| 15
+|align=left| {{flagicon|GBR}} [[Jonny Adam]]
+|align=left| {{flagicon|GBR}} [[Ecurie Ecosse]] Blackthorn
+|style="background:#cfcfff;"| NC
+|style="background:#dfffdf;"| 9
+|
+|
+|
+|
+!rowspan=3| 2
+|-
+|align=left| {{flagicon|BEL}} [[Kobe Pauwels]]
+|align=left| {{flagicon|GBR}} [[Ecurie Ecosse]] Blackthorn
+|style="background:#cfcfff;"| NC
+|style="background:#dfffdf;"| 9
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|ITA}} Giacomo Petrobelli
+|align=left| {{flagicon|GBR}} [[Ecurie Ecosse]] Blackthorn
+|style="background:#cfcfff;"| NC
+|style="background:#dfffdf;"| 9
+|
+|
+|
+|
+|-
+!rowspan=3| 16
+|align=left| {{flagicon|AUT}} [[Richard Lietz]]
+|align=left| {{flagicon|DEU}} [[Manthey Racing]]
+|style="background:#dfffdf;"| 10
+|style="background:#cfcfff;"| 13
+|
+|
+|
+|
+!rowspan=3| 1
+|-
+|align=left| {{flagicon|PAN}} Joel Monegro
+|align=left| {{flagicon|DEU}} [[Manthey Racing]]
+|style="background:#dfffdf;"| 10
+|style="background:#cfcfff;"| 13
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|NLD}} [[Flynt Schuring]]
+|align=left| {{flagicon|DEU}} [[Manthey Racing]]
+|style="background:#dfffdf;"| 10
+|style="background:#cfcfff;"| 13
+|
+|
+|
+|
+|-
+!rowspan=3| 17
+|align=left| {{flagicon|USA}} [[Anthony Bartone]]
+|align=left| {{flagicon|DEU}} [[GetSpeed Performance|GetSpeed]]
+|style="background:#cfcfff;"| '''15'''
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+!rowspan=3| 1
+|-
+|align=left| {{flagicon|LUX}} [[Steve Jans]]
+|align=left| {{flagicon|DEU}} [[GetSpeed Performance|GetSpeed]]
+|style="background:#cfcfff;"| '''15'''
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|DEU}} [[Fabian Schiller]]
+|align=left| {{flagicon|DEU}} [[GetSpeed Performance|GetSpeed]]
+|style="background:#cfcfff;"| '''15'''
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+|-
+!rowspan=3| 18
+|align=left| {{flagicon|AUT}} [[Klaus Bachler]]
+|align=left| {{flagicon|DEU}} [[Manthey Racing]]
+|style="background:#cfcfff;"| 11
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+!rowspan=3|
+|-
+|align=left| {{flagicon|DEU}} Max Moritz
+|align=left| {{flagicon|DEU}} [[Manthey Racing]]
+|style="background:#cfcfff;"| 11
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|AUT}} [[Raphael Rennhofer]]
+|align=left| {{flagicon|DEU}} [[Manthey Racing]]
+|style="background:#cfcfff;"| 11
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+|-
+!rowspan=3| 19
+|align=left| {{flagicon|DNK}} [[Anders Fjordbach]]
+|align=left| {{flagicon|DNK}} [[High Class Racing]]
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 18
+|
+|
+|
+|
+!rowspan=3| 0
+|-
+|align=left| {{flagicon|DEU}} Thomas Kiefer
+|align=left| {{flagicon|DNK}} [[High Class Racing]]
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 18
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|DNK}} Philip Lindberg
+|align=left| {{flagicon|DNK}} [[High Class Racing]]
+|style="background:#cfcfff;"| 12
+|style="background:#cfcfff;"| 18
+|
+|
+|
+|
+|-
+!rowspan=3| 20
+|align=left| {{flagicon|ISR}} Guy Albag
+|align=left| {{flagicon|BHR}} [[2 Seas Motorsport]]
+|style="background:#cfcfff;"| NC
+|style="background:#cfcfff;"| 12
+|
+|
+|
+|
+!rowspan=3| 0
+|-
+|align=left| {{flagicon|GBR}} [[Darren Leung]]
+|align=left| {{flagicon|BHR}} [[2 Seas Motorsport]]
+|style="background:#cfcfff;"| NC
+|style="background:#cfcfff;"| 12
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|GBR}} [[Chris Lulham]]
+|align=left| {{flagicon|BHR}} [[2 Seas Motorsport]]
+|style="background:#cfcfff;"| ''NC''
+|style="background:#cfcfff;"| 12
+|
+|
+|
+|
+|-
+!rowspan=3| 21
+|align=left| {{flagicon|ITA}} [[Giacomo Altoè]]
+|align=left| {{flagicon|ITA}} DFYNE Racing Team
+|style="background:#cfcfff;"| 16
+|style="background:#cfcfff;"| 20
+|
+|
+|
+|
+!rowspan=3| 0
+|-
+|align=left| {{flagicon|ITA}} Leonardo Moncini
+|align=left| {{flagicon|ITA}} DFYNE Racing Team
+|style="background:#cfcfff;"| 16
+|style="background:#cfcfff;"| 20
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|GBR}} Oscar Ryndziewicz
+|align=left| {{flagicon|ITA}} DFYNE Racing Team
+|style="background:#cfcfff;"| 16
+|style="background:#cfcfff;"| 20
+|
+|
+|
+|
+|-
+!rowspan=3| 22
+|align=left| {{flagicon|DEU}} [[Hubert Haupt]]
+|align=left| {{flagicon|DEU}} [[Haupt Racing Team]]
+|style="background:#cfcfff;"| 17
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+!rowspan=3| 0
+|-
+|align=left| {{flagicon|CHE}} [[Fabio Scherer]]
+|align=left| {{flagicon|DEU}} [[Haupt Racing Team]]
+|style="background:#cfcfff;"| 17
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|DEU}} [[David Schumacher (racing driver)|David Schumacher]]
+|align=left| {{flagicon|DEU}} [[Haupt Racing Team]]
+|style="background:#cfcfff;"| 17
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+|-
+!rowspan=3| 23
+|align=left| {{flagicon|BEL}} Jef Machiels
+|align=left| {{flagicon|ITA}} [[AF Corse]]
+|style="background:#cfcfff;"| 21
+|style="background:#cfcfff;"| 19
+|
+|
+|
+|
+!rowspan=3| 0
+|-
+|align=left| {{flagicon|PUR}} Francesco Piovanetti
+|align=left| {{flagicon|ITA}} [[AF Corse]]
+|style="background:#cfcfff;"| 21
+|style="background:#cfcfff;"| 19
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|ITA}} [[Alessio Rovera]]
+|align=left| {{flagicon|ITA}} [[AF Corse]]
+|style="background:#cfcfff;"| 21
+|style="background:#cfcfff;"| 19
+|
+|
+|
+|
+|-
+!rowspan=3| 24
+|align=left| {{flagicon|DEU}} Ralf Bohn
+|align=left| {{flagicon|DEU}} Herberth Motorsport
+|style="background:#cfcfff;"| 19
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+!rowspan=3| 0
+|-
+|align=left| {{flagicon|FRA}} [[Mathieu Jaminet]]
+|align=left| {{flagicon|DEU}} Herberth Motorsport
+|style="background:#cfcfff;"| 19
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|AUS}} [[Tom Sargent (racing driver)|Tom Sargent]]
+|align=left| {{flagicon|DEU}} Herberth Motorsport
+|style="background:#cfcfff;"| 19
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+|-
+!rowspan=3| 25
+|align=left| {{flagicon|GBR}} [[Harry King (racing driver)|Harry King]]
+|align=left| {{flagicon|DEU}} [[Proton Competition]]
+|style="background:#cfcfff;"| 20
+|style="background:#cfcfff;"| 23
+|
+|
+|
+|
+!rowspan=3| 0
+|-
+|align=left| {{flagicon|DEU}} [[Christian Ried]]
+|align=left| {{flagicon|DEU}} [[Proton Competition]]
+|style="background:#cfcfff;"| 20
+|style="background:#cfcfff;"| 23
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|DEU}} [[Jonas Ried]]
+|align=left| {{flagicon|DEU}} [[Proton Competition]]
+|style="background:#cfcfff;"| 20
+|style="background:#cfcfff;"| 23
+|
+|
+|
+|
+|-
+!rowspan=3| 26
+|align=left| {{flagicon|JPN}} [[Tadasuke Makino]]
+|align=left| {{flagicon|JPN}} [[Ponos Racing]]
+|style="background:#cfcfff;"| 23
+|style="background:#cfcfff;"| 21
+|
+|
+|
+|
+!rowspan=3| 0
+|-
+|align=left| {{flagicon|JPN}} [[Takuro Shinohara]]
+|align=left| {{flagicon|JPN}} [[Ponos Racing]]
+|style="background:#cfcfff;"| 23
+|style="background:#cfcfff;"| 21
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|JPN}} [[Yorikatsu Tsujiko]]
+|align=left| {{flagicon|JPN}} [[Ponos Racing]]
+|style="background:#cfcfff;"| 23
+|style="background:#cfcfff;"| 21
+|
+|
+|
+|
+|-
+!rowspan=3| 27
+|align=left| {{flagicon|USA}} Lance Bergstein
+|align=left| {{flagicon|DEU}} Leipert Motorsport
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 22
+|
+|
+|
+|
+!rowspan=3| 0
+|-
+|align=left| {{flagicon|NZL}} [[Brendon Leitch]]
+|align=left| {{flagicon|DEU}} Leipert Motorsport
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 22
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|AUS}} [[Nicolas Stati]]
+|align=left| {{flagicon|DEU}} Leipert Motorsport
+|style="background:#efcfff;"| Ret
+|style="background:#cfcfff;"| 22
+|
+|
+|
+|
+|-
+!rowspan=3| 28
+|align=left| {{flagicon|GBR}} [[Joseph Loake]]
+|align=left| {{flagicon|GBR}} [[Garage 59]]
+|style="background:#cfcfff;"| 22
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+!rowspan=3| 0
+|-
+|align=left| {{flagicon|ITA}} Marco Pulcini
+|align=left| {{flagicon|GBR}} [[Garage 59]]
+|style="background:#cfcfff;"| 22
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+|-
+|align=left| {{flagicon|GBR}} Freddie Tomlinson
+|align=left| {{flagicon|GBR}} [[Garage 59]]
+|style="background:#cfcfff;"| 22
+|style="background:#efcfff;"| Ret
+|
+|
+|
+|
+|}
+
+== Notes ==
+{{reflist|group=N}}
+{{notelist}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+
+* {{Official website|http://www.asianlemansseries.com/}}
+
+{{Automobile Club de l'Ouest}}
+{{Asian Le Mans Series}}
+
+{{DEFAULTSORT:2026-27 Asian Le Mans Series}}
+
+[[Category:2026–27 Asian Le Mans Series season]]
+[[Category:Current motorsport seasons|Asian Le Mans Series]]
+[[Category:Sports events affected by the 2026 Iran war|Asian Le Mans Series]]
