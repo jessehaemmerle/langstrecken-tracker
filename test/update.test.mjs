@@ -50,3 +50,25 @@ test('calendar lines are folded at 75 octets and escaped', () => {
   for (const line of ics.split('\r\n')) assert.ok(Buffer.byteLength(line) <= 75, line);
   assert.match(ics, /LOCATION:A\\, B\\, C/);
 });
+
+test('a broken page does not grow the shared race name run after run', () => {
+  const out = tmp();
+  run(path.join(ROOT, 'test/fixtures'), out);
+  const broken = tmp();
+  for (const f of fs.readdirSync(path.join(ROOT, 'test/fixtures'))) fs.copyFileSync(path.join(ROOT, 'test/fixtures', f), path.join(broken, f));
+  fs.writeFileSync(path.join(broken, '2027_GT_World_Challenge_Europe_Endurance_Cup.wikitext'), 'broken');
+  run(broken, out); run(broken, out);
+  assert.match(run(broken, out), /unverändert/);
+  const spa = JSON.parse(fs.readFileSync(path.join(out, 'races.json'), 'utf8')).events.find(e => e.circuitId === 'spa' && e.hours === 24);
+  assert.equal(spa.seriesName, 'GTWC Endurance · IGTC');
+});
+
+test('New Year: last season dropping out does not count as a collapse', () => {
+  const out = tmp();
+  run(path.join(ROOT, 'test/fixtures'), out);
+  const f = path.join(out, 'races.json'), d = JSON.parse(fs.readFileSync(f, 'utf8'));
+  const old = Array.from({ length: 200 }, (_, i) => ({ ...d.events[0], id: 'old-' + i, start: '2026-05-01T10:00:00.000Z', end: '2026-05-01T14:00:00.000Z', year: 2026 }));
+  fs.writeFileSync(f, JSON.stringify({ ...d, events: [...old, ...d.events] }));
+  const log = execFileSync('node', [path.join(ROOT, 'scripts/update.mjs'), '--fixtures', path.join(ROOT, 'test/fixtures'), '--now', '2027-01-02', '--out', out], { encoding: 'utf8' });
+  assert.match(log, /Rennen geschrieben/);
+});

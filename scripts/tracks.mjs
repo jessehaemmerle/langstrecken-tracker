@@ -14,6 +14,7 @@ const ENDPOINTS = ['https://overpass-api.de/api/interpreter', 'https://overpass.
 const UA = process.env.WIKI_UA || 'langstrecken-tracker/1.0 (GitHub Actions; race calendar for a static site)';
 const RETRY_DAYS = 30;
 const PER_RUN = 12;
+const BUDGET_MS = 6 * 60 * 1000; // stop fetching after 6 minutes; the next run continues
 
 const SKIP_TAG = { raceway: /pit|kart|drag|motocross|test/i, sport: /kart|motocross|dog|horse|cycl|bmx|speedway/i, service: /./, area: /yes/ };
 const SKIP_NAME = /pit|boxen|box lane|kart|drift|skid|paddock|motocross|drag|rallycross|off.?road|test track|stock car|oval track|go.?cart|service/i;
@@ -95,7 +96,7 @@ async function overpass(lat, lon, radius) {
   let last;
   for (const url of ENDPOINTS) {
     try {
-      const res = await fetch(url, { method: 'POST', headers: { 'User-Agent': UA, 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'data=' + encodeURIComponent(q) });
+      const res = await fetch(url, { method: 'POST', headers: { 'User-Agent': UA, 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'data=' + encodeURIComponent(q), signal: AbortSignal.timeout(70000) });
       if (!res.ok) throw new Error('HTTP ' + res.status);
       return await res.json();
     } catch (e) { last = e; await new Promise(r => setTimeout(r, 3000)); }
@@ -113,7 +114,9 @@ async function main() {
     .filter(e => !missing[e.circuitId] || now - Date.parse(missing[e.circuitId].tried) > RETRY_DAYS * 864e5)
     .slice(0, PER_RUN);
   let added = 0;
+  const t0 = Date.now();
   for (const e of wanted) {
+    if (Date.now() - t0 > BUDGET_MS) { console.log('Zeitbudget erreicht, Rest beim nächsten Lauf.'); break; }
     const known = CIRCUITS.find(c => c.id === e.circuitId);
     const lap = e.len || null;
     const radius = Math.round(Math.max(1500, (lap || 4) * 1000 * 0.42));

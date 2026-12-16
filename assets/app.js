@@ -73,7 +73,7 @@ const liveBadge = (e, now) => (state(e, now) === 'live' ? '<span class="live-bad
 
 // Weekend schedule, in the viewer's time.
 function sessions(e) {
-  const s = Date.parse(e.start), en = Date.parse(e.end), first = Date.parse(e.from + 'T12:00:00Z');
+  const s = Date.parse(e.start), en = Date.parse(e.end), first = Date.parse(e.firstDay || e.from + 'T12:00:00Z');
   const day = ms => wd(ms, TZ) + ' ' + dm(ms, TZ);
   const out = [];
   const raceDay = dayIndex(s);

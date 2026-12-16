@@ -42,3 +42,8 @@ test('helpers', () => {
   assert.equal(offsetH(T('2027-01-15T12:00:00Z'), 'Europe/Vienna'), 1);
   assert.equal(offsetH(T('2027-07-15T12:00:00Z'), 'Europe/Vienna'), 2);
 });
+
+test('the night the clocks go back never shows 0 days', () => {
+  const r = { start: '2027-10-31T22:30:00Z', end: '2027-11-01T04:30:00Z', hours: 6 };
+  assert.equal(big(r, T('2027-10-30T22:00:00Z'), 'Europe/Vienna'), '1 Tag');
+});

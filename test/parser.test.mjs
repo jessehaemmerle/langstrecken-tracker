@@ -133,3 +133,8 @@ test('a page without a calendar reports an error instead of guessing', () => {
   assert.equal(r.events.length, 0);
   assert.ok(r.error);
 });
+
+test('a short row still uses up rowspans to its right', () => {
+  const g = parseTable('{|\n! A !! B !! C\n|-\n| a1 || b1 || rowspan="2" | c12\n|-\n| a2\n|-\n| a3 || b3 || c3\n|}');
+  assert.deepEqual(g.map(r => r.map(c => c.text.trim())), [['A', 'B', 'C'], ['a1', 'b1', 'c12'], ['a2', '', 'c12'], ['a3', 'b3', 'c3']]);
+});

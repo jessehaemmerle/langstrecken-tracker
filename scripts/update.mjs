@@ -80,7 +80,7 @@ export async function update() {
     if (!page) {
       src.status = before.length ? 'alt' : 'keine Seite';
       src.events = before.length;
-      events.push(...before.map(e => ({ ...e, series: [cfg.id] })));
+      events.push(...before.map(e => ({ ...e, series: [cfg.id], seriesName: cfg.name })));
       if (before.length || !cfg.optional) sources.push(src);
       continue;
     }
@@ -88,7 +88,7 @@ export async function update() {
     if (error || got.length < Math.ceil(before.length * 0.5)) {
       src.status = 'Fehler: ' + (error || `nur ${got.length} statt ${before.length} Rennen erkannt`);
       src.events = before.length;
-      events.push(...before.map(e => ({ ...e, series: [cfg.id] })));
+      events.push(...before.map(e => ({ ...e, series: [cfg.id], seriesName: cfg.name })));
     } else {
       src.status = 'ok';
       src.events = got.length;
@@ -107,7 +107,7 @@ export async function update() {
       id: `${c.series}-${new Date(start).getUTCFullYear()}-${c.circuit}`.toLowerCase(), series: [c.series], seriesName: cfg.name, cat: cfg.cat,
       name: c.name, short: k.short, title: c.name, round: null, circuit: k.name, circuitId: k.id, place: k.place,
       cc: k.cc, land: land[0], colors: land[1], tz: k.tz, lat: k.lat, lon: k.lon, len: k.len, turns: k.turns,
-      from: c.start.slice(0, 10), to: new Date(start + c.hours * 36e5).toISOString().slice(0, 10),
+      firstDay: c.start, from: c.start.slice(0, 10), to: new Date(start + c.hours * 36e5).toISOString().slice(0, 10),
       start: new Date(start).toISOString(), end: new Date(start + c.hours * 36e5).toISOString(),
       hours: c.hours, hoursKnown: true, races: 1, raceHours: c.hours, touring: false, estimated: true, classes: cfg.classes,
       url: c.url, year: new Date(start).getUTCFullYear(), source: 'kuratiert', note: c.note,
@@ -120,7 +120,7 @@ export async function update() {
   const ids = new Set();
   for (const e of merged) { let id = e.id, n = 2; while (ids.has(id)) id = e.id + '-' + n++; ids.add(id); e.id = id; }
 
-  const total = merged.length, prevTotal = prev.events.length;
+  const total = merged.length, prevTotal = prev.events.filter(e => Date.parse(e.end) >= from).length;
   if (prevTotal && total < prevTotal * 0.5) throw new Error(`Nur ${total} Rennen statt bisher ${prevTotal} – nichts geschrieben.`);
   for (const e of merged) validate(e);
 

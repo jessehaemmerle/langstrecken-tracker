@@ -141,7 +141,7 @@ function makeEvent(cfg, g, pins, year) {
     circuit: known ? known.name : circuitText.split(',')[0], circuitId, place: known ? known.place : (locText.split(',')[0] || ''),
     cc, land: land[0], colors: land[1], tz, lat, lon,
     len: known ? known.len : null, turns: known ? known.turns : null,
-    from: g.dates.from, to: g.dates.to,
+    from: g.dates.from, to: g.dates.to, firstDay: new Date(zonedToUtc(g.dates.from, '12:00', tz)).toISOString(),
     start: new Date(start).toISOString(), end: new Date(end).toISOString(),
     hours: +hours.toFixed(2), hoursKnown: pageHours != null || !!special.hours || touring, races, raceHours,
     touring, estimated: true,

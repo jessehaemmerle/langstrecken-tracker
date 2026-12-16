@@ -35,6 +35,8 @@ jobs:
 
       - name: Fehlende Streckenumrisse aus OpenStreetMap holen
         run: node scripts/tracks.mjs || echo "::warning::Streckenumrisse diesmal übersprungen"
+        timeout-minutes: 8
+        continue-on-error: true
 
       - name: Geänderte Daten speichern
         run: |

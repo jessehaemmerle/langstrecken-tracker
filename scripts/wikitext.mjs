@@ -98,7 +98,7 @@ export function parseTable(tableText) {
   // Expand spans into a dense grid.
   const grid = [];
   const pending = []; // per column: { cell, left }
-  for (const r of rows.filter(r => r.length)) {
+  for (const r of rows) {
     const out = [];
     let col = 0;
     const take = () => { while (pending[col] && pending[col].left > 0) { out[col] = pending[col].cell; pending[col].left--; col++; } };
@@ -111,8 +111,9 @@ export function parseTable(tableText) {
         col++;
       }
     }
-    take();
-    grid.push(out.map(c => c || { text: '', header: false, rowspan: 1, colspan: 1 }));
+    // A short row still uses up the rowspans to its right.
+    for (let c = col; c < pending.length; c++) if (pending[c] && pending[c].left > 0) { out[c] = pending[c].cell; pending[c].left--; }
+    if (out.length) grid.push(Array.from({ length: out.length }, (_, i) => out[i] || { text: '', header: false, rowspan: 1, colspan: 1 }));
   }
   return grid;
 }

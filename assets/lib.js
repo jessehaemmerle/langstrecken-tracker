@@ -46,14 +46,14 @@ export function big(e, now, tz) {
   if (st === 'done') return 'Vorbei';
   if (st === 'live') return clock(Date.parse(e.end) - now);
   if (st === 'soon') return clock(Date.parse(e.start) - now);
-  return days(daysUntil(Date.parse(e.start), now, tz));
+  return days(Math.max(1, daysUntil(Date.parse(e.start), now, tz)));
 }
 export function shortLeft(e, now, tz) {
   const st = state(e, now);
   if (st === 'done') return 'vorbei';
   if (st === 'live') return 'Live';
   if (st === 'soon') return hm(Date.parse(e.start), tz);
-  return days(daysUntil(Date.parse(e.start), now, tz));
+  return days(Math.max(1, daysUntil(Date.parse(e.start), now, tz)));
 }
 export function split(ms) {
   ms = Math.max(0, ms);
