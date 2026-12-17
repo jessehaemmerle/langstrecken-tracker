@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T01:47:57.009Z",
+ "generated": "2026-12-17T17:55:41.557Z",
  "sources": [
   {
    "series": "WEC",
@@ -41,7 +41,7 @@
    "year": 2027,
    "title": "2027 IMSA SportsCar Championship",
    "url": "https://en.wikipedia.org/wiki/2027_IMSA_SportsCar_Championship",
-   "revised": "2026-12-17T01:09:35Z",
+   "revised": "2026-12-17T17:36:28Z",
    "status": "ok",
    "events": 11
   },
@@ -151,7 +151,7 @@
    "year": 2026,
    "title": "2026 Nürburgring Langstrecken-Serie",
    "url": "https://en.wikipedia.org/wiki/2026_N%C3%BCrburgring_Langstrecken-Serie",
-   "revised": "2026-12-12T16:35:49Z",
+   "revised": "2026-12-17T10:27:13Z",
    "status": "ok",
    "events": 8
   },
