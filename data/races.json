@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T22:06:27.783Z",
+ "generated": "2026-12-18T05:24:39.984Z",
  "sources": [
   {
    "series": "WEC",
@@ -129,7 +129,7 @@
    "year": 2027,
    "title": "2027 Intercontinental GT Challenge",
    "url": "https://en.wikipedia.org/wiki/2027_Intercontinental_GT_Challenge",
-   "revised": "2026-12-17T20:08:15Z",
+   "revised": "2026-12-18T02:32:59Z",
    "status": "ok",
    "events": 5
   },
@@ -173,7 +173,7 @@
    "year": 2027,
    "title": "2027 Super Taikyu Series",
    "url": "https://en.wikipedia.org/wiki/2027_Super_Taikyu_Series",
-   "revised": "2026-12-16T07:53:33Z",
+   "revised": "2026-12-18T04:05:30Z",
    "status": "ok",
    "events": 7
   },
