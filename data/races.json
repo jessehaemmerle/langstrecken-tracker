@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T05:24:39.984Z",
+ "generated": "2026-12-18T12:46:58.488Z",
  "sources": [
   {
    "series": "WEC",
@@ -129,7 +129,7 @@
    "year": 2027,
    "title": "2027 Intercontinental GT Challenge",
    "url": "https://en.wikipedia.org/wiki/2027_Intercontinental_GT_Challenge",
-   "revised": "2026-12-18T02:32:59Z",
+   "revised": "2026-12-18T10:31:35Z",
    "status": "ok",
    "events": 5
   },
@@ -184,7 +184,7 @@
    "year": 2026,
    "title": "2026 Deutsche Tourenwagen Masters",
    "url": "https://en.wikipedia.org/wiki/2026_Deutsche_Tourenwagen_Masters",
-   "revised": "2026-11-24T13:15:53Z",
+   "revised": "2026-12-18T06:14:51Z",
    "status": "ok",
    "events": 8
   },
@@ -239,7 +239,7 @@
    "year": 2027,
    "title": "2027 Supercars Championship",
    "url": "https://en.wikipedia.org/wiki/2027_Supercars_Championship",
-   "revised": "2026-12-15T11:46:14Z",
+   "revised": "2026-12-18T08:18:14Z",
    "status": "ok",
    "events": 14
   },
