@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T12:46:58.488Z",
+ "generated": "2026-12-18T19:46:47.054Z",
  "sources": [
   {
    "series": "WEC",
@@ -19,7 +19,7 @@
    "year": 2027,
    "title": "2027 FIA World Endurance Championship",
    "url": "https://en.wikipedia.org/wiki/2027_FIA_World_Endurance_Championship",
-   "revised": "2026-12-17T01:07:36Z",
+   "revised": "2026-12-18T15:24:23Z",
    "status": "ok",
    "events": 9
   },
@@ -41,7 +41,7 @@
    "year": 2027,
    "title": "2027 IMSA SportsCar Championship",
    "url": "https://en.wikipedia.org/wiki/2027_IMSA_SportsCar_Championship",
-   "revised": "2026-12-17T17:36:28Z",
+   "revised": "2026-12-18T16:27:47Z",
    "status": "ok",
    "events": 11
   },
@@ -74,7 +74,7 @@
    "year": 2026,
    "title": "2025–26 Asian Le Mans Series",
    "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Asian_Le_Mans_Series",
-   "revised": "2026-12-12T15:42:56Z",
+   "revised": "2026-12-18T13:13:48Z",
    "status": "ok",
    "events": 3
   },
