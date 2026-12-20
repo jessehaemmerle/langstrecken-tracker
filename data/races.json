@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T23:52:44.830Z",
+ "generated": "2026-12-20T05:01:55.021Z",
  "sources": [
   {
    "series": "WEC",
@@ -41,7 +41,7 @@
    "year": 2027,
    "title": "2027 IMSA SportsCar Championship",
    "url": "https://en.wikipedia.org/wiki/2027_IMSA_SportsCar_Championship",
-   "revised": "2026-12-18T16:27:47Z",
+   "revised": "2026-12-20T00:03:02Z",
    "status": "ok",
    "events": 11
   },
@@ -85,7 +85,7 @@
    "year": 2027,
    "title": "2026–27 Asian Le Mans Series",
    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Asian_Le_Mans_Series",
-   "revised": "2026-12-11T12:50:48Z",
+   "revised": "2026-12-20T00:31:30Z",
    "status": "ok",
    "events": 3
   },
@@ -173,7 +173,7 @@
    "year": 2027,
    "title": "2027 Super Taikyu Series",
    "url": "https://en.wikipedia.org/wiki/2027_Super_Taikyu_Series",
-   "revised": "2026-12-19T23:03:34Z",
+   "revised": "2026-12-20T00:03:44Z",
    "status": "ok",
    "events": 7
   },
@@ -217,7 +217,7 @@
    "year": 2027,
    "title": "2027 British Touring Car Championship",
    "url": "https://en.wikipedia.org/wiki/2027_British_Touring_Car_Championship",
-   "revised": "2026-12-07T23:18:52Z",
+   "revised": "2026-12-20T00:12:43Z",
    "status": "ok",
    "events": 10
   },
@@ -239,7 +239,7 @@
    "year": 2027,
    "title": "2027 Supercars Championship",
    "url": "https://en.wikipedia.org/wiki/2027_Supercars_Championship",
-   "revised": "2026-12-18T08:18:14Z",
+   "revised": "2026-12-20T00:01:16Z",
    "status": "ok",
    "events": 14
   },
