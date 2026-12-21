@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T10:36:13.719Z",
+ "generated": "2026-12-21T21:04:29.452Z",
  "sources": [
   {
    "series": "WEC",
@@ -129,7 +129,7 @@
    "year": 2027,
    "title": "2027 Intercontinental GT Challenge",
    "url": "https://en.wikipedia.org/wiki/2027_Intercontinental_GT_Challenge",
-   "revised": "2026-12-21T09:05:38Z",
+   "revised": "2026-12-21T16:15:47Z",
    "status": "ok",
    "events": 5
   },
@@ -140,7 +140,7 @@
    "year": 2026,
    "title": "2026 24H Series",
    "url": "https://en.wikipedia.org/wiki/2026_24H_Series",
-   "revised": "2026-10-26T10:30:20Z",
+   "revised": "2026-12-21T12:09:36Z",
    "status": "ok",
    "events": 5
   },
