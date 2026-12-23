@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T01:24:42.388Z",
+ "generated": "2026-12-23T10:00:32.947Z",
  "sources": [
   {
    "series": "WEC",
@@ -129,7 +129,7 @@
    "year": 2027,
    "title": "2027 Intercontinental GT Challenge",
    "url": "https://en.wikipedia.org/wiki/2027_Intercontinental_GT_Challenge",
-   "revised": "2026-12-22T01:54:53Z",
+   "revised": "2026-12-23T09:14:40Z",
    "status": "ok",
    "events": 5
   },
@@ -162,7 +162,7 @@
    "year": 2026,
    "title": "2026 Super Taikyu Series",
    "url": "https://en.wikipedia.org/wiki/2026_Super_Taikyu_Series",
-   "revised": "2026-12-16T07:43:34Z",
+   "revised": "2026-12-23T04:28:56Z",
    "status": "ok",
    "events": 7
   },
@@ -173,7 +173,7 @@
    "year": 2027,
    "title": "2027 Super Taikyu Series",
    "url": "https://en.wikipedia.org/wiki/2027_Super_Taikyu_Series",
-   "revised": "2026-12-20T00:03:44Z",
+   "revised": "2026-12-23T08:01:29Z",
    "status": "ok",
    "events": 7
   },
@@ -239,7 +239,7 @@
    "year": 2027,
    "title": "2027 Supercars Championship",
    "url": "https://en.wikipedia.org/wiki/2027_Supercars_Championship",
-   "revised": "2026-12-20T00:01:16Z",
+   "revised": "2026-12-23T07:20:16Z",
    "status": "ok",
    "events": 14
   },
