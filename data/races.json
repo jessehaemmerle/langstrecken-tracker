@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T10:00:32.947Z",
+ "generated": "2026-12-24T01:29:32.747Z",
  "sources": [
   {
    "series": "WEC",
@@ -41,7 +41,7 @@
    "year": 2027,
    "title": "2027 IMSA SportsCar Championship",
    "url": "https://en.wikipedia.org/wiki/2027_IMSA_SportsCar_Championship",
-   "revised": "2026-12-23T01:21:54Z",
+   "revised": "2026-12-23T23:05:24Z",
    "status": "ok",
    "events": 11
   },
@@ -118,7 +118,7 @@
    "year": 2026,
    "title": "2026 Intercontinental GT Challenge",
    "url": "https://en.wikipedia.org/wiki/2026_Intercontinental_GT_Challenge",
-   "revised": "2026-12-06T17:02:41Z",
+   "revised": "2026-12-23T23:50:51Z",
    "status": "ok",
    "events": 5
   },
