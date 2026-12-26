@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T01:29:32.747Z",
+ "generated": "2026-12-26T01:12:20.816Z",
  "sources": [
   {
    "series": "WEC",
@@ -63,7 +63,7 @@
    "year": 2027,
    "title": "2027 European Le Mans Series",
    "url": "https://en.wikipedia.org/wiki/2027_European_Le_Mans_Series",
-   "revised": "2026-12-22T15:30:21Z",
+   "revised": "2026-12-25T20:43:42Z",
    "status": "ok",
    "events": 6
   },
@@ -74,7 +74,7 @@
    "year": 2026,
    "title": "2025–26 Asian Le Mans Series",
    "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Asian_Le_Mans_Series",
-   "revised": "2026-12-18T13:13:48Z",
+   "revised": "2026-12-25T20:41:21Z",
    "status": "ok",
    "events": 3
   },
@@ -85,7 +85,7 @@
    "year": 2027,
    "title": "2026–27 Asian Le Mans Series",
    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Asian_Le_Mans_Series",
-   "revised": "2026-12-22T15:41:52Z",
+   "revised": "2026-12-25T20:40:39Z",
    "status": "ok",
    "events": 3
   },
@@ -96,7 +96,7 @@
    "year": 2026,
    "title": "2026 GT World Challenge Europe Endurance Cup",
    "url": "https://en.wikipedia.org/wiki/2026_GT_World_Challenge_Europe_Endurance_Cup",
-   "revised": "2026-12-14T16:03:20Z",
+   "revised": "2026-12-25T20:41:05Z",
    "status": "ok",
    "events": 5
   },
