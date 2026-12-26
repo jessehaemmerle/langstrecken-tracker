@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T01:12:20.816Z",
+ "generated": "2026-12-26T17:40:44.194Z",
  "sources": [
   {
    "series": "WEC",
@@ -151,7 +151,7 @@
    "year": 2026,
    "title": "2026 Nürburgring Langstrecken-Serie",
    "url": "https://en.wikipedia.org/wiki/2026_N%C3%BCrburgring_Langstrecken-Serie",
-   "revised": "2026-12-22T15:53:20Z",
+   "revised": "2026-12-26T13:36:19Z",
    "status": "ok",
    "events": 8
   },
@@ -239,7 +239,7 @@
    "year": 2027,
    "title": "2027 Supercars Championship",
    "url": "https://en.wikipedia.org/wiki/2027_Supercars_Championship",
-   "revised": "2026-12-23T07:20:16Z",
+   "revised": "2026-12-26T14:14:16Z",
    "status": "ok",
    "events": 14
   },
@@ -7720,9 +7720,9 @@
    ],
    "seriesName": "Supercars",
    "cat": "tour",
-   "name": "Phillip Island 500",
+   "name": "Supercars Phillip Island",
    "short": "Phillip Island",
-   "title": "Phillip Island 500",
+   "title": "Phillip Island500",
    "round": "13",
    "circuit": "Phillip Island Grand Prix Circuit",
    "circuitId": "phillipisland",
@@ -7751,7 +7751,7 @@
    "touring": true,
    "estimated": true,
    "classes": "Gen3 Supercars",
-   "url": "https://en.wikipedia.org/wiki/Phillip_Island_500",
+   "url": "https://en.wikipedia.org/wiki/Phillip_Island_SuperSprint",
    "year": 2027,
    "source": "2027 Supercars Championship"
   },
