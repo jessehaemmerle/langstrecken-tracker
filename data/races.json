@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T21:50:36.662Z",
+ "generated": "2026-12-27T05:46:48.251Z",
  "sources": [
   {
    "series": "WEC",
@@ -239,7 +239,7 @@
    "year": 2027,
    "title": "2027 Supercars Championship",
    "url": "https://en.wikipedia.org/wiki/2027_Supercars_Championship",
-   "revised": "2026-12-26T14:14:16Z",
+   "revised": "2026-12-26T22:42:49Z",
    "status": "ok",
    "events": 14
   },
@@ -7720,9 +7720,9 @@
    ],
    "seriesName": "Supercars",
    "cat": "tour",
-   "name": "Supercars Phillip Island",
+   "name": "Phillip Island 500",
    "short": "Phillip Island",
-   "title": "Phillip Island500",
+   "title": "Phillip Island 500",
    "round": "13",
    "circuit": "Phillip Island Grand Prix Circuit",
    "circuitId": "phillipisland",
